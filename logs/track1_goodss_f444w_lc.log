@@ -1,0 +1,125 @@
+nohup: ignoring input
+[hosts] 8980 unique spec-z hosts with z>=3.0 grade>=2 -> logs/hosts_zspec.csv
+zbin
+3-5      5779
+5-6      1635
+6-8      1341
+8-9       148
+9-10       48
+10-12      23
+>12         6
+[GOODS-S] 39 hosts with 8.0<=z<20.0 within 12.0'
+[GOODS-S/F444W] 89 epochs x 39 hosts (baseline 1471 d)
+   epoch 1/89 @ 59852 (30s)
+   epoch 6/89 @ 59855 (83s)
+   epoch 11/89 @ 59857 (118s)
+   epoch 16/89 @ 59861 (189s)
+   epoch 21/89 @ 59873 (243s)
+   epoch 26/89 @ 59876 (258s)
+   epoch 31/89 @ 59897 (278s)
+   epoch 36/89 @ 59901 (293s)
+   epoch 41/89 @ 59902 (316s)
+   epoch 46/89 @ 60217 (333s)
+   epoch 51/89 @ 60218 (349s)
+   epoch 56/89 @ 60224 (365s)
+   epoch 61/89 @ 60226 (382s)
+   epoch 66/89 @ 60263 (400s)
+   epoch 71/89 @ 60276 (416s)
+   epoch 76/89 @ 60311 (431s)
+   epoch 81/89 @ 60912 (455s)
+   epoch 86/89 @ 61323 (469s)
+[GOODS-S/F444W] cutout sets for 38 hosts
+  z0001_53.0743-27.8859: n=5 maxSNR=2.41 rawChi2=0.63 (1s)
+  z0002_53.1499-27.7765: n=7 maxSNR=2.37 rawChi2=0.96 (0s)
+  z0004_53.1664-27.8216: n=11 maxSNR=3.36 rawChi2=0.89 (1s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  z0007_53.1648-27.7746: n=8 maxSNR=5.39 rawChi2=1.20 (1s)
+  z0011_53.1176-27.8882: n=5 maxSNR=2.88 rawChi2=0.35 (0s)
+  z0018_53.0708-27.8654: n=8 maxSNR=2.38 rawChi2=0.72 (1s)
+  z0022_53.1588-27.7735: n=9 maxSNR=2.71 rawChi2=0.45 (1s)
+  z0041_53.1755-27.7806: n=8 maxSNR=2.30 rawChi2=1.75 (1s)
+  z0042_53.1673-27.8075: n=11 maxSNR=3.00 rawChi2=1.55 (1s)
+  z0053_53.1124-27.7746: n=4 maxSNR=2.61 rawChi2=0.66 (0s)
+  z0074_53.0677-27.8379: n=6 maxSNR=2.09 rawChi2=0.88 (0s)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  z0075_53.1392-27.8485: n=5 maxSNR=6.45 rawChi2=1.44 (1s)
+  z0076_53.1336-27.8450: n=5 maxSNR=4.17 rawChi2=1.50 (1s)
+  z0087_53.1691-27.8029: n=6 maxSNR=2.94 rawChi2=0.38 (0s)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  z0088_53.0408-27.8590: n=5 maxSNR=8.41 rawChi2=1.94 (1s)
+  z0095_53.1586-27.8341: n=8 maxSNR=3.54 rawChi2=1.49 (1s)
+  z0100_53.1169-27.8006: n=14 maxSNR=3.98 rawChi2=2.15 (1s)
+  z0101_53.1011-27.8831: n=3 maxSNR=2.34 rawChi2=1.16 (0s)
+  z0109_53.1687-27.8170: n=13 maxSNR=2.37 rawChi2=0.34 (1s)
+  z0110_53.0721-27.8419: n=8 maxSNR=4.25 rawChi2=0.81 (1s)
+  z0113_53.1090-27.9008: n=4 maxSNR=3.62 rawChi2=2.24 (0s)
+  z0115_53.1760-27.8174: n=12 maxSNR=3.71 rawChi2=1.22 (1s)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  z0134_53.0672-27.8473: n=9 maxSNR=5.12 rawChi2=0.70 (1s)
+  z0135_53.0584-27.8849: n=6 maxSNR=3.59 rawChi2=2.79 (0s)
+  z0137_53.1768-27.8178: n=12 maxSNR=2.96 rawChi2=1.48 (1s)
+  z0139_53.1250-27.8684: n=7 maxSNR=8.44 rawChi2=0.57 (1s)
+  z0146_53.1589-27.7651: n=9 maxSNR=7.67 rawChi2=2.19 (1s)
+  z0147_53.1645-27.8022: n=6 maxSNR=2.60 rawChi2=0.57 (0s)
+  z0153_53.0704-27.8631: n=8 maxSNR=2.11 rawChi2=0.54 (1s)
+  z0154_53.1208-27.8702: n=6 maxSNR=2.26 rawChi2=0.36 (1s)
+  z0159_53.1835-27.7701: n=11 maxSNR=3.83 rawChi2=0.76 (1s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  z0187_53.1078-27.8129: n=8 maxSNR=2.97 rawChi2=1.41 (1s)
+  z0191_53.1022-27.8593: n=9 maxSNR=3.72 rawChi2=2.68 (1s)
+  z0194_53.1357-27.8388: n=5 maxSNR=17.06 rawChi2=1.48 (0s)
+  z0200_53.1368-27.8375: n=5 maxSNR=6.20 rawChi2=2.97 (0s)
+  z0201_53.0893-27.8727: n=8 maxSNR=2.51 rawChi2=1.99 (1s)
+  z0204_53.0758-27.8794: n=6 maxSNR=3.63 rawChi2=0.91 (0s)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  z0218_53.0460-27.8540: n=3 maxSNR=16.42 rawChi2=0.33 (0s)
+wrote logs/hostlc_GOODS-S_F444W.csv (283 rows)
+              host_id  n_epochs  max_abs_snr  max_pos_snr  n_epochs_snr5   chi2_red  raw_chi2_red  raw_med_njy  raw_med_err_njy   raw_mag
+z0194_53.1357-27.8388         5    17.060983    17.060983              3 149.464803      1.481476    17.683214         1.248797 28.281163
+z0218_53.0460-27.8540         3    16.417295    16.417295              2 164.514951      0.331335    58.211456         3.238457 26.987544
+z0139_53.1250-27.8684         7     8.441728     8.441728              2  21.574462      0.573014    40.604377         2.857729 27.378633
+z0088_53.0408-27.8590         5     8.414103     8.414103              1  20.243710      1.937592     7.060401         2.885442 29.277992
+z0146_53.1589-27.7651         9     7.666356     7.666356              3  20.641101      2.190698    16.446228         1.245298 28.359900
+z0075_53.1392-27.8485         5     6.448006     6.448006              2  20.977269      1.435832    19.126980         3.016425 28.195950
+z0200_53.1368-27.8375         5     6.197149     6.197149              1  14.849560      2.969299    19.790046         1.135573 28.158949
+z0007_53.1648-27.7746         8     5.390719     5.390719              1  13.987748      1.197234     9.593738         1.252798 28.945096
+z0134_53.0672-27.8473         9     5.122596     5.122596              1   8.993876      0.700320     5.280355         1.645894 29.593408
+z0110_53.0721-27.8419         8     4.248636     4.248636              0   6.014663      0.810993    13.510777         1.891370 28.573365
+z0076_53.1336-27.8450         5     4.168605     1.956305              0   6.905579      1.503251    45.346433         1.385899 27.258708
+z0100_53.1169-27.8006        14     3.975271     3.975271              0   5.240161      2.151808     4.316199         1.217691 29.812312
+z0159_53.1835-27.7701        11     3.834489     2.031787              0   4.432263      0.758031    33.407289         0.782180 27.590463
+z0191_53.1022-27.8593         9     3.720160     3.171700              0   6.569208      2.680294    17.520911         1.939232 28.291174
+z0115_53.1760-27.8174        12     3.708912     3.708912              0   4.935978      1.220851    15.041276         0.958052 28.456854
+z0204_53.0758-27.8794         6     3.630862     2.948968              0   7.131902      0.912010    58.973611         1.490192 26.973421
+z0113_53.1090-27.9008         4     3.620015     3.620015              0  10.865844      2.236307    53.255225         1.304815 27.084160
+z0135_53.0584-27.8849         6     3.587590     3.587590              0   5.724679      2.792103    14.640534         0.816720 28.486173
+z0095_53.1586-27.8341         8     3.535506     2.739695              0   4.155395      1.491331    15.799596         1.057921 28.403451
+z0004_53.1664-27.8216        11     3.364846     3.364846              0   4.673346      0.891409     2.608638         0.751235 30.359031

@@ -40,15 +40,19 @@ def load_host_set(field="GOODS-S", filt="F444W", tag="hostlc_GOODS-S_F444W.csv",
     counts = tab.groupby("host_id").size().sort_values(ascending=False)
     ids = [i for i in counts.index if counts[i] >= min_epochs][:nmax]
     out = {}
+    coords = cat.set_index("host_id")[["ra", "dec"]]
     for hid in ids:
-        ra = float(hid.split("_")[1][:8])
-        dec = float(hid.split("_")[1][8:])
+        ra, dec = float(coords.loc[hid, "ra"]), float(coords.loc[hid, "dec"])
         sub = tab[tab.host_id == hid].copy()
+        if "assoc_name" not in sub.columns:
+            sub["assoc_name"] = sub["assoc"]
         sub["field"] = field
         sub["filter"] = filt
         hrow = pd.DataFrame([dict(host_id=hid, ra=ra, dec=dec)])
-        out[hid] = hosts.load_cutouts(field, hrow, filt, sub)
-    return {k: v for k, v in out.items() if k in out and len(out[k]) >= min_epochs}
+        got = hosts.load_cutouts(field, hrow, filt, sub)
+        if hid in got:
+            out[hid] = got[hid]
+    return {k: v for k, v in out.items() if len(v) >= min_epochs}
 
 
 def analytic_limits(lcs, nsig=5.0):
@@ -71,27 +75,27 @@ def analytic_limits(lcs, nsig=5.0):
     return pd.DataFrame(rows), maps, ref, ref_wht
 
 
-def completeness_vs_mag(lim_maps, z, model="Ia-salt3", mags=MAGS):
-    """Fraction of the field where a peak-mag SN Ia at redshift z is >5 sigma."""
-    peak_njy = inject.model_flux_njy(model, z, time=0.0, band="F444W")
-    if peak_njy <= 0:
-        return pd.DataFrame(columns=["z", "mag", "complete", "n"])
+def completeness_vs_mag(lim_maps, z, mB=-19.3, mags=MAGS):
+    """Fraction of the field detecting a source of observed peak magnitude m.
+
+    The z dependence enters through the standard-candle peak magnitude:
+    M_B = -19.3 -> apparent F444W peak magnitude m(z).
+    """
     rows = []
     for m in mags:
         f = float(img.ab_to_njy(m))
-        frac = np.mean([np.mean(l < f / peak_njy * peak_njy) for l in lim_maps]) if False else \
-            np.mean([np.nanmean(l <= f) for l in lim_maps])
+        frac = np.mean([np.nanmean(l <= f) for l in lim_maps])
         rows.append(dict(z=z, mag=float(m), complete=float(frac), n=int(len(lim_maps))))
-    return pd.DataFrame(rows)
+    m_std = inject.salt3_peak_mag(z, "F444W", mB=mB)
+    return pd.DataFrame(rows), m_std
 
 
 def end_to_end(lcs, z, mag, n_inj=8, seed=0):
     """Inject a SALT3 SN Ia into real science stamps and re-measure it."""
     rng = np.random.default_rng(seed)
     ref, ref_wht = hosts.make_reference(lcs)
-    peak_njy = inject.model_flux_njy("Ia-salt3", z, time=0.0, band="F444W")
     flux_njy = float(img.ab_to_njy(mag))
-    flux_units = flux_njy / 10.0 / peak_njy if peak_njy > 0 else 0.0
+    flux_units = flux_njy / 10.0
     res = []
     for l in lcs:
         diff, var, kern, psf = hosts.subtract_epoch(ref, ref_wht, l["sci"], l["wht"])
@@ -107,8 +111,9 @@ def end_to_end(lcs, z, mag, n_inj=8, seed=0):
             snr, amp = img.matched_filter(d2, v2 * scale, psf)
             xi, yi = pos
             sub = snr[max(0, yi - 1):yi + 2, max(0, xi - 1):xi + 2]
-            res.append(dict(z=z, mag=mag, snr=float(np.nanmax(sub)),
-                            recovered=bool(np.nanmax(sub) >= 5.0),
+            peak = float(np.nanmax(sub)) if np.isfinite(sub).any() else np.nan
+            res.append(dict(z=z, mag=mag, snr=peak,
+                            recovered=bool(np.isfinite(peak) and peak >= 5.0),
                             assoc=l["assoc"]))
     return pd.DataFrame(res)
 
@@ -128,8 +133,9 @@ def main():
         lim["host_id"] = hid
         all_lim.append(lim)
         for z in ZGRID:
-            c = completeness_vs_mag(maps, z)
+            c, m_std = completeness_vs_mag(maps, z)
             c["host_id"] = hid
+            c["m_standard_candle"] = m_std
             all_comp.append(c)
     lim = pd.concat(all_lim, ignore_index=True)
     comp = pd.concat(all_comp, ignore_index=True)
@@ -138,13 +144,16 @@ def main():
     print("\n5-sigma point-source depth per epoch (F444W, 10 nJy units -> AB):")
     print(lim.groupby("host_id")[["lim_med", "lim_mag_med", "var_scale"]].median().to_string())
 
-    # 50% completeness magnitude per redshift (single epoch)
+    # 50% completeness magnitude per redshift (single epoch) and the implied
+    # detection probability for a standard-candle (M_B = -19.3) SN Ia
     zrows = []
     for z, g in comp.groupby("z"):
         g2 = g.groupby("mag")["complete"].mean().reset_index()
         below = g2[g2["complete"] <= 0.5]
         m50 = float(below["mag"].iloc[0]) if len(below) else np.nan
-        zrows.append(dict(z=z, mag_50pct=m50,
+        m_std = float(g["m_standard_candle"].iloc[0])
+        p_std = float(g2.iloc[(g2["mag"] - m_std).abs().argsort()[:1]]["complete"].iloc[0])
+        zrows.append(dict(z=z, mag_50pct=m50, m_standard_candle=m_std, p_detect_std=p_std,
                           mag_5pct=float(g2[g2.complete <= 0.95]["mag"].iloc[0])
                           if len(g2[g2.complete <= 0.95]) else np.nan))
     zdf = pd.DataFrame(zrows)

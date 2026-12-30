@@ -254,12 +254,17 @@ def aperture_flux(img, var, x, y, r_ap=2.0, r_ann=(5.0, 9.0)):
     return flux, float(np.sqrt(max(var_ap, 1e-30)))
 
 
+# AB zero point: 3631 Jy = 3.631e12 nJy = 3.631e9 * (10 nJy mosaic units)
+AB_ZP_NJY = 3631.0e9
+
+
 def njy_to_ab(f_njy):
-    return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / AB_ZP_NJY)
 
 
 def ab_to_njy(m):
-    return 3631.0 * 10 ** (-0.4 * np.asarray(m, dtype=float))
+    return AB_ZP_NJY * 10 ** (-0.4 * np.asarray(m, dtype=float))
 
 
 def variance_scale(diff, var, sclip=5.0):

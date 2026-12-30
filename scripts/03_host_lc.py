@@ -54,6 +54,7 @@ def main():
     print(f"[{args.field}/{args.filter}] cutout sets for {len(lcs)} hosts")
 
     allrows = []
+    stats = []
     for hid, lc in lcs.items():
         if len(lc) < 2:
             continue
@@ -67,10 +68,11 @@ def main():
         tab["filter"] = args.filter
         tab["field"] = args.field
         allrows.append(tab)
-        nt = len(tab)
-        med_snr = np.nanmedian(np.abs(tab["snr"]))
-        print(f"  {hid}: {nt} epochs, median|SNR|={med_snr:.2f}, "
-              f"max|SNR|={np.nanmax(np.abs(tab['snr'])):.2f} ({time.time()-t0:.0f}s)")
+        st = hosts.lc_stats(tab)
+        st.update(host_id=hid, field=args.field, filter=args.filter)
+        stats.append(st)
+        print(f"  {hid}: n={st.get('n_epochs')} maxSNR={st.get('max_abs_snr', np.nan):.2f} "
+              f"rawChi2={st.get('raw_chi2_red', np.nan):.2f} ({time.time()-t0:.0f}s)")
 
     if not allrows:
         print("no light curves produced")
@@ -80,17 +82,12 @@ def main():
     out.to_csv(tag, index=False)
     print(f"wrote {tag} ({len(out)} rows)")
 
-    # variability summary per host
-    s = (out.groupby("host_id")
-            .agg(n=("snr", "size"),
-                 max_abs_snr=("snr", lambda x: np.nanmax(np.abs(x))),
-                 chi2=("snr", lambda x: np.nansum(x ** 2)),
-                 exptime_max=("exptime", "max"))
-            .reset_index())
-    s["chi2_red"] = s["chi2"] / np.maximum(s["n"] - 1, 1)
-    s = s.sort_values("max_abs_snr", ascending=False)
+    s = pd.DataFrame(stats).sort_values("max_abs_snr", ascending=False)
     s.to_csv(f"logs/hostlc_summary_{args.field}_{args.filter}.csv", index=False)
-    print(s.head(15).to_string(index=False))
+    cols = [c for c in ["host_id", "n_epochs", "max_abs_snr", "max_pos_snr", "n_epochs_snr5",
+                        "chi2_red", "raw_chi2_red", "raw_med_njy", "raw_med_err_njy", "raw_mag"]
+            if c in s.columns]
+    print(s[cols].head(20).to_string(index=False))
 
 
 if __name__ == "__main__":

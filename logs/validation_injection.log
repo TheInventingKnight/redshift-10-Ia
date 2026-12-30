@@ -1,0 +1,44 @@
+nohup: ignoring input
+[hosts] 8980 unique spec-z hosts with z>=3.0 grade>=2 -> logs/hosts_zspec.csv
+zbin
+3-5      5779
+5-6      1635
+6-8      1341
+8-9       148
+9-10       48
+10-12      23
+>12         6
+validation on 3 host stacks: z0100_53.1169-27.8006(14 ep), z0109_53.1687-27.8170(13 ep), z0137_53.1768-27.8178(12 ep)
+
+5-sigma point-source depth per epoch (F444W, 10 nJy units -> AB):
+                        lim_med  lim_mag_med  var_scale
+host_id                                                
+z0100_53.1169-27.8006  8.972668    29.017767        1.0
+z0109_53.1687-27.8170  7.886844    29.157808        1.0
+z0137_53.1768-27.8178  7.256901    29.262847        1.0
+
+Single-epoch completeness depth vs redshift:
+   z  mag_50pct  m_standard_candle  p_detect_std  mag_5pct
+ 3.0       29.5          30.190346      0.000000      28.0
+ 5.0       29.5          27.757272      0.906166      28.0
+ 8.0       29.5          27.914746      0.906166      28.0
+10.0       29.5          28.267638      0.735253      28.0
+12.0       29.5          29.250475      0.134684      28.0
+
+End-to-end injection recovery (fraction >=5 sigma):
+               mean  size
+z    mag                 
+5.0  26.0  0.982143    56
+     27.5  0.910714    56
+     29.0  0.410714    56
+     30.0  0.000000    56
+10.0 26.0  1.000000    56
+     27.5  0.928571    56
+     29.0  0.410714    56
+     30.0  0.000000    56
+12.0 26.0  0.982143    56
+     27.5  0.892857    56
+     29.0  0.446429    56
+     30.0  0.035714    56
+
+wrote validation/completeness_vs_magnitude.png

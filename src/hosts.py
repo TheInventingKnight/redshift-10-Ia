@@ -115,6 +115,13 @@ def run_field_cutouts(field, ra, dec, hosts, filt, size_arcsec=8.0, round_epoch=
     t0 = time.time()
     for k, aname in enumerate(names):
         url = need[aname]["file"]
+        # skip the (expensive) download if every host stamp is already cached
+        _row = dict(assoc_name=aname, file=url, exptime=need[aname]["exptime"],
+                    expstart=need[aname]["expstart"], filter=filt)
+        if all(os.path.exists(dja.cutout_key(_row, host_by_id[hid].ra, host_by_id[hid].dec,
+                                            size_arcsec))
+               for hid in need[aname]["hosts"] if hid in host_by_id):
+            continue
         sci_path = os.path.join(config.MOSAIC, os.path.basename(url))
         wht_path = os.path.join(config.MOSAIC, os.path.basename(url).replace("_sci.fits.gz", "_wht.fits.gz"))
         try:
@@ -255,27 +262,80 @@ def measure_at(diff, var, psf, x, y, search_px=2):
     return snr_best, amp_best, fa, fe
 
 
-def host_lightcurve(lcs, cx=None, cy=None, psf_fwhm_px=2.0):
-    """Full per-epoch difference light curve for one host (all epochs)."""
-    ref, ref_wht = make_reference(lcs)
-    ny, nx = ref.shape
+def host_lightcurve(lcs, cx=None, cy=None, psf_fwhm_px=2.0, loo=True):
+    """Per-epoch difference light curve for one host.
+
+    With ``loo=True`` the reference stack for epoch k excludes epoch k, so a
+    genuine transient is never partially subtracted against itself.
+    Both the PSF-matched difference amplitude and an independent raw aperture
+    measurement of the host are returned, together with the empirically
+    measured variance inflation of the difference image.
+    """
+    ny, nx = lcs[0]["sci"].shape
     x = cx if cx is not None else (nx - 1) / 2.0
     y = cy if cy is not None else (ny - 1) / 2.0
     rows = []
-    for l in lcs:
+    ref_full, refw_full = make_reference(lcs)
+    for k, l in enumerate(lcs):
+        if loo and len(lcs) > 2:
+            others = [ll for j, ll in enumerate(lcs) if j != k]
+            ref, ref_wht = make_reference(others)
+        else:
+            ref, ref_wht = ref_full, refw_full
         try:
             diff, var, kernel, psf = subtract_epoch(ref, ref_wht, l["sci"], l["wht"])
         except Exception as exc:
             rows.append(dict(expstart=l["expstart"], exptime=l["exptime"], assoc=l["assoc"],
-                             snr=np.nan, amp=np.nan, ap_flux=np.nan, ap_err=np.nan, err=str(exc)))
+                             snr=np.nan, amp=np.nan, ap_flux=np.nan, ap_err=np.nan,
+                             err=str(exc)))
             continue
-        s, a, fa, fe = measure_at(diff, var, psf, x, y)
+        scale = img.variance_scale(diff, var)
+        # peak of the raw (non-subtracted) host is used for the aperture centre
+        s, a, fa, fe = measure_at(diff, var * scale, psf, x, y)
+        # independent raw photometry of the host in this epoch
+        raw_var = 1.0 / np.where(l["wht"] > 0, l["wht"], np.inf)
+        rf, rfe = img.aperture_flux(l["sci"], raw_var, x, y, r_ap=3.0, r_ann=(8.0, 14.0))
         rows.append(dict(expstart=l["expstart"], exptime=l["exptime"], assoc=l["assoc"],
-                         snr=s, amp=a, ap_flux=fa, ap_err=fe, err=""))
+                         snr=s, amp=a, ap_flux=fa, ap_err=fe, var_scale=scale,
+                         raw_flux=rf, raw_err=rfe, err=""))
     lc = pd.DataFrame(rows).sort_values("expstart")
+    for col in ["snr", "amp", "ap_flux", "ap_err", "raw_flux", "raw_err", "var_scale"]:
+        lc[col] = pd.to_numeric(lc[col], errors="coerce")
     lc["amp_njy"] = lc["amp"] * NIJY
     lc["ap_njy"] = lc["ap_flux"] * NIJY
     lc["ap_err_njy"] = lc["ap_err"] * NIJY
+    lc["raw_njy"] = lc["raw_flux"] * NIJY
+    lc["raw_err_njy"] = lc["raw_err"] * NIJY
     lc["mag"] = img.njy_to_ab(lc["amp_njy"])
-    lc["mag_ap"] = img.njy_to_ab(lc["ap_njy"])
-    return lc, ref, ref_wht
+    lc["mag_raw"] = img.njy_to_ab(lc["raw_njy"])
+    return lc, ref_full, refw_full
+
+
+def lc_stats(lc):
+    """Summary statistics of one host light curve (systematics-aware)."""
+    ok = lc[np.isfinite(lc["snr"])]
+    out = dict(n_epochs=int(len(ok)))
+    if len(ok) == 0:
+        return out
+    snr = ok["snr"].to_numpy(float)
+    amp = ok["amp_njy"].to_numpy(float)
+    err = np.abs(amp / np.where(snr != 0, snr, np.nan))
+    out["max_abs_snr"] = float(np.nanmax(np.abs(snr)))
+    out["max_pos_snr"] = float(np.nanmax(snr))
+    out["n_epochs_snr5"] = int(np.nansum(snr > 5))
+    out["n_epochs_snr3"] = int(np.nansum(snr > 3))
+    out["chi2_red"] = float(np.nansum(snr ** 2) / max(len(snr) - 1, 1))
+    out["weighted_mean_njy"] = float(np.nansum(amp / err ** 2) / np.nansum(1 / err ** 2))
+    # raw-photometry variability: independent of any subtraction systematic
+    r = ok["raw_njy"].to_numpy(float)
+    re_ = ok["raw_err_njy"].to_numpy(float)
+    good = np.isfinite(r) & np.isfinite(re_) & (re_ > 0)
+    if good.sum() >= 2:
+        w = 1 / re_[good] ** 2
+        mu = np.sum(r[good] * w) / np.sum(w)
+        out["raw_chi2_red"] = float(np.sum(((r[good] - mu) / re_[good]) ** 2) / (good.sum() - 1))
+        out["raw_rms_njy"] = float(np.std(r[good]))
+        out["raw_med_njy"] = float(np.median(r[good]))
+        out["raw_med_err_njy"] = float(np.median(re_[good]))
+        out["raw_mag"] = float(img.njy_to_ab(np.median(r[good])))
+    return out

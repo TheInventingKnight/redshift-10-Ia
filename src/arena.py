@@ -25,7 +25,7 @@ def _band_weights(band_name, z_obs=True):
     """Bandpass response on a wavelength grid (for analytic model photometry)."""
     bp = sncosmo.get_bandpass(SNC[band_name])
     w = np.asarray(bp.wave, float)
-    t = np.asarray(bp.transmit, float)
+    t = np.asarray(bp(w), float)
     return w, t
 
 
@@ -37,8 +37,8 @@ def synth_flux_ratio(shape_fn, band_name, z):
     """
     w, t = _band_weights(band_name)
     f = shape_fn(w) * M.igm_transmission(w, z)
-    num = np.trapz(f * t * w, w)
-    den = np.trapz(t * w, w)
+    num = np.trapezoid(f * t * w, w)
+    den = np.trapezoid(t * w, w)
     return float(num / den) if den > 0 else 0.0
 
 
@@ -47,22 +47,18 @@ def synth_flux_ratio(shape_fn, band_name, z):
 # --------------------------------------------------------------------------- #
 
 def _snc_unit_flux(model_name, z, t0, times, bands, av=0.0):
-    """Predicted nJy for unit amplitude of an sncosmo model."""
+    """Predicted nJy for unit amplitude of an sncosmo model (IGM + dust applied)."""
     m = M.make_model(model_name, z, av=av)
     if "x0" in m.param_names:
         m.set(x0=1.0)
     elif "amplitude" in m.param_names:
         m.set(amplitude=1.0)
-    m.set(t0=float(t0))
     out = np.zeros(len(bands), dtype=float)
-    for b in sorted(set(bands)):
-        idx = [i for i, bb in enumerate(bands) if bb == b]
-        tt = np.asarray(times, float)[idx]
-        try:
-            f = np.asarray(m.bandflux(SNC[b], tt, zp=3631.0, zpsys="ab"), dtype=float)
-            out[idx] = 1e9 * np.nan_to_num(f, nan=0.0, posinf=0.0, neginf=0.0)
-        except Exception:
-            out[idx] = 0.0
+    for i, (b, t) in enumerate(zip(bands, times)):
+        key = SNC.get(b.replace("-CLEAR", "").upper())
+        if key is None:
+            continue
+        out[i] = M.band_flux_njy(m, key, float(t) - float(t0), z=z, av=av)
     return out
 
 

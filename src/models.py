@@ -46,6 +46,20 @@ class IGM(sncosmo.PropagationEffect):
         return wave, flux * igm_transmission(wave, self._parameters[0])
 
 
+def dust_transmission(wave_rest_angstrom, av, kind="ccm89"):
+    """Host/MW dust transmission curve evaluated at rest-frame wavelength."""
+    wave = np.asarray(wave_rest_angstrom, dtype=float)
+    if av <= 0:
+        return np.ones_like(wave)
+    cls = {"ccm89": sncosmo.CCM89Dust, "f99": sncosmo.F99Dust,
+           "od94": sncosmo.OD94Dust}[kind]
+    dust = cls()
+    dust.set(ebv=av / 3.1)
+    out = dust.propagate(wave, np.ones_like(wave), 0.0)
+    t = out[1] if isinstance(out, tuple) else out
+    return np.asarray(t, dtype=float)
+
+
 # --------------------------------------------------------------------------- #
 # Model library
 # --------------------------------------------------------------------------- #
@@ -76,22 +90,55 @@ M_PEAK_TYPICAL = {"Ia-salt3": -19.3, "IIP-nugent": -16.5, "IIL-nugent": -17.0,
 
 
 def make_model(model_name, z, av=0.0, mw_ebv=0.0):
-    """sncosmo model with IGM + host dust at redshift z."""
-    eff, names, frames = [IGM()], ["igm"], ["obs"]
-    if mw_ebv > 0:
-        eff.append(sncosmo.CCM89Dust())
-        names.append("mw")
-        frames.append("obs")
-    m = sncosmo.Model(source=sncosmo.get_source(SN_MODELS[model_name]),
-                      effects=eff, effect_names=names, effect_frames=frames)
+    """Bare sncosmo source model at redshift z.
+
+    Dust and IGM are applied explicitly in :func:`band_flux_njy` so that every
+    attenuation term is visible and testable, and so that bands that fall
+    outside a model's rest-frame range return zero flux rather than raising.
+    """
+    m = sncosmo.Model(source=sncosmo.get_source(SN_MODELS[model_name]))
     m.set(z=float(z))
-    if mw_ebv > 0:
-        for nm in ("ebv", "Av"):
-            if nm in m.param_names:
-                m.set(**{nm: mw_ebv})
     if av > 0 and "Av" in m.param_names:
         m.set(Av=av)
     return m
+
+
+def band_flux_njy(model, band, time, z=None, av=0.0, mw_ebv=0.0, dwave=5.0,
+                  igm=True):
+    """Model flux density (nJy) in one JWST band at observed time `time`.
+
+    Integrates  F_lambda(lambda_obs) * T_dust(rest) * T_IGM(obs) * T_MW(obs)
+    with the bandpass response, and returns 0 outside the model's rest-frame
+    coverage (i.e. an honest dropout).
+    """
+    bp = sncosmo.get_bandpass(band if not band.isupper() else band.lower())
+    z = float(model.get("z") if z is None else z)
+    wmin, wmax = float(bp.wave[0]), float(bp.wave[-1])
+    wave = np.arange(wmin, wmax + dwave, dwave)
+    rest = wave / (1.0 + z)
+    src = model.source
+    ok = (rest >= src.minwave()) & (rest <= src.maxwave())
+    if ok.sum() < 3:
+        return 0.0
+    wave, rest = wave[ok], rest[ok]
+    f = np.asarray(model._flux(float(time), wave), dtype=float).reshape(-1)
+    if f.size != wave.size:
+        return 0.0
+    f = np.nan_to_num(f)
+    if av > 0:
+        f = f * dust_transmission(rest, av)
+    if mw_ebv > 0:
+        f = f * dust_transmission(wave, mw_ebv)
+    if igm:
+        f = f * igm_transmission(wave, z)
+    trans = np.asarray(bp(wave), dtype=float)
+    den = np.trapezoid(trans * wave, wave)
+    if den <= 0:
+        return 0.0
+    f_lam = np.trapezoid(f * trans * wave, wave) / den           # erg/s/cm2/A
+    lam_mean = np.trapezoid(trans * wave * wave, wave) / den     # Angstrom
+    f_nu_cgs = f_lam * lam_mean ** 2 / 2.998e18
+    return float(1e9 * f_nu_cgs / 1e-23)                     # nJy
 
 
 # --------------------------------------------------------------------------- #
@@ -168,7 +215,13 @@ def constant_loglike(y, err):
 
 
 def bic(chi2, n_data, n_params):
-    return chi2 + n_params * np.log(max(n_data, 2))
+    """Bayesian information criterion (works elementwise on arrays/Series)."""
+    import numpy as _np
+    chi2 = _np.asarray(chi2, dtype=float)
+    n = _np.maximum(_np.asarray(n_data, dtype=float), 2.0)
+    k = _np.asarray(n_params, dtype=float)
+    out = chi2 + k * _np.log(n)
+    return float(out) if out.ndim == 0 else out
 
 
 def delta_bic(chi2_a, chi2_b, n_data, npar_a, npar_b):

@@ -1,0 +1,7 @@
+nohup: ignoring input
+[blind GOODS-S-deep-f444w] 10 epochs, roi 60.0" F444W
+   epoch 1/10
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
