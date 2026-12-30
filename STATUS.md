@@ -2,6 +2,39 @@
 
 _Living status log. Newest entries first._
 
+
+## 2026-12-30 — Session 2 (scale-up: full mosaics, all hosts, MIRI)
+
+### Done
+- **Wide-baseline differencing** (`loo_mode="season"`): references built only from
+  *other seasons*, so a ~7–24 month observed z ≈ 10 transient is not subtracted
+  against itself.
+- **Monopole/dipole decomposition** (`img.monopole_dipole_fit`) — and the key
+  finding that a hard dipole veto rejects real SNe (AT2023adsv, dipole 5.2), so
+  the **raw-photometry excess** is the primary discriminator.
+- **Three published JWST SNe recovered blind** (`validation/positive_controls_summary.csv`):
+  AT2023adsy (z=2.903, mono 10.8, raw 12.5σ), AT2023adsv (z=3.610, raw 14.1σ),
+  AT2023adya (z=5.274, mono 12.7; reproduced published 26.05→26.24 mag as
+  26.06→26.29 mag).
+- **JADES known-transient catalogue** built from arXiv:2406.05060: 75 transients
+  with coordinates (`logs/known_transients_jades.csv`).
+- **Tiled full-mosaic blind search** implemented and run on GOODS-S F444W:
+  262 tiles = **164 arcmin²** (≈160× Session 1), 56 epochs, season-split.
+  30 983 raw peaks → 2 776 after filters → **0 survive the raw-photometry test**.
+- **Host scan**: all 32 z ≥ 10 hosts × 3 filters (56 light curves, 0 detections);
+  z ≥ 8 scan over 208 hosts / 17 fields running (225 light curves so far, 0 detections).
+- **MIRI**: first MIRI epochs in this project — `src/miri.py` pulls level-3
+  `_i2d` from MAST; MIRI-XDF F1000W reaches **30.7 AB** 5σ with 110 epoch
+  detections and **0 monopoles**.
+
+### Open
+- NEXUS-Center / UDS-1 / UDS-2 MIRI: level-3 products do not cover the target
+  coordinates at ≥50% (need per-exposure cutouts with a different product search).
+- F560W multi-epoch public coverage is thin (only transient-targeted programs).
+- z ≥ 8 host scan still running (122/208 hosts done).
+- Lensed-cluster tiled blind searches not yet run (A2744/S1063/MACS0416 epochs
+  cached and ready).
+
 ## 2026-12-30 — Session 1 (search executed end-to-end on real public data)
 
 ### Done

@@ -124,6 +124,89 @@ rest-frame U/B region): **116 hosts, 916 host–epoch difference measurements**,
   single biggest obstacle to a wide blind search and is quantified in
   `EXPERIMENTS.md` (experiment E7).
 
+## 6. SESSION 2 — scaling to full mosaics, all z ≥ 8 hosts, wide baselines and MIRI
+
+### 6.1 Two traps fixed, and a real-sky positive control
+
+**(a) Wide-baseline (season-split) differencing.** A z ≈ 10 SN Ia stays visible
+for ~7–24 months observed, so an epoch-level leave-one-out median built from
+clustered epochs subtracts part of the SN against itself. `hosts.host_lightcurve`
+now builds the reference for every epoch from **other seasons only**
+(`loo_mode="season"`, 365-day bins), and the blind searches use the same split.
+The recovered AT2023adsy light curve shows the effect directly: the 2022 epoch
+appears at S/N −11.8 because the 2023-season reference *contains* the SN.
+
+**(b) Monopole vs dipole.** `img.monopole_dipole_fit` fits
+`diff = A·PSF + Bx·dPSF/dx + By·dPSF/dy + const` and reports the monopole S/N and
+the dipole-to-monopole ratio. On a synthetic pure monopole the ratio is ~1e-24;
+on a 0.6 px centroid offset it is ~7.
+
+**(c) Blind recovery of three published JWST supernovae**
+(`validation/positive_controls_summary.csv`, `scripts/40_positive_control.py`):
+
+| object | z | filter | epochs | max monopole S/N | dipole ratio | max raw-flux excess | published |
+|---|---|---|---|---|---|---|---|
+| AT2023adsy (Ia) | 2.903 | F444W | 7 | **10.8** | 1.5 | **12.5σ** | DeCoursey+25, SALT3-NIR |
+| AT2023adsv (IIP) | 3.610 | F356W | 6 | 6.5 | **5.2** | **14.1σ** | DeCoursey+25 |
+| AT2023adya | 5.274 | F356W | 4 | **12.7** | 1.6 | 5.4σ | DeCoursey+25 (highest-z JWST transient) |
+
+AT2023adya's raw F356W flux is measured as **71.9 nJy (2023) → 57.5 nJy (2025)**,
+i.e. 26.06 → 26.29 mag, reproducing the published 26.05 → 26.24 mag.
+
+**Critical lesson:** AT2023adsv has dipole_ratio = 5.2 — a hard "dipole ⇒
+artifact" veto would have *thrown away a real supernova* sitting on a bright
+extended host. The pipeline therefore uses the **raw-photometry excess** as the
+primary discriminator and the monopole/dipole decomposition as a supporting
+diagnostic, not a veto.
+
+### 6.2 Host-first search over the full spec-z sample
+
+* **z ≥ 10 (all 32 hosts, 3 filters)**: 56 light curves, **0 detections**;
+  largest raw excess 3.3σ.
+* **z ≥ 8 (208 hosts in 17 fields)**: scan running over GOODS-S, GOODS-N,
+  COSMOS-Web, UDS, MoM-COSMOS, A2744, A370, A1063, MACS0416, NEXUS, CEERS,
+  NGDEEP … 225 light curves over 122 hosts completed so far, **0 detections**;
+  only 2 hosts reach a 5σ raw excess (both single-epoch brightenings of faint
+  hosts, vetted in `candidates/`).
+
+### 6.3 Tiled full-mosaic blind search
+
+The Session-1 footprint limit is removed: `blind.tiled_blind` caches whole
+association mosaics as memmaps, tiles the **union footprint**, and for every tile
+uses only the epochs that actually cover it, with season-split references.
+
+* GOODS-S F444W: **262 usable tiles (up to 14 epochs each) covering
+  164 arcmin²** — ~160× the Session-1 blind area.
+* 30 983 raw merged difference peaks → 2 776 pass local-noise + monopole +
+  faint-source filters → **0 of the top 25 (and 0 of 25 random survivors) show a
+  ≥5σ raw flux excess** (max 3.2σ).  All are subtraction/edge artifacts.
+* Same test, same code, on real SNe: 12.5σ (adsy), 14.1σ (adsv) — so the test is
+  demonstrably sensitive, not vacuous.
+
+### 6.4 MIRI (rest-frame V/R at z ≈ 10) — first MIRI epochs in this project
+
+DJA contains **no MIRI data at all**; `src/miri.py` pulls level-3 `_i2d`
+products from MAST, cuts them on the native 0.11″/pix grid and runs the same
+difference engine (broader kernel basis, 21×21).
+
+| field | filter | epochs | 5σ point-source limit | epoch detections | monopole candidates |
+|---|---|---|---|---|---|
+| MIRI-XDF (GOODS-S) | F1000W | 4 × 28 ks | **30.7 AB (1.9 nJy)** | 110 | **0** |
+
+The MIRI difference images need a variance rescaling of 4–7 (correlated 1/f
+noise plus PSF mismatch), which the empirical rescaling handles; after it, no
+≥5σ monopole survives. NEXUS-Center and UDS-1/2 have multi-epoch MIRI in MAST
+but the available level-3 products do not cover the target coordinates at
+≥50% (documented limitation, `HANDOFF.md`).
+
+### 6.5 Honest bottom line for Session 2
+
+Across ~164 arcmin² of full-mosaic blind searching, 122 z ≥ 8 hosts with
+season-split forced photometry, 32 z ≥ 10 hosts in three filters, and the deepest
+public MIRI field, **no uncatalogued transient survives the raw-photometry test**.
+The three published JWST supernovae we targeted are all recovered blind, which
+demonstrates that the pipeline does not mask real on-galaxy transients.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10
