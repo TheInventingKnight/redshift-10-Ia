@@ -1,0 +1,104 @@
+nohup: ignoring input
+[bright2023] obsid 200061690: 12 cal files (1411 MB)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.854709 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845964 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693291248.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00001_nrcalong_cal.fits flux=+0.4978 +/- 0.0370 peak=0.130
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.854709 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845964 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693291248.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00001_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276779.429 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00002_nrcalong_cal.fits flux=+0.3799 +/- 0.0319 peak=0.137
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276780.333 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00002_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262436.189 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00003_nrcalong_cal.fits flux=+0.4624 +/- 0.0322 peak=0.138
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262437.080 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00003_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.024 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00004_nrcalong_cal.fits flux=+0.3711 +/- 0.0306 peak=0.124
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.916 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00004_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861255 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233532.799 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00005_nrcalong_cal.fits flux=+0.3840 +/- 0.0313 peak=0.136
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861254 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233533.694 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00005_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862882 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219121.884 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00006_nrcalong_cal.fits flux=+0.4134 +/- 0.0320 peak=0.135
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862881 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219122.780 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180223001_08101_00006_nrcblong_cal.fits: no coverage
+[quiet2022] obsid 224118091: 12 cal files (1411 MB)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to     9.677568 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.562908 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235526954.024 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_05201_00001_nrcalong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to     9.677568 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.562908 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235526954.024 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_05201_00001_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to     9.707726 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.574978 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235546978.478 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_05201_00002_nrcalong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to     9.707726 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.574978 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235546978.478 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_05201_00002_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to     9.737605 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.586928 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235566890.920 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_05201_00003_nrcalong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to     9.737605 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.586928 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235566890.920 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_05201_00003_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.215519 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.776769 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235895134.357 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_15201_00001_nrcalong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.215518 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.776768 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235895133.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_15201_00001_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.245771 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.788704 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235916526.087 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_15201_00002_nrcalong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.245770 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.788704 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235916524.883 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_15201_00002_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.276028 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.800632 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235937994.115 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_15201_00003_nrcalong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.276027 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.800631 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1235937992.905 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw01180027001_15201_00003_nrcblong_cal.fits: no coverage
+
+wrote validation/cal_audit_z0194.csv
+            n    flux   scatter       err      peak
+epoch                                              
+bright2023  6  0.4181  0.051313  0.031968  0.133303
