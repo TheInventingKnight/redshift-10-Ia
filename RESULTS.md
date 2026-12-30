@@ -229,11 +229,14 @@ list.  A vectorised implementation (`scripts/53_bulk_survivor_rawtest.py`,
 aperture photometry at all positions simultaneously per epoch) now runs the
 validated season-split raw-photometry excess test on **every** filtered peak:
 
-| field | filtered peaks | tested | raw excess ≥ 4.5σ | ≥ 5σ | max |
-|---|---|---|---|---|---|
-| GOODS-S F444W | 2 776 | **2 776** | 11 | 6 | 12.8σ |
-| Abell 2744 F444W | 2 812 | **2 812** | 3 | 1 | 5.5σ |
-| GOODS-N F444W | 4 340 | **4 340** | 10 | 7 | 95.5σ |
+| field | tiles / area | filtered peaks | tested | raw excess ≥ 4.5σ | ≥ 5σ | max |
+|---|---|---|---|---|---|---|
+| GOODS-S F444W | 262 / 45.5′² | 2 776 | **2 776** | 11 | 6 | 12.8σ |
+| Abell 2744 F444W | 158 / 27.4′² | 2 812 | **2 812** | 3 | 1 | 5.5σ |
+| GOODS-N F444W | 153 / 26.6′² | 4 340 | **4 340** | 10 | 7 | 95.5σ |
+| Abell S1063 F444W | 54 / 9.4′² | 7 514 | **7 514** | 1 | 0 | 4.54σ |
+| MACS J0416 F444W | 60 / 10.4′² | 2 189 | **2 189** | 0 | 0 | 4.30σ |
+| **total** | 687 / **119.3′²** | 19 631 | **19 631** | 25 | 14 | |
 
 Every survivor was then audited in the raw `_cal.fits` dithers.
 
@@ -248,6 +251,11 @@ mosaic could not reject.
 
 **Abell 2744.** No survivor above 5.5σ; all three ≥4.5σ peaks flash in the same
 2022-10 visit with zero flux in the other seasons — the same single-epoch pattern.
+
+**Abell S1063 and MACS J0416** (strong-lensing clusters): 7 514 + 2 189 peaks
+tested, **no peak reaches 5σ** (max 4.54σ in A1063 — a 219 → 300 nJy change of a
+26.5 mag object, i.e. 37 % but only 4.5σ).  No counter-image search was triggered
+because nothing survived.
 
 **GOODS-N.** 10 survivors, 7 above 5σ, all peaking at MJD 61143/61187 (the
 shallow TWINKLE program).  The 95.5σ peak (189.27826 +62.22276) is **absent from
@@ -277,9 +285,10 @@ z = 8.2 SN Ia peak, consistent with a SN well off peak or a nuclear flare.
 ### 7.3 Host scans (z = 3–8)
 
 Season-split forced photometry on the z = 3–8 NIRSpec sample in GOODS-S,
-GOODS-N, A2744, A S1063, MACS0416 and CEERS: **223 light curves over 143 hosts**
-completed (A2744 48, GOODS-N 63, A S1063 28, CEERS 4, GOODS-S running),
-**0 detections**, largest raw excess 5.6σ (one A2744 host, single-epoch).
+GOODS-N, A2744, A S1063, MACS0416 and CEERS: **399 light curves over 261 hosts**
+(GOODS-N 121, GOODS-S 118, A2744 96, A S1063 56, CEERS 8), **0 detections**,
+largest raw excess 5.6σ (one A2744 host, single-epoch).  Any confirmed SN Ia
+above z = 2.903 would have been a record; none was found.
 
 ### 7.4 MIRI F560W / F770W
 
@@ -296,14 +305,14 @@ result (5σ = 30.7 AB, 0 monopoles).
 
 ### 7.5 Quantitative volumetric upper limit (honest version)
 
-Searched solid angle (all tiled blind searches): GOODS-S 45.5 arcmin² +
-Abell 2744 27.4 arcmin² + GOODS-N 26.6 arcmin² = **99.5 arcmin² = 8.4 × 10⁻⁶ sr**.
-With the flat ΛCDM shell 8 < z < 12 (V = 6.5 × 10⁻⁴ Gpc³), a rest-frame 30-day
-visibility window, and 6–14 independent epochs per tile (T_eff = 5.4–12.6 yr at
-z = 10), zero detections give
+Searched solid angle (all tiled blind searches): GOODS-S 45.5 + A2744 27.4 +
+GOODS-N 26.6 + A S1063 9.4 + MACS J0416 10.4 = **119.3 arcmin² = 1.01 × 10⁻⁵ sr**
+(`validation/tiled_area.csv`).  With the flat ΛCDM shell 8 < z < 12
+(V = 7.8 × 10⁻⁴ Gpc³), a rest-frame 30-day visibility window and 6–14 independent
+epochs per tile (T_eff = 5.4–12.6 yr at z = 10), zero detections give
 
-> **R(z = 8–12) < 8.5 × 10² Gpc⁻³ yr⁻¹ (95 %, 3 events)**,
-> and **R(z = 3–8) < 5.9 × 10² Gpc⁻³ yr⁻¹**.
+> **R(z = 8–12) < 7.1 × 10² Gpc⁻³ yr⁻¹ (95 %, 3 events; 3.1 × 10² for 14 epochs)**,
+> and **R(z = 3–8) < 7.2 × 10² Gpc⁻³ yr⁻¹**.
 
 For comparison the measured SN Ia rate is ~2.5 × 10⁻⁴ Gpc⁻³ yr⁻¹ at z ≈ 1.
 **Our survey therefore has no constraining power on the volumetric SN Ia rate at

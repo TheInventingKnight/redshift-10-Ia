@@ -386,3 +386,126 @@ WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering cr
   58 light curves, 0 with a >=5 sigma raw excess (168s)
 
 [GOODS-S/F444W] 123 hosts
+[GOODS-S/F444W] 84 epochs x 123 hosts (baseline 1471 d)
+   epoch 1/84 @ 59852 (4s)
+   epoch 6/84 @ 59855 (20s)
+   epoch 11/84 @ 59857 (38s)
+   epoch 16/84 @ 59861 (55s)
+   epoch 21/84 @ 59873 (73s)
+   epoch 26/84 @ 59876 (91s)
+   epoch 31/84 @ 59913 (125s)
+   epoch 36/84 @ 60215 (144s)
+   epoch 41/84 @ 60218 (164s)
+   epoch 46/84 @ 60221 (185s)
+   epoch 51/84 @ 60226 (203s)
+   epoch 56/84 @ 60231 (221s)
+   epoch 61/84 @ 60264 (236s)
+   epoch 66/84 @ 60276 (250s)
+   epoch 71/84 @ 60310 (268s)
+   epoch 76/84 @ 60311 (283s)
+   epoch 81/84 @ 61323 (298s)
+  cutout sets for 118 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  118 light curves, 0 with a >=5 sigma raw excess (436s)
+
+[GOODS-S/F356W] 123 hosts
+[GOODS-S/F356W] 90 epochs x 123 hosts (baseline 1517 d)
+   epoch 1/90 @ 59852 (3s)
+   epoch 6/90 @ 59855 (18s)
+   epoch 11/90 @ 59860 (33s)
+   epoch 16/90 @ 59861 (48s)
+   epoch 21/90 @ 59875 (63s)
+   epoch 26/90 @ 59913 (77s)
+   epoch 31/90 @ 60218 (92s)
+   epoch 36/90 @ 60220 (107s)
+   epoch 41/90 @ 60226 (122s)
+   epoch 46/90 @ 60231 (137s)
+   epoch 51/90 @ 60264 (151s)
+   epoch 56/90 @ 60276 (164s)
+   epoch 61/90 @ 60310 (182s)
+   epoch 66/90 @ 60329 (197s)
+   epoch 71/90 @ 60997 (211s)
+   epoch 76/90 @ 61018 (225s)
+   epoch 81/90 @ 61075 (239s)
+   epoch 86/90 @ 61323 (256s)
+  cutout sets for 118 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  118 light curves, 0 with a >=5 sigma raw excess (419s)
+
+[MACS0416/F444W] 13 hosts
+[MACS0416/F444W] 9 epochs x 13 hosts (baseline 1191 d)
+   epoch 1/9 @ 59859 (3s)
+   epoch 6/9 @ 59985 (21s)
+  cutout sets for 13 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+  13 light curves, 0 with a >=5 sigma raw excess (41s)
+
+[MACS0416/F356W] 13 hosts
+[MACS0416/F356W] 7 epochs x 13 hosts (baseline 126 d)
+   epoch 1/7 @ 59859 (4s)
+   epoch 6/7 @ 59985 (21s)
+  cutout sets for 13 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  13 light curves, 0 with a >=5 sigma raw excess (33s)
