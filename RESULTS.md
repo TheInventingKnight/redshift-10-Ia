@@ -95,6 +95,23 @@ the spectroscopic redshift window in both cases. The archival tool finds
 position — the multi-year history needed for the "one-shot explosion vs
 flickering AGN" test is fully available.
 
+## 3c. Track 1 extension: F356W over 116 hosts at 5 ≤ z < 9
+
+Same machinery, F356W (rest-frame 0.32–0.59 µm at z = 5–9, i.e. the SN Ia
+rest-frame U/B region): **116 hosts, 916 host–epoch difference measurements**,
+102 epochs, baseline 1 517 d.
+
+* 5 hosts reach raw χ²_red > 5. All are explained and none survives:
+  * `z0194` (z_spec = 8.22): one 5 669 s epoch is 5σ brighter
+    (18.4 ± 0.8 nJy vs 13.5 nJy mean) — a 36 % brightening of a 28.5 mag galaxy.
+    A z = 8.2 SN Ia would add ~20 nJy (i.e. double the flux) for ~2 years
+    observed; this is neither the right amplitude nor the right duration.
+  * `z0353`, `z0335`, others: ≤ 10 % variations, χ²_red driven by single epochs.
+* **Lesson recorded in `EXPERIMENTS.md` (E17)**: shallow *grism-reference*
+  direct images (579–935 s) produced the largest subtraction residuals
+  (e.g. −140 nJy, S/N −34 at `z0194`). `dja.get_epochs` now excludes
+  associations whose name contains `grism` by default.
+
 ## 4. Blind difference imaging (Tracks 2/3/4)
 
 * 10-epoch blind search over the JADES-deep 60″×60″ ROI: 35 ≥5σ peaks, **all**

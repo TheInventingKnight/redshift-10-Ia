@@ -13,6 +13,7 @@
 - `raw_rms_over_err` = 0.5976729144441986
 - `raw_med_njy` = 58.211456313729286
 - `raw_mag` = 26.987544461163957
+- `chi2_constant` = 3.762567280956991
 - `label` = ARTIFACT
 
 ## Difference-photometry epochs

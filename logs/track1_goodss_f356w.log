@@ -12,3 +12,177 @@ zbin
 [GOODS-S/F356W] 102 epochs x 120 hosts (baseline 1517 d)
    epoch 1/102 @ 59852 (4s)
    epoch 6/102 @ 59855 (20s)
+   epoch 11/102 @ 59860 (36s)
+   epoch 16/102 @ 59861 (52s)
+   epoch 21/102 @ 59875 (68s)
+   epoch 26/102 @ 59913 (84s)
+   epoch 31/102 @ 60218 (99s)
+   epoch 36/102 @ 60224 (116s)
+   epoch 41/102 @ 60226 (133s)
+   epoch 46/102 @ 60236 (149s)
+   epoch 51/102 @ 60268 (164s)
+   epoch 56/102 @ 60297 (180s)
+   epoch 61/102 @ 60311 (196s)
+   epoch 66/102 @ 60598 (219s)
+   epoch 71/102 @ 60949 (238s)
+   epoch 76/102 @ 60949 (257s)
+   epoch 81/102 @ 60955 (274s)
+   epoch 86/102 @ 60998 (288s)
+   epoch 91/102 @ 61041 (303s)
+   epoch 96/102 @ 61323 (319s)
+   epoch 101/102 @ 61369 (333s)
+[GOODS-S/F356W] cutout sets for 116 hosts
+  z0087_53.1691-27.8029: n=10 maxSNR=3.08 rawChi2=1.30 (1s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  z0088_53.0408-27.8590: n=3 maxSNR=7.61 rawChi2=1.30 (0s)
+  z0095_53.1586-27.8341: n=9 maxSNR=3.85 rawChi2=1.98 (1s)
+  z0100_53.1169-27.8006: n=14 maxSNR=4.58 rawChi2=2.27 (1s)
+  z0101_53.1011-27.8831: n=4 maxSNR=3.12 rawChi2=0.07 (0s)
+  z0109_53.1687-27.8170: n=15 maxSNR=5.66 rawChi2=2.02 (1s)
+  z0110_53.0721-27.8419: n=4 maxSNR=5.33 rawChi2=2.41 (0s)
+  z0113_53.1090-27.9008: n=3 maxSNR=4.67 rawChi2=1.30 (0s)
+  z0114_53.2188-27.7900: n=2 maxSNR=1.43 rawChi2=0.92 (0s)
+  z0115_53.1760-27.8174: n=14 maxSNR=4.38 rawChi2=1.87 (1s)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  z0134_53.0672-27.8473: n=6 maxSNR=4.32 rawChi2=1.93 (0s)
+  z0135_53.0584-27.8849: n=6 maxSNR=2.49 rawChi2=1.45 (0s)
+  z0137_53.1768-27.8178: n=14 maxSNR=4.72 rawChi2=2.45 (1s)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+  z0139_53.1250-27.8684: n=3 maxSNR=4.81 rawChi2=0.24 (0s)
+  z0146_53.1589-27.7651: n=14 maxSNR=5.57 rawChi2=1.16 (1s)
+  z0147_53.1645-27.8022: n=9 maxSNR=3.56 rawChi2=0.49 (1s)
+  z0153_53.0704-27.8631: n=5 maxSNR=7.88 rawChi2=0.70 (0s)
+  z0154_53.1208-27.8702: n=2 maxSNR=1.62 rawChi2=2.42 (0s)
+  z0159_53.1835-27.7701: n=11 maxSNR=4.00 rawChi2=1.02 (1s)
+  z0187_53.1078-27.8129: n=7 maxSNR=3.43 rawChi2=0.25 (1s)
+  z0191_53.1022-27.8593: n=6 maxSNR=2.02 rawChi2=0.79 (0s)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+  z0194_53.1357-27.8388: n=4 maxSNR=33.79 rawChi2=8.36 (0s)
+  z0200_53.1368-27.8375: n=4 maxSNR=4.32 rawChi2=0.19 (0s)
+  z0201_53.0893-27.8727: n=7 maxSNR=2.97 rawChi2=2.36 (0s)
+  z0204_53.0758-27.8794: n=5 maxSNR=3.85 rawChi2=2.40 (0s)
+  z0218_53.0460-27.8540: n=2 maxSNR=1.17 rawChi2=0.63 (0s)
+  z0230_53.1172-27.8290: n=4 maxSNR=2.58 rawChi2=0.67 (0s)
+  z0231_53.1568-27.7672: n=13 maxSNR=6.01 rawChi2=1.48 (1s)
+  z0235_53.0667-27.8866: n=3 maxSNR=2.79 rawChi2=2.31 (0s)
+  z0237_53.0767-27.8896: n=4 maxSNR=2.99 rawChi2=0.19 (0s)
+  z0238_53.1039-27.8906: n=4 maxSNR=3.06 rawChi2=1.33 (0s)
+  z0239_53.0874-27.8604: n=6 maxSNR=6.70 rawChi2=2.10 (0s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  z0240_53.1056-27.8919: n=4 maxSNR=5.51 rawChi2=2.18 (0s)
+  z0241_53.0863-27.8594: n=6 maxSNR=5.40 rawChi2=2.28 (0s)
+  z0242_53.0865-27.8592: n=6 maxSNR=6.59 rawChi2=2.13 (0s)
+  z0243_53.0875-27.8546: n=6 maxSNR=7.07 rawChi2=1.91 (1s)
+  z0244_53.1138-27.8624: n=3 maxSNR=4.34 rawChi2=0.52 (0s)
+  z0245_53.0994-27.8804: n=4 maxSNR=5.17 rawChi2=0.99 (0s)
+  z0246_53.1199-27.9016: n=2 maxSNR=1.55 rawChi2=1.54 (0s)
+  z0259_53.0606-27.8660: n=3 maxSNR=4.97 rawChi2=0.50 (0s)
+  z0262_53.1775-27.8171: n=14 maxSNR=4.48 rawChi2=3.41 (1s)
+  z0263_53.0537-27.8779: n=8 maxSNR=5.21 rawChi2=2.03 (1s)
+  z0264_53.0603-27.8635: n=2 maxSNR=0.58 rawChi2=0.20 (0s)
+  z0302_53.1356-27.7918: n=13 maxSNR=4.42 rawChi2=3.40 (1s)
+  z0314_53.0593-27.8353: n=2 maxSNR=1.02 rawChi2=0.35 (0s)
+  z0320_53.1571-27.8371: n=7 maxSNR=4.00 rawChi2=0.90 (0s)
+  z0322_53.1335-27.7604: n=9 maxSNR=7.30 rawChi2=3.46 (1s)
+  z0326_53.1200-27.8565: n=2 maxSNR=1.77 rawChi2=1.28 (0s)
+  z0330_53.1202-27.8563: n=2 maxSNR=0.62 rawChi2=4.00 (0s)
+  z0335_53.0557-27.8688: n=4 maxSNR=10.18 rawChi2=1.75 (0s)
+  z0338_53.0545-27.8959: n=6 maxSNR=3.55 rawChi2=2.55 (0s)
+  z0339_53.0863-27.8240: n=4 maxSNR=1.93 rawChi2=0.11 (0s)
+  z0353_53.1726-27.7439: n=7 maxSNR=10.85 rawChi2=6.70 (1s)
+  z0363_53.1610-27.8235: n=10 maxSNR=3.07 rawChi2=0.83 (1s)
+  z0365_53.1566-27.7543: n=12 maxSNR=4.47 rawChi2=3.99 (1s)
+  z0386_53.1768-27.7968: n=11 maxSNR=5.60 rawChi2=3.27 (1s)
+  z0393_53.2004-27.7821: n=12 maxSNR=3.64 rawChi2=1.70 (1s)
+  z0396_53.1729-27.7977: n=9 maxSNR=3.16 rawChi2=0.90 (1s)
+  z0397_53.1474-27.8055: n=14 maxSNR=4.52 rawChi2=1.28 (1s)
+  z0398_53.1010-27.8758: n=4 maxSNR=4.20 rawChi2=2.13 (0s)
+  z0412_53.1432-27.8664: n=2 maxSNR=1.40 rawChi2=1.69 (0s)
+  z0417_53.1494-27.7882: n=9 maxSNR=6.12 rawChi2=2.38 (1s)
+  z0418_53.1834-27.7910: n=12 maxSNR=4.75 rawChi2=2.79 (1s)
+  z0420_53.1815-27.7695: n=10 maxSNR=4.71 rawChi2=2.03 (1s)
+  z0429_53.1139-27.8913: n=2 maxSNR=2.12 rawChi2=1.91 (0s)
+  z0434_53.0864-27.8455: n=5 maxSNR=3.14 rawChi2=2.10 (0s)
+  z0436_53.0817-27.8886: n=5 maxSNR=3.12 rawChi2=0.21 (0s)
+  z0462_53.1871-27.8013: n=10 maxSNR=3.33 rawChi2=0.64 (1s)
+  z0463_53.1551-27.8018: n=13 maxSNR=5.68 rawChi2=1.52 (1s)
+  z0490_53.1822-27.7718: n=11 maxSNR=6.35 rawChi2=1.67 (1s)
+  z0493_53.1863-27.7790: n=10 maxSNR=5.03 rawChi2=2.40 (1s)
+  z0495_53.1675-27.7720: n=11 maxSNR=3.98 rawChi2=1.34 (1s)
+  z0496_53.1801-27.7714: n=11 maxSNR=3.37 rawChi2=1.96 (1s)
+  z0498_53.1837-27.7940: n=12 maxSNR=4.55 rawChi2=1.21 (1s)
+  z0502_53.1911-27.7973: n=12 maxSNR=6.19 rawChi2=5.28 (1s)
+  z0503_53.1840-27.7978: n=10 maxSNR=4.51 rawChi2=1.39 (1s)
+  z0509_53.1840-27.8000: n=11 maxSNR=4.92 rawChi2=1.00 (1s)
+  z0511_53.1566-27.8001: n=11 maxSNR=3.93 rawChi2=1.90 (1s)
+  z0516_53.1529-27.8019: n=14 maxSNR=4.03 rawChi2=2.38 (1s)
+  z0521_53.1941-27.7684: n=12 maxSNR=2.89 rawChi2=0.78 (1s)
+  z0522_53.1867-27.7706: n=11 maxSNR=6.65 rawChi2=3.70 (1s)
+  z0523_53.1820-27.7781: n=11 maxSNR=4.17 rawChi2=2.07 (1s)
+  z0524_53.2040-27.7721: n=11 maxSNR=4.31 rawChi2=1.16 (1s)
+  z0525_53.1656-27.7727: n=12 maxSNR=3.84 rawChi2=2.37 (1s)
+  z0526_53.1617-27.7854: n=12 maxSNR=5.20 rawChi2=0.84 (1s)
+  z0527_53.1687-27.7372: n=4 maxSNR=4.81 rawChi2=3.11 (0s)
+  z0531_53.1648-27.7883: n=8 maxSNR=4.68 rawChi2=1.51 (1s)
+  z0533_53.1223-27.7977: n=15 maxSNR=5.39 rawChi2=1.96 (1s)
+  z0537_53.0754-27.8552: n=6 maxSNR=1.83 rawChi2=0.19 (0s)
+  z0539_53.1958-27.7472: n=5 maxSNR=5.49 rawChi2=1.72 (0s)
+  z0546_53.1183-27.7690: n=2 maxSNR=2.47 rawChi2=0.21 (0s)
+  z0557_53.0811-27.8869: n=5 maxSNR=2.10 rawChi2=0.72 (0s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  z0586_53.1661-27.8275: n=10 maxSNR=4.30 rawChi2=2.31 (1s)
+  z0600_53.1381-27.7819: n=10 maxSNR=3.27 rawChi2=0.93 (1s)
+  z0621_53.1178-27.9070: n=3 maxSNR=2.60 rawChi2=0.42 (0s)
+  z0649_53.1343-27.7689: n=14 maxSNR=3.83 rawChi2=1.97 (1s)
+  z0659_53.1282-27.7815: n=12 maxSNR=3.79 rawChi2=1.10 (1s)
+  z0685_53.1769-27.7816: n=8 maxSNR=3.50 rawChi2=0.60 (1s)
+  z0727_53.1830-27.7895: n=12 maxSNR=3.78 rawChi2=2.25 (1s)
+  z0734_53.1173-27.7641: n=2 maxSNR=4.98 rawChi2=15.07 (0s)
+  z0751_53.1060-27.8482: n=3 maxSNR=5.49 rawChi2=12.69 (0s)
+  z0758_53.0733-27.8806: n=5 maxSNR=7.42 rawChi2=2.89 (0s)
+  z0763_53.0991-27.8205: n=3 maxSNR=4.53 rawChi2=2.53 (0s)
+  z0767_53.1272-27.7866: n=15 maxSNR=3.62 rawChi2=0.93 (1s)
+  z0772_53.1456-27.7838: n=10 maxSNR=4.19 rawChi2=2.82 (1s)
+  z0777_53.1565-27.7673: n=12 maxSNR=3.42 rawChi2=1.04 (1s)
+  z0826_53.1774-27.7921: n=13 maxSNR=3.70 rawChi2=2.34 (1s)
+  z0834_53.1163-27.7619: n=3 maxSNR=3.95 rawChi2=3.38 (0s)
+  z0837_53.1182-27.7930: n=14 maxSNR=4.57 rawChi2=1.18 (1s)
+  z0843_53.2104-27.7823: n=11 maxSNR=4.99 rawChi2=2.09 (1s)
+  z0916_53.1558-27.8152: n=11 maxSNR=3.41 rawChi2=0.67 (1s)
+  z0920_53.1513-27.8191: n=10 maxSNR=2.40 rawChi2=0.56 (1s)
+  z0951_53.1629-27.7693: n=14 maxSNR=4.40 rawChi2=2.96 (1s)
+  z0957_53.0525-27.8874: n=5 maxSNR=4.94 rawChi2=1.34 (0s)
+  z0969_53.1691-27.7788: n=9 maxSNR=5.04 rawChi2=0.50 (1s)
+  z0983_53.1516-27.7879: n=9 maxSNR=3.79 rawChi2=1.52 (1s)
+wrote logs/hostlc_GOODS-S_F356W.csv (916 rows)
+              host_id  n_epochs  max_abs_snr  max_pos_snr  n_epochs_snr5   chi2_red  raw_chi2_red  raw_med_njy  raw_med_err_njy   raw_mag
+z0194_53.1357-27.8388         4    33.794712    26.127336              2 648.077598      8.364032    14.636993         0.818309 28.486436
+z0353_53.1726-27.7439         7    10.850945    10.850945              1  39.606873      6.700240    77.759076         0.826120 26.673188
+z0335_53.0557-27.8688         4    10.183083    10.183083              2  59.478427      1.749006    23.016609         1.024044 27.994962
+z0153_53.0704-27.8631         5     7.877515     7.877515              1  23.625546      0.703799     3.811108         0.620637 29.947437
+z0088_53.0408-27.8590         3     7.611162     7.611162              1  40.100711      1.304291     6.848488         0.798172 29.311079
+z0758_53.0733-27.8806         5     7.423899     7.423899              1  26.006227      2.892902    10.386530         0.737750 28.858889
+z0322_53.1335-27.7604         9     7.302659     6.852773              1  19.441298      3.461662    41.508560         1.605953 27.354721
+z0243_53.0875-27.8546         6     7.069121     7.069121              2  25.503692      1.908988     9.071290         0.675176 29.005893
+z0239_53.0874-27.8604         6     6.697155     2.659604              0  19.932055      2.100036    16.215204         0.695275 28.375260
+z0522_53.1867-27.7706        11     6.652752     6.652752              1  11.733884      3.699035     2.996523         0.869424 30.208521
+z0242_53.0865-27.8592         6     6.589778     6.589778              1  15.784996      2.128196    24.406921         0.700768 27.931283
+z0490_53.1822-27.7718        11     6.347508     6.347508              3  13.582549      1.672432     5.584539         0.883126 29.532597
+z0502_53.1911-27.7973        12     6.186167     6.186167              1  13.517130      5.284799    19.243961         0.825984 28.189329
+z0417_53.1494-27.7882         9     6.120847     6.120847              1  12.741604      2.383502     4.704639         0.894717 29.718750
+z0231_53.1568-27.7672        13     6.006128     6.006128              1  10.206243      1.480467     8.017507         0.856669 29.139967
+z0463_53.1551-27.8018        13     5.675053     3.603441              0   7.488868      1.517324    15.756498         0.794659 28.406416
+z0109_53.1687-27.8170        15     5.656171     5.656171              1   7.454299      2.022149     2.516053         0.869142 30.398266
+z0386_53.1768-27.7968        11     5.601031     5.163756              1  11.284882      3.265182     1.991007         1.629214 30.652384
+z0146_53.1589-27.7651        14     5.567845     4.603429              0  10.934389      1.156720    10.165690         0.863179 28.882223
+z0240_53.1056-27.8919         4     5.511011     2.428896              0  14.413324      2.175564     5.217212         1.031491 29.606469

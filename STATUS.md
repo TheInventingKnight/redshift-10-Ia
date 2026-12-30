@@ -31,8 +31,18 @@ _Living status log. Newest entries first._
   are subtraction residuals at bright sources; no off-source transient.
 - **Subtype gauntlet + reports** for 4 candidates in `candidates/` (all
   `ARTIFACT` by the data-driven rules; arena + P(z) + leaderboards included).
-- **Tests**: `pytest tests -q` — physics/unit tests incl. IGM dropout at z = 10,
-  kernel recovery, 5σ injection recovery, z = 10 Ia-vs-CCSN arena separation.
+- **Track 1 extension** (GOODS-S, F356W, 5 ≤ z < 9): 116 hosts, 916 host–epoch
+  measurements, 102 epochs → 5 hosts with raw χ²_red > 5, all traced to
+  single-epoch systematics (grism-reference direct images, now excluded).
+- **Lensed cluster** (Abell 2744, F444W): 18 z ≥ 8 hosts, 3–4 epochs each;
+  max difference S/N 3.4, no variability.
+- **Phase 4 vetting tools** (`src/vet.py`, `scripts/31_vet_position.py`):
+  multi-band SED, redshift-aware Lyman-break test, flat-prior photo-z with dust,
+  archival exposure history. Validated on JADES-GS-z14-0 (z = 14.08) and the
+  z = 8.22 host z0194 — both reproduce the expected break pattern and photo-z.
+- **Tests**: `pytest tests -q` — 12 passing (IGM dropout at z = 10, kernel
+  recovery, 5σ injection recovery, multiband Ia-vs-CCSN arena separation,
+  single-band degeneracy honesty, AB calibration round-trip).
 
 ### Not done / open
 - **MIRI F560W/F770W/F1000W multi-epoch differencing** — DJA has no MIRI;

@@ -1,7 +1,5 @@
 # z0194_53.1357-27.8388
 
-z_spec=8.22 host, difference S/N up to 17 but raw photometry constant
-
 **Label: `ARTIFACT`**
 
 ## Systematics gate (raw, un-subtracted host photometry)
@@ -15,6 +13,7 @@ z_spec=8.22 host, difference S/N up to 17 but raw photometry constant
 - `raw_rms_over_err` = 1.6413051402797476
 - `raw_med_njy` = 17.68321394920349
 - `raw_mag` = 28.28116261856016
+- `chi2_constant` = 163.53107421418258
 - `label` = ARTIFACT
 
 ## Difference-photometry epochs

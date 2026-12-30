@@ -67,13 +67,28 @@ def run(lc, host_id, z_host=None, outdir=None, title=None):
             pz = arena.p_of_z(df, "Ia-salt3")
             pz.to_csv(os.path.join(outdir, "p_of_z.csv"), index=False)
 
-    # label rules -- strictly data driven
+    # ---- label rules: strictly data driven, and conservative ----
+    # (1) the difference signal must also be present in the raw host photometry
+    #     (otherwise it is a PSF-subtraction residual),
+    # (2) at least one physical model must actually describe the light curve
+    #     (reduced chi2 < 3), otherwise the data are not a transient at all.
     label = "ARTIFACT"
-    if gate.get("raw_chi2_red", 0) < 2.5 and gate.get("n_snr5", 0) < 2:
-        label = "ARTIFACT"          # difference signal not present in raw photometry
-    elif gate.get("n_snr5", 0) >= 2 and gate.get("raw_chi2_red", 0) >= 2.5:
-        if not df.empty:
-            best = df.iloc[0]
+    chi2_const = np.nan
+    if good.sum() >= 3:
+        w = 1.0 / err[good] ** 2
+        mu = np.sum(flux[good] * w) / np.sum(w)
+        chi2_const = float(np.sum(((flux[good] - mu) * np.sqrt(w)) ** 2))
+    gate["chi2_constant"] = chi2_const
+    real_signal = (gate.get("raw_chi2_red", 0) >= 2.5) and (gate.get("n_snr5", 0) >= 2)
+    if not real_signal:
+        label = "ARTIFACT"
+    elif not df.empty:
+        best = df.iloc[0]
+        red_best = best.chi2 / max(best.n, 1)
+        gate["chi2_red_best_model"] = float(red_best)
+        if red_best > 3.0:
+            label = "ARTIFACT"          # no physical model describes the data
+        else:
             ia_bic = df[df.family == "Ia"]["bic"].min()
             non_ia = df[df.family != "Ia"]["bic"].min()
             if best.family == "Ia" and (non_ia - ia_bic) > 6:
@@ -132,12 +147,13 @@ def main():
     ap.add_argument("--tag", default="logs/hostlc_GOODS-S_F444W.csv")
     ap.add_argument("--host", required=True)
     ap.add_argument("--title", default="")
+    ap.add_argument("--outdir", default=None)
     args = ap.parse_args()
     lc = load_lc(args.tag, args.host)
     if lc.empty:
         print("host not found")
         return
-    gate, df, pz = run(lc, args.host, title=args.title)
+    gate, df, pz = run(lc, args.host, outdir=args.outdir, title=args.title)
     print(gate)
     if not df.empty:
         print(df.head(8)[["model", "family", "z", "chi2", "bic", "dbic"]].to_string(index=False))

@@ -171,7 +171,7 @@ def extract_cutout(sci_url, ra, dec, size_arcsec=12.0, keep_source=False):
 
 
 def get_epochs(ra, dec, filters=("F444W",), box_arcmin=0.3, round_epoch=30,
-               min_exptime=200.0, status_min=2, verbose=True):
+               min_exptime=200.0, status_min=2, verbose=True, exclude_grism=True):
     """Epoch table of usable public mosaics covering (ra, dec) for given filters."""
     df = assoc_mosaic(ra, dec, box_arcmin=box_arcmin, filters=filters, round_epoch=round_epoch)
     if df.empty:
@@ -181,6 +181,11 @@ def get_epochs(ra, dec, filters=("F444W",), box_arcmin=0.3, round_epoch=30,
     df = df[df["status"] >= status_min]
     df = df[df["exptime"] >= min_exptime]
     df = df[df["file"].str.contains("_sci.fits.gz", na=False)]
+    if exclude_grism:
+        # direct images taken as grism references are shallow and have a
+        # different effective PSF; they dominated the worst subtraction
+        # residuals in the first pass (see EXPERIMENTS.md E8/E17)
+        df = df[~df["assoc_name"].str.contains("grism", case=False, na=False)]
     df = df.sort_values("expstart").reset_index(drop=True)
     if verbose:
         print(f"[dja] {len(df)} usable epochs for ({ra:.4f},{dec:+.4f}) filters={filters}")
