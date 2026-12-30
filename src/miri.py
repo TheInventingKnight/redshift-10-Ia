@@ -40,7 +40,7 @@ def query_epochs(target_name=None, ra=None, dec=None, filt="F770W", arcmin=None,
               "s_ra", "s_dec", "filters", "proposal_id"]]
 
 
-def product_urls(obsid, filt, max_mb=150.0, log=print):
+def product_urls(obsid, filt, max_mb=1600.0, log=print):
     """Preferred level-3 i2d products for one observation."""
     from astroquery.mast import Observations
     o = Observations.query_criteria(obs_collection="JWST", obsid=int(obsid))
@@ -54,8 +54,10 @@ def product_urls(obsid, filt, max_mb=150.0, log=print):
         fn = str(row["productFilename"])
         if not fn.endswith("_i2d.fits"):
             continue
-        if filt.replace("-CLEAR", "").lower() not in fn.lower():
-            continue
+        # NOTE: per-exposure MIRI _i2d filenames carry no filter string; the
+        # observation metadata already guarantees the filter, so do not require
+        # it in the filename (that check silently dropped whole epochs).
+        _ = filt
         if float(row["size"]) / 1e6 > max_mb:
             continue
         out.append(dict(filename=fn, size_mb=float(row["size"]) / 1e6,
@@ -130,9 +132,9 @@ def miri_lightcurve(target_name, ra, dec, filt="F770W", size_arcsec=25.0,
         ep = ep.sort_values("t_exptime", ascending=False).head(max_epochs).sort_values("t_min")
     stamps = []
     for k, r in ep.reset_index(drop=True).iterrows():
-        prods = product_urls(r["obsid"], filt, max_mb=800.0, log=log)
+        prods = product_urls(r["obsid"], filt, max_mb=1600.0, log=log)
         cut, best = None, None
-        for cand in prods[:6]:
+        for cand in prods[:45]:
             dest = os.path.join(MIRI_CACHE, cand["filename"])
             try:
                 download(cand["dataURI"], dest)
@@ -196,9 +198,9 @@ def miri_blind(target_name, ra, dec, filt="F770W", size_arcsec=40.0,
         ep = ep.sort_values("t_exptime", ascending=False).head(max_epochs).sort_values("t_min")
     stamps = []
     for r in ep.reset_index(drop=True).itertuples():
-        prods = product_urls(r.obsid, filt, max_mb=800.0, log=lambda *a: None)
+        prods = product_urls(r.obsid, filt, max_mb=1600.0, log=lambda *a: None)
         cut, best = None, None
-        for cand in prods[:6]:
+        for cand in prods[:45]:
             dest = os.path.join(MIRI_CACHE, cand["filename"])
             try:
                 download(cand["dataURI"], dest)

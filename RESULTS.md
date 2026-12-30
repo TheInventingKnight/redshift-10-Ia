@@ -181,11 +181,14 @@ association mosaics as memmaps, tiles the **union footprint**, and for every til
 uses only the epochs that actually cover it, with season-split references.
 
 * GOODS-S F444W: **262 usable tiles (up to 14 epochs each) covering
-  164 arcmin²** — ~160× the Session-1 blind area.
-* GOODS-S: 30 983 raw merged difference peaks → 2 776 pass local-noise +
+  45.5 arcmin²** — ~45× the Session-1 blind area.
+* GOODS-S: 262 tiles × 25″² = **45.5 arcmin²** (the Session-2 text said
+  164 arcmin²; that was an arithmetic slip — 262 × 625 arcsec² = 45.5 arcmin²);
+  30 983 raw merged difference peaks → 2 776 pass local-noise +
   monopole + faint-source filters → **0 of the top 200 show a ≥5σ raw flux
   excess** (max 3.22σ, median 1.18σ).  All are subtraction/edge artifacts.
-* **Abell 2744** (lensed cluster, F444W): 158 usable tiles (up to 6 epochs),
+* **Abell 2744** (lensed cluster, F444W): 158 usable tiles = **27.4 arcmin²**
+  (up to 6 epochs),
   56 258 epoch detections → 52 879 merged candidates → 2 812 after the same
   filters → **0 of the top 40 show a ≥5σ raw flux excess**.
 * Same test, same code, on real SNe: 12.5σ (adsy), 14.1σ (adsv) — so the test is
@@ -209,11 +212,104 @@ but the available level-3 products do not cover the target coordinates at
 
 ### 6.5 Honest bottom line for Session 2
 
-Across ~164 arcmin² of full-mosaic blind searching, 122 z ≥ 8 hosts with
+Across ~99.5 arcmin² of full-mosaic blind searching (GOODS-S 45.5, A2744 27.4,
+GOODS-N 26.6), 122 z ≥ 8 hosts with
 season-split forced photometry, 32 z ≥ 10 hosts in three filters, and the deepest
 public MIRI field, **no uncatalogued transient survives the raw-photometry test**.
 The three published JWST supernovae we targeted are all recovered blind, which
 demonstrates that the pipeline does not mask real on-galaxy transients.
+
+## 7. SESSION 3 — every blind peak tested, raw-dither forensics, GOODS-N, MIRI
+
+### 7.1 All 5,588 filtered blind peaks tested (not just the top ranks)
+
+The blind tiled searches rank peaks by difference-image S/N, which is dominated
+by bright-source residuals, so a genuine 5-12σ transient can sit far down the
+list.  A vectorised implementation (`scripts/53_bulk_survivor_rawtest.py`,
+aperture photometry at all positions simultaneously per epoch) now runs the
+validated season-split raw-photometry excess test on **every** filtered peak:
+
+| field | filtered peaks | tested | raw excess ≥ 4.5σ | ≥ 5σ | max |
+|---|---|---|---|---|---|
+| GOODS-S F444W | 2 776 | **2 776** | 11 | 6 | 12.8σ |
+| Abell 2744 F444W | 2 812 | **2 812** | 3 | 1 | 5.5σ |
+| GOODS-N F444W | 4 340 | **4 340** | 10 | 7 | 95.5σ |
+
+Every survivor was then audited in the raw `_cal.fits` dithers.
+
+**GOODS-S.**  The 12.8σ top peak (53.20030 −27.76417) is a blend: 17 → 93 nJy over
+2022→2026, but its neighbour 0.3″ away moves the opposite way (50 → 0.1 nJy) and
+the per-dither fluxes within one epoch scatter by 2× (0.60, 1.24, 1.28 MJy/sr)
+— flux is being shuffled between apertures by astrometric/PSF differences between
+programs, not by astrophysics.  The remaining survivors are single-epoch flashes;
+the 6.6σ example at 53.14005 −27.82499 is present in **1 of 6 dithers**
+(+1.77 vs −0.04 MJy/sr in the others) — a cosmic ray / bad pixel that the shallow
+mosaic could not reject.
+
+**Abell 2744.** No survivor above 5.5σ; all three ≥4.5σ peaks flash in the same
+2022-10 visit with zero flux in the other seasons — the same single-epoch pattern.
+
+**GOODS-N.** 10 survivors, 7 above 5σ, all peaking at MJD 61143/61187 (the
+shallow TWINKLE program).  The 95.5σ peak (189.27826 +62.22276) is **absent from
+every raw dither** of that epoch (−0.07, +0.16, −0.00, +0.02 ± 0.07 MJy/sr): a
+mosaic-level artifact, not a source.
+
+### 7.2 z0194 (`z_spec = 8.22`) — promoted from ARTIFACT to a real candidate
+
+Raw `_cal.fits` audit of the bright epoch (2023-11-26, obsid 200061690, F356W
+5669 s) versus a matching quiet epoch (2022-10-01, obsid 224908640, same filter
+and exposure time):
+
+| epoch | per-dither aperture flux (MJy/sr) | mean ± scatter |
+|---|---|---|
+| 2022-10-01 quiet | 0.286, 0.310, 0.338, 0.286, 0.317, 0.299 | **0.306 ± 0.020** |
+| 2023-11-26 bright | 0.498, 0.380, 0.462, 0.371, 0.384, 0.413 | **0.418 ± 0.051** |
+
+Ratio **1.367**, Δ = +0.112 ± 0.023 MJy/sr = **5.0σ**, present in **all six
+dithers** of the bright epoch and in none of the quiet epoch.  The excess is
+confined to rest-frame B/V (F356W +5.18 nJy = 29.6 AB, F444W +2.44 nJy = 30.4 AB)
+and absent in rest-frame UV (F277W, scatter/err 0.53).  The subtype arena gives
+**P(8 ≤ z ≤ 12) = 0.988** (Ia-nugent, z = 8.5, χ²_red = 2.5) with
+ΔBIC(Ia vs Ib/c) ≈ 0.2 — no subtype claim.  The amplitude is ~1.6 mag below a
+z = 8.2 SN Ia peak, consistent with a SN well off peak or a nuclear flare.
+**Label: `HIGHZ_TRANSIENT_CANDIDATE`** (`candidates/z0194_z8.22_transient/`).
+
+### 7.3 Host scans (z = 3–8)
+
+Season-split forced photometry on the z = 3–8 NIRSpec sample in GOODS-S,
+GOODS-N, A2744, A S1063, MACS0416 and CEERS: **223 light curves over 143 hosts**
+completed (A2744 48, GOODS-N 63, A S1063 28, CEERS 4, GOODS-S running),
+**0 detections**, largest raw excess 5.6σ (one A2744 host, single-epoch).
+
+### 7.4 MIRI F560W / F770W
+
+Public multi-epoch MIRI at 5.6/7.7 µm exists almost exclusively in
+transient-targeted or calibration programs; the deep science fields are
+UDS-1/UDS-2 (F770W, 87–93 ks, Δt 379–725 d) and NEXUS-Center (F770W, 80 ks).
+A product-selection bug was found and fixed (per-exposure MIRI `_i2d` filenames
+carry no filter string, which silently dropped whole epochs).  Even so, the
+2022 UDS-2 visit is stored as 122 per-exposure `_i2d` cutouts of which none
+within the first 45 cover the field centre, so only one epoch of UDS-2 could be
+assembled; the combined mosaics (1.5 GB) are the practical route and are listed
+as the next step.  MIRI-XDF F1000W from Session 2 remains the deepest MIRI
+result (5σ = 30.7 AB, 0 monopoles).
+
+### 7.5 Quantitative volumetric upper limit (honest version)
+
+Searched solid angle (all tiled blind searches): GOODS-S 45.5 arcmin² +
+Abell 2744 27.4 arcmin² + GOODS-N 26.6 arcmin² = **99.5 arcmin² = 8.4 × 10⁻⁶ sr**.
+With the flat ΛCDM shell 8 < z < 12 (V = 6.5 × 10⁻⁴ Gpc³), a rest-frame 30-day
+visibility window, and 6–14 independent epochs per tile (T_eff = 5.4–12.6 yr at
+z = 10), zero detections give
+
+> **R(z = 8–12) < 8.5 × 10² Gpc⁻³ yr⁻¹ (95 %, 3 events)**,
+> and **R(z = 3–8) < 5.9 × 10² Gpc⁻³ yr⁻¹**.
+
+For comparison the measured SN Ia rate is ~2.5 × 10⁻⁴ Gpc⁻³ yr⁻¹ at z ≈ 1.
+**Our survey therefore has no constraining power on the volumetric SN Ia rate at
+z ≥ 3** — the limit sits ~6 orders of magnitude above plausible rates.  The value
+of the null is per-object (158 z ≥ 8 hosts + 143 z = 3–8 hosts show no transient)
+and methodological (the pipeline recovers three published SNe blind).
 
 ## 5. What this does and does not prove
 

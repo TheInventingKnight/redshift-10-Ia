@@ -3,6 +3,33 @@
 _Living status log. Newest entries first._
 
 
+
+## 2026-12-30 — Session 3 (all blind peaks tested, raw-dither forensics)
+
+### Done
+- **All 5,588 filtered blind peaks raw-tested** (GOODS-S 2 776, A2744 2 812,
+  GOODS-N 4 340 — 9,928 peaks in total): 24 peaks at ≥4.5σ, all audited.
+- **Raw `_cal.fits` dither audits**: GOODS-S 6.6σ flash present in 1 of 6
+  dithers (CR); 12.8σ "rise" is a blend/astrometry shuffle (2× per-dither
+  scatter); GOODS-N 95.5σ peak absent from all 4 dithers (mosaic artifact).
+- **z0194 promoted to `HIGHZ_TRANSIENT_CANDIDATE`**: 5.0σ real brightening in
+  all six raw dithers (0.418 ± 0.051 vs 0.306 ± 0.020 MJy/sr), confined to
+  rest-frame B/V, P(8 ≤ z ≤ 12) = 0.988.
+- **GOODS-N tiled blind search**: 153 tiles = 26.6 arcmin², 40 566 peaks.
+- **z = 3–8 host scan**: 223 light curves / 143 hosts, 0 detections.
+- **MIRI**: product-selection bug fixed; deep F770W fields inventoried; UDS-2
+  only one epoch assemblable (documented).
+- **Volumetric limit**: R(8 < z < 12) < 8.5e2 Gpc⁻³ yr⁻¹ (95%) — honest statement
+  that the survey cannot constrain the rate (≈6 orders above plausible values).
+- **Arithmetic correction**: the tiled blind area is 45.5 arcmin² (GOODS-S),
+  not 164 arcmin² as stated in Session 2; total 99.5 arcmin².
+
+### Open
+- GOODS-N raw-tested survivors all trace to the shallow TWINKLE mosaics; a
+  per-dither veto inside the tiled search would remove them automatically.
+- MIRI UDS-1/UDS-2 and NEXUS-Center need the 0.7–1.5 GB combined mosaics.
+- Lensed-cluster tiled searches for A S1063 / MACS0416 / MACS0417 not yet run.
+
 ## 2026-12-30 — Session 2 (scale-up: full mosaics, all hosts, MIRI)
 
 ### Done
