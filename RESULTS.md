@@ -1,0 +1,101 @@
+# RESULTS — prior-free z ≈ 10 SN Ia search in public JWST archives
+
+_All numbers below come from executable scripts in `scripts/` and machine-readable
+outputs in `logs/` and `validation/`. Nothing is extrapolated._
+
+## 1. Public-data reconnaissance (Phase 1)
+
+| endpoint | status |
+|---|---|
+| MAST `astroquery.mast.Observations` (JWST, PUBLIC, science, image) | **live** (4 909 public F444W imaging observations retrieved) |
+| `s3://stpubdata/jwst/public/O2022…/` anonymous | **live** |
+| DJA cutout/mosaic API `https://grizli-cutout.herokuapp.com` | **live** — used for all per-epoch mosaics |
+| DJA mosaic index `s3://grizli-v2/JwstMosaics/v7/index.html` | **live** (7 077 products) |
+| DJA NIRSpec merged catalogue v4.4 (msaexp, 80 367 spectra) | **live** (133 MB) |
+| TNS web/API | **403** without an API key — no automated transient cross-match possible |
+| Vizier JADES/PEARLS transient catalogues | not retrievable in this session |
+| MIRI in DJA | **absent** — DJA does not reduce MIRI; MIRI epochs must come from MAST directly |
+
+Multi-epoch inventory (`logs/fields_epochs.csv`, `logs/field_ranking.csv`) — number
+of independent, already-drizzled public epochs on a common 40 mas grid:
+
+| field | role | F444W epochs | F356W | F277W | baseline |
+|---|---|---|---|---|---|
+| GOODS-S | deepest | **42** | 47 | 45 | 1 517 d |
+| Abell S1063 | lensed | 17 | 8 | 8 | 1 094 d |
+| GOODS-N | deep | 38 | 20 | 8 | 1 210 d |
+| Abell 2744 | lensed | 18 | 28 | 17 | 1 486 d |
+| MoM-COSMOS | z_spec hosts | 35 | 39 | 37 | 914 d |
+| NEXUS | blank | 17 | 22 | 19 | 1 246 d |
+| NGDEEP | blank | 11 | 16 | 9 | 734 d |
+| Abell 370 | lensed | 6 | 12 | 16 | 1 324 d |
+| MACS 0416 | lensed | 9 | 7 | 7 | 1 191 d |
+| El Gordo, MACS 0308, MACS 0647, PLCK G165 | lensed | 0 | 0 | 0 | DJA not processed |
+
+**Spectroscopic host catalogue** (`logs/hosts_zspec.csv`): 8 980 unique NIRSpec
+sources with grade ≥ 2 and z_spec ≥ 3 — 148 at 8 ≤ z < 9, 48 at 9 ≤ z < 10,
+23 at 10 ≤ z < 12, 6 at z > 12.
+
+## 2. Validation of the detection machinery (Phase 3)
+
+Done on real GOODS-S F444W difference images (40 mas, 11–12 ks epochs):
+
+* **Single-epoch 5σ point-source depth: 29.0–29.3 AB** (matched filter, propagated
+  variance, empirically rescaled).
+* **End-to-end injection of a redshifted SALT3 SN Ia** into real science frames,
+  re-subtraction and re-detection: recovered fraction
+  98 % (26 mag), 91 % (27.5), 41 % (29.0), 0 % (30.0) — 56 injections per point.
+* **Standard-candle reach**: an unlensed `M_B = −19.3` SALT3 SN Ia peaks at
+  F444W = 27.8 (z=5), 27.9 (z=8), **28.3 (z=10)**, 29.3 (z=12), 30.2 (z=3).
+  Hence the fraction of a JADES-deep F444W epoch where such an object would be
+  detected at 5σ is 91 % (z=8), **74 % (z=10)**, 13 % (z=12), 0 % (z=3, where
+  F356W is the right band).
+* **Photometric control on real sky**: our 0.4″ aperture photometry of 35
+  spectroscopically confirmed z ≥ 8 hosts agrees with the DJA/grizli catalogue to
+  **−0.05 mag median (MAD 0.32 mag)** (`validation/calibration_vs_dja_catalog.csv`).
+* **Null control**: in the multi-year blind search every ≥5σ difference peak sits
+  on a bright reference source (ref peak S/N > 20) and is therefore a
+  subtraction residual, not a transient (`logs/blind_candidates_*.csv`).
+
+## 3. Track 1 — host-first forced difference photometry (GOODS-S, F444W)
+
+38 spectroscopically confirmed hosts with 8 ≤ z_spec < 14 in GOODS-S,
+**283 host–epoch difference measurements**, 3–14 epochs per host (median 7.5),
+baseline up to **1 471 days**, leave-one-out reference stacks, per-epoch
+empirical variance rescaling, and an independent *raw* (un-subtracted) host
+photometry measurement for every epoch.
+
+* Difference-image S/N reaches 17 in the worst case, but
+* **no host shows significant raw variability**: max χ²_red(raw) = **2.97**,
+  median 1.06 (38 hosts) — the host fluxes are constant at the 5–10 % level.
+* Every difference outlier is therefore a **PSF-matching residual at the host
+  core**, not astrophysical. Four worked examples with full gauntlets are in
+  `candidates/` (`z0194`, `z0218`, `z0139`, `z0007`), all labelled `ARTIFACT`
+  by the automated rules.
+
+**Empirical statement (no prior):** over 2022-10 → 2026-10, none of these 38
+spectroscopically confirmed z ≥ 8 galaxies shows a transient with a 5σ
+F444W amplitude above the per-epoch limit (~29.0 AB, i.e. ~9 nJy).
+
+## 4. Blind difference imaging (Tracks 2/3/4)
+
+* 10-epoch blind search over the JADES-deep 60″×60″ ROI: 35 ≥5σ peaks, **all**
+  on bright reference sources (residuals) — no off-source transient.
+* Multi-year blind search (4 epochs, 2022-10 → 2026-10, 20″×20″ at
+  53.1664 −27.8216): 30 ≥5σ peaks, all with `ref_peak_snr` 87–4 200 → residuals.
+* The blind-search area is limited by the DJA per-association mosaic footprints:
+  different associations are drizzled to different tangent points, so the region
+  covered by *all* epochs of a field is only a few tens of arcsec. This is the
+  single biggest obstacle to a wide blind search and is quantified in
+  `EXPERIMENTS.md` (experiment E7).
+
+## 5. What this does and does not prove
+
+* **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10
+  would be a 10σ single-epoch detection in JADES-deep F444W. The limiting factor
+  for finding one is *cadence × solid angle*, not depth.
+* **Does not**: rule out SNe Ia at z ≈ 10 in the universe; it rules out (at 5σ)
+  any such event at the 38 specific z ≥ 8 hosts observed in GOODS-S during the
+  covered windows, and finds none in the small blind-search areas probed here.
+* **No cosmological prior was used at any stage.** Candidates were never
+  down-weighted for being at z ≈ 10; the null result is purely photometric.

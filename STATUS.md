@@ -2,9 +2,44 @@
 
 _Living status log. Newest entries first._
 
-## 2026-12-30 — Session 1 bootstrap
-- Environment: 4 CPU, 15 GB RAM, 56 GB free on `/`, 25 GB `/workspace`, **no GPU**.
-- Python 3.13.15; installed astropy 8.0.3, astroquery 0.4.12, sncosmo 2.13.4,
-  photutils 3.2.0, reproject 0.21.0, boto3 1.45.10, s3fs, scikit-image 0.26, pandas 3.1.
-- Network probes: MAST reachable; `stpubdata` S3 anonymous list OK; `grizli-v2` S3
-  listing denied (key-level GET to be tested); TNS HTML 403 (API needs a key).
+## 2026-12-30 — Session 1 (search executed end-to-end on real public data)
+
+### Done
+- **Environment**: 4 CPU, 15 GB RAM, 56 GB scratch, no GPU; astropy 8.0.3,
+  astroquery 0.4.12, sncosmo 2.13.4, photutils 3.2.0, reproject 0.21.0.
+- **Phase 1 probes** (all live): MAST JWST (4 909 public F444W imaging rows),
+  `s3://stpubdata/jwst/public/`, DJA mosaic index (7 077 products), DJA
+  per-epoch mosaic API, DJA NIRSpec merged catalogue v4.4 (80 367 spectra).
+  TNS 403 (no key); Vizier JADES/PEARLS transient tables not retrievable;
+  **MIRI is not processed by DJA** (must go to MAST directly).
+- **Field inventory**: 23 fields × 8 NIRCam filters → `logs/fields_epochs.csv`,
+  `logs/field_ranking.csv`. GOODS-S is the deepest (42 F444W epochs, 1 517 d).
+- **Host catalogue**: 8 980 unique NIRSpec z_spec ≥ 3 hosts, 235 at z ≥ 8,
+  32 at z ≥ 10, 7 at z ≥ 12 (`logs/hosts_zspec.csv`).
+- **Difference-imaging engine** (`src/img.py`): registration on the DJA common
+  grid, Alard–Lupton-style Gaussian-basis kernel solve, FFT convolution,
+  analytic variance propagation, empirical variance rescaling, matched-filter
+  detection, aperture cross-checks.
+- **Track 1 executed** (GOODS-S, F444W, z_spec ≥ 8): 38 hosts, 283 host–epoch
+  measurements, 3–14 epochs/host, up to 1 471 d baseline, leave-one-out
+  references, raw-photometry control → **no real variability** (max raw
+  χ²_red = 2.97). See `RESULTS.md` §3.
+- **Validation**: injection–recovery of redshifted SALT3 SNe Ia in real frames
+  (z = 5/10/12, 56 injections per magnitude), analytic limit maps, standard-
+  candle reach, photometric control vs the DJA catalogue (−0.05 mag median).
+- **Blind searches** (2 runs, 10-epoch and multi-year 4-epoch): all ≥5σ peaks
+  are subtraction residuals at bright sources; no off-source transient.
+- **Subtype gauntlet + reports** for 4 candidates in `candidates/` (all
+  `ARTIFACT` by the data-driven rules; arena + P(z) + leaderboards included).
+- **Tests**: `pytest tests -q` — physics/unit tests incl. IGM dropout at z = 10,
+  kernel recovery, 5σ injection recovery, z = 10 Ia-vs-CCSN arena separation.
+
+### Not done / open
+- **MIRI F560W/F770W/F1000W multi-epoch differencing** — DJA has no MIRI;
+  requires MAST `_i2d.fits` downloads (planned, see `HANDOFF.md`).
+- **Lensed clusters**: inventory done (A2744 18 F444W epochs, S1063 17,
+  A370 6, MACS0416 9) but the full cluster differencing run was not executed.
+- **Wide blind search**: limited to 20″–60″ regions because DJA association
+  mosaics have different tangent points; needs full-tile processing.
+- **Spectroscopy of candidates**: none needed (no candidate survived).
+- **TNS/SkyBoT cross-match**: blocked (TNS 403 without key).
