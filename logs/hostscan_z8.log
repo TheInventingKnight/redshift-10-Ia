@@ -474,3 +474,83 @@ WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofin
    epoch 31/62 @ 60154 (87s)
    epoch 36/62 @ 60154 (95s)
    epoch 41/62 @ 60164 (110s)
+   epoch 46/62 @ 60166 (124s)
+   epoch 51/62 @ 60166 (135s)
+   epoch 56/62 @ 60167 (147s)
+   epoch 61/62 @ 60509 (161s)
+  cutout sets for 36 hosts
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  36 light curves, 0 with a >=5 sigma raw excess (243s)
+
+[UDS/F356W] 38 hosts
+[UDS/F356W] 64 epochs x 38 hosts (baseline 1228 d)
+   epoch 1/64 @ 59790 (3s)
+   epoch 6/64 @ 59961 (17s)
+   epoch 11/64 @ 59966 (30s)
+   epoch 16/64 @ 59967 (43s)
+   epoch 21/64 @ 59967 (57s)
+   epoch 26/64 @ 60153 (70s)
+   epoch 31/64 @ 60154 (83s)
+   epoch 36/64 @ 60154 (92s)
+   epoch 41/64 @ 60164 (105s)
+   epoch 46/64 @ 60166 (119s)
+   epoch 51/64 @ 60166 (130s)
+   epoch 56/64 @ 60167 (141s)
+   epoch 61/64 @ 60509 (155s)
+  cutout sets for 36 hosts
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  36 light curves, 0 with a >=5 sigma raw excess (218s)

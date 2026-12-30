@@ -6,6 +6,7 @@ import os
 import sys
 
 import numpy as np
+import pandas as pd
 import pytest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -169,3 +170,59 @@ def test_drw_and_constant_likelihoods():
     ll_c = models.constant_loglike(y, err)
     ll_d = models.best_drw_loglike(t, y, err)
     assert ll_d >= ll_c - 20  # DRW cannot be catastrophically worse
+
+
+# --------------------------------------------------------------------------- #
+# Session 2: wide-baseline references, monopole/dipole, raw-excess statistic
+# --------------------------------------------------------------------------- #
+
+def test_monopole_dipole_separation():
+    psf = img.gauss_kernel((11, 11), 1.1)
+    ny = nx = 41
+    var = np.full((ny, nx), 1.0)
+    mono = np.zeros((ny, nx))
+    mono[15:26, 15:26] += 5.0 * psf
+    md = img.monopole_dipole_fit(mono, var, psf, 20, 20)
+    assert md["dipole_ratio"] < 0.1
+    assert abs(md["mono"] - 5.0) < 0.1
+    shifted = np.zeros((ny, nx))
+    shifted[15:26, 15:26] += 5.0 * psf
+    dip = img.shift_subpix(shifted, 0.6, 0.0) - shifted
+    md2 = img.monopole_dipole_fit(dip, var, psf, 20, 20)
+    assert md2["dipole_ratio"] > 2.0
+    assert abs(md2["mono"]) < 1.0
+
+
+def test_season_split_groups_by_year():
+    from src import hosts as H
+    lcs = [dict(expstart=t) for t in (59850.0, 59851.0, 60220.0, 60950.0)]
+    seasons = H.season_split(lcs, bin_days=365)
+    assert len(seasons) == 3
+    assert len(seasons[163]) == 2
+
+
+def test_raw_excess_recovers_injected_transient():
+    """A source that brightens by 10 sigma in one season must be flagged."""
+    from src import hosts as H
+    lc = pd.DataFrame(dict(
+        expstart=[59850.0, 59860.0, 60220.0, 60230.0],
+        raw_njy=[10.0, 10.2, 20.0, 19.8],
+        raw_err_njy=[0.5, 0.5, 0.5, 0.5],
+    ))
+    lc["season"] = (lc.expstart // 365).astype(int)
+    out = H.raw_excess_snr(lc)
+    assert np.nanmax(out.raw_excess_snr) > 10.0
+    assert abs(out.quiet_flux_njy.iloc[0] - 10.1) < 0.2
+
+
+def test_raw_excess_rejects_constant_source():
+    from src import hosts as H
+    rng = np.random.default_rng(4)
+    lc = pd.DataFrame(dict(
+        expstart=[59850.0, 59860.0, 60220.0, 60230.0, 60950.0],
+        raw_njy=10.0 + rng.normal(0, 0.5, 5),
+        raw_err_njy=np.full(5, 0.5),
+    ))
+    lc["season"] = (lc.expstart // 365).astype(int)
+    out = H.raw_excess_snr(lc)
+    assert np.nanmax(out.raw_excess_snr) < 4.0

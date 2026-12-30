@@ -163,11 +163,16 @@ diagnostic, not a veto.
 
 * **z ≥ 10 (all 32 hosts, 3 filters)**: 56 light curves, **0 detections**;
   largest raw excess 3.3σ.
-* **z ≥ 8 (208 hosts in 17 fields)**: scan running over GOODS-S, GOODS-N,
-  COSMOS-Web, UDS, MoM-COSMOS, A2744, A370, A1063, MACS0416, NEXUS, CEERS,
-  NGDEEP … 225 light curves over 122 hosts completed so far, **0 detections**;
-  only 2 hosts reach a 5σ raw excess (both single-epoch brightenings of faint
-  hosts, vetted in `candidates/`).
+* **z ≥ 8 (208 hosts in 17 fields) — completed**: **297 light curves over 158
+  unique hosts in 16 fields** (GOODS-S 39, UDS 36, MoM-COSMOS 18, GOODS-N 16,
+  COSMOS-Web 14, NGDEEP 7, MACS0416 6, MACS1149 5, A2744 4, A370 4, RXJ2129 3,
+  MACS0417 2, plus CEERS/A1063/NEXUS/SMACS0723). **0 detections.** Only two hosts
+  reach a 5σ raw excess, both vetted and both rejected:
+  * `z0194` (GOODS-S, z_spec = 8.22, F356W): one 5 669 s epoch 36 % brighter
+    (18.4 ± 0.8 vs 13.5 nJy). A z = 8.2 SN Ia would add ~21 nJy, i.e. ~4× the
+    observed excess; the arena cannot fit any physical model (χ²_red ≈ 37).
+  * `z0118` (COSMOS-Web, F444W): a 23.5 mag source varying by 1 % with a pure
+    dipole residual (dipole ratio 15) — photometric systematics on a bright host.
 
 ### 6.3 Tiled full-mosaic blind search
 

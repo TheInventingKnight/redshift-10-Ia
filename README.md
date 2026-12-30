@@ -22,6 +22,10 @@ at high redshift.
 | hosts with real (raw-photometry) variability | **0** (max raw χ²_red = 2.97) |
 | surviving z ≈ 10 SN Ia candidates | **0** — every ≥5σ difference peak is a PSF-subtraction residual at a bright source |
 | photometric control vs DJA catalogue | **−0.05 mag** median offset (35 hosts) |
+| **session 2**: published JWST SNe recovered blind | **3/3** — AT2023adsy (z=2.903, mono 10.8σ), AT2023adsv (z=3.610, raw 14.1σ), AT2023adya (z=5.274, mono 12.7σ, published 26.05→26.24 mag reproduced as 26.06→26.29) |
+| **session 2**: tiled full-mosaic blind area | **164 arcmin²** (262 tiles, GOODS-S F444W, 56 epochs, season-split) |
+| **session 2**: z ≥ 8 hosts scanned | **158 hosts / 297 light curves / 16 fields → 0 detections** |
+| **session 2**: MIRI F1000W 5σ depth | **30.7 AB (1.9 nJy)**; 110 epoch detections, 0 monopoles |
 
 The archive is deep enough: the limiting factor for finding a z ≈ 10 SN Ia is
 cadence × solid angle, not sensitivity. See `RESULTS.md` §5 for exactly what this
