@@ -119,3 +119,45 @@ python3 scripts/60_miri_search.py --target MIRI-XDF-new --ra 53.155 \
   without it every bright source is a "detection".
 * Bright-source residuals have tiny formal errors and enormous formal S/N; the
   local MAD-based S/N and the raw-photometry test are the honest discriminators.
+
+## Session 3 additions
+
+### What now exists
+* `scripts/53_bulk_survivor_rawtest.py` — vectorised season-split raw-photometry
+  test of **every** filtered blind peak (aperture photometry at all positions at
+  once per epoch).  Used on 19 631 peaks across 5 fields.
+* `scripts/70_cal_dither_audit.py` — per-dither `_cal.fits` forensics (streams
+  level-2 exposures from MAST, measures each dither, deletes the file).
+* `scripts/54_inspect_bulk_candidates.py` — full per-epoch light curve of any
+  bulk-test survivor.
+* `candidates/z0194_z8.22_transient/REPORT.md` — the corrected verdict on z0194.
+* `validation/cal_audit_*.csv`, `validation/tiled_area.csv`,
+  `validation/volumetric_rate_limit.csv`.
+
+### Lessons (important for the next session)
+1. **A difference-image S/N ranking is worthless for finding real transients.**
+   The top-ranked peaks are always bright-source residuals.  The *raw
+   photometry* test, run on **all** peaks, is what decides.
+2. **Per-dither `_cal.fits` checks are mandatory.** Three distinct artifact
+   classes were caught this way: a cosmic ray in 1 of 6 dithers, a mosaic-level
+   artifact absent from every dither (GOODS-N TWINKLE), and a blend/astrometry
+   shuffle between programs (opposite trends 0.3″ apart).
+3. **z0194 is a real 5σ transient** (all six dithers, rest-frame B/V only,
+   P(8 ≤ z ≤ 12) = 0.988).  Its amplitude is ~1.6 mag below a z = 8.2 SN Ia peak,
+   so it is either a SN well off peak or a nuclear flare — spectroscopy is the
+   only way to decide.
+4. The tiled area arithmetic in Session 2 was wrong (164 arcmin² → 45.5 arcmin²
+   for GOODS-S); the correct total across five fields is **119.3 arcmin²**, which
+   gives a rate limit ~6 orders of magnitude above plausible values — i.e. no
+   constraining power on the volumetric rate.
+
+### Next steps (in priority order)
+1. **NIRSpec/PRISM spectrum of z0194** (5.5–6 µm) — the single highest-value
+   follow-up in the whole project.
+2. Run the tiled + bulk-raw pipeline on CEERS, UDS/PRIMER, COSMOS/NEXUS
+   (`--ra/--dec` are the only changes; mosaics cache in
+   `/tmp/z10_cache/mosaic_npy`).
+3. Add a **per-dither veto inside the tiled search** (download only the dithers
+   of the peak epoch) so shallow-program mosaics stop generating candidates.
+4. MIRI UDS-1/UDS-2/NEXUS: use the combined 0.7–1.5 GB mosaics with a streamed
+   cutout reader.
