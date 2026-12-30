@@ -1,0 +1,27 @@
+nohup: ignoring input
+[hosts] 8980 unique spec-z hosts with z>=3.0 grade>=2 -> logs/hosts_zspec.csv
+zbin
+3-5      5779
+5-6      1635
+6-8      1341
+8-9       148
+9-10       48
+10-12      23
+>12         6
+[GOODS-S] 39 hosts with 8.0<=z<20.0 within 12.0'
+[GOODS-S/F444W] 89 epochs x 39 hosts (baseline 1471 d)
+   epoch 1/89 @ 59852 (3s)
+   epoch 6/89 @ 59855 (18s)
+   epoch 11/89 @ 59857 (33s)
+   epoch 16/89 @ 59861 (48s)
+   epoch 21/89 @ 59873 (63s)
+   epoch 26/89 @ 59876 (78s)
+   epoch 31/89 @ 59897 (97s)
+   epoch 36/89 @ 59901 (113s)
+   epoch 41/89 @ 59902 (137s)
+   epoch 46/89 @ 60217 (153s)
+   epoch 51/89 @ 60218 (170s)
+   epoch 56/89 @ 60224 (186s)
+   epoch 61/89 @ 60226 (202s)
+   epoch 66/89 @ 60263 (218s)
+   epoch 71/89 @ 60276 (233s)

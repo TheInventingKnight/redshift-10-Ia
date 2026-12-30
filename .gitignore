@@ -1,0 +1,18 @@
+# data / large binaries
+*.fits
+*.fits.gz
+*.fits.fz
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.joblib
+data/
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/

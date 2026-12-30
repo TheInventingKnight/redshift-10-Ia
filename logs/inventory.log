@@ -1,0 +1,179 @@
+nohup: ignoring input
+GOODS-S            F090W  n= 52 med_exp=   12369s baseline=   459d
+GOODS-S            F115W  n= 72 med_exp=   11166s baseline=  1472d
+GOODS-S            F150W  n=132 med_exp=    7827s baseline=  1517d
+GOODS-S            F200W  n=101 med_exp=    4123s baseline=  1517d
+GOODS-S            F277W  n= 45 med_exp=    5025s baseline=  1517d
+GOODS-S            F356W  n= 47 med_exp=    4123s baseline=  1517d
+GOODS-S            F410M  n= 24 med_exp=   11682s baseline=   459d
+GOODS-S            F444W  n= 42 med_exp=    5669s baseline=  1471d
+UDS                F090W  n= 28 med_exp=     838s baseline=   377d
+UDS                F115W  n= 28 med_exp=     838s baseline=   377d
+UDS                F150W  n= 28 med_exp=     838s baseline=   377d
+UDS                F200W  n= 28 med_exp=     838s baseline=   377d
+UDS                F277W  n= 13 med_exp=     838s baseline=   377d
+UDS                F356W  n= 13 med_exp=     838s baseline=   377d
+UDS                F410M  n= 13 med_exp=     838s baseline=   377d
+UDS                F444W  n= 13 med_exp=     838s baseline=   377d
+COSMOS-Web         F090W  n= 11 med_exp=    4209s baseline=   647d
+COSMOS-Web         F115W  n= 11 med_exp=    5282s baseline=   728d
+COSMOS-Web         F150W  n= 10 med_exp=    2834s baseline=   728d
+COSMOS-Web         F200W  n= 14 med_exp=    2834s baseline=  1017d
+COSMOS-Web         F277W  n=  4 med_exp=    3178s baseline=   728d
+COSMOS-Web         F356W  n=  5 med_exp=    2834s baseline=   728d
+COSMOS-Web         F410M  n=  3 med_exp=    3522s baseline=   728d
+COSMOS-Web         F444W  n=  6 med_exp=    2834s baseline=  1017d
+GOODS-N            F090W  n= 39 med_exp=    1890s baseline=   737d
+GOODS-N            F115W  n= 44 med_exp=    2824s baseline=  1209d
+GOODS-N            F150W  n= 16 med_exp=    3092s baseline=  1209d
+GOODS-N            F200W  n= 23 med_exp=    3092s baseline=  1209d
+GOODS-N            F277W  n=  8 med_exp=    2169s baseline=  1209d
+GOODS-N            F356W  n= 20 med_exp=     934s baseline=  1209d
+GOODS-N            F410M  n=  4 med_exp=    3414s baseline=     2d
+GOODS-N            F444W  n= 38 med_exp=     934s baseline=  1210d
+MoM-COSMOS         F090W  n= 60 med_exp=     838s baseline=   871d
+MoM-COSMOS         F115W  n= 84 med_exp=     838s baseline=   875d
+MoM-COSMOS         F150W  n= 72 med_exp=     838s baseline=   913d
+MoM-COSMOS         F200W  n= 84 med_exp=     838s baseline=   875d
+MoM-COSMOS         F277W  n= 37 med_exp=     838s baseline=   542d
+MoM-COSMOS         F356W  n= 39 med_exp=     838s baseline=   875d
+MoM-COSMOS         F410M  n= 28 med_exp=     838s baseline=   840d
+MoM-COSMOS         F444W  n= 35 med_exp=     838s baseline=   914d
+EGS                F090W  n=  8 med_exp=    4209s baseline=   727d
+EGS                F115W  n=  9 med_exp=    6184s baseline=  1097d
+EGS                F150W  n=  9 med_exp=    3092s baseline=  1097d
+EGS                F200W  n= 11 med_exp=    2834s baseline=  1097d
+EGS                F277W  n=  3 med_exp=    3092s baseline=   371d
+EGS                F356W  n=  4 med_exp=    3092s baseline=  1097d
+EGS                F410M  n=  2 med_exp=    3092s baseline=     0d
+EGS                F444W  n=  5 med_exp=    2834s baseline=  1097d
+Abell2744          F090W  n= 77 med_exp=    7763s baseline=   447d
+Abell2744          F115W  n= 45 med_exp=    9985s baseline=   622d
+Abell2744          F150W  n= 38 med_exp=    7763s baseline=  1486d
+Abell2744          F200W  n= 54 med_exp=    6700s baseline=   973d
+Abell2744          F277W  n= 17 med_exp=    5862s baseline=  1486d
+Abell2744          F356W  n= 28 med_exp=    2104s baseline=   622d
+Abell2744          F410M  n= 10 med_exp=    6700s baseline=   358d
+Abell2744          F444W  n= 18 med_exp=    6120s baseline=   734d
+MACS0416           F090W  n= 22 med_exp=    3779s baseline=   126d
+MACS0416           F115W  n= 22 med_exp=    3779s baseline=   126d
+MACS0416           F150W  n= 33 med_exp=    2920s baseline=  1191d
+MACS0416           F200W  n= 22 med_exp=    2920s baseline=   126d
+MACS0416           F277W  n=  7 med_exp=    2920s baseline=   126d
+MACS0416           F356W  n=  7 med_exp=    2920s baseline=   126d
+MACS0416           F410M  n=  9 med_exp=    3779s baseline=   442d
+MACS0416           F444W  n=  9 med_exp=    3779s baseline=  1191d
+MACS0417           F090W  n=  6 med_exp=    6399s baseline=     0d
+MACS0417           F115W  n=  6 med_exp=    6399s baseline=     0d
+MACS0417           F150W  n= 12 med_exp=    3822s baseline=  1089d
+MACS0417           F200W  n=  6 med_exp=    6399s baseline=     0d
+MACS0417           F277W  n=  2 med_exp=    6399s baseline=     0d
+MACS0417           F356W  n=  2 med_exp=    6399s baseline=     0d
+MACS0417           F410M  n=  2 med_exp=    6399s baseline=     0d
+MACS0417           F444W  n=  4 med_exp=    3822s baseline=  1088d
+SMACS0723          F090W  n= 14 med_exp=   15804s baseline=   705d
+SMACS0723          F115W  n= 12 med_exp=   39511s baseline=   786d
+SMACS0723          F150W  n= 15 med_exp=    1246s baseline=  1491d
+SMACS0723          F200W  n=  6 med_exp=    7537s baseline=     0d
+SMACS0723          F277W  n=  2 med_exp=    7537s baseline=     0d
+SMACS0723          F356W  n=  2 med_exp=    7537s baseline=     0d
+SMACS0723          F410M  n=  2 med_exp=    1890s baseline=     0d
+SMACS0723          F444W  n=  7 med_exp=    7537s baseline=  1491d
+AbellS1063         F090W  n= 35 med_exp=   20099s baseline=     2d
+AbellS1063         F115W  n= 31 med_exp=   20099s baseline=   733d
+AbellS1063         F150W  n= 29 med_exp=   20099s baseline=  1094d
+AbellS1063         F200W  n= 24 med_exp=   17522s baseline=   735d
+AbellS1063         F277W  n=  8 med_exp=   20099s baseline=     1d
+AbellS1063         F356W  n=  8 med_exp=   17522s baseline=     1d
+AbellS1063         F410M  n=  6 med_exp=   20099s baseline=     0d
+AbellS1063         F444W  n= 17 med_exp=   20099s baseline=  1094d
+RXJ2129            F090W  n=  4 med_exp=    1890s baseline=     0d
+RXJ2129            F115W  n=  4 med_exp=    2062s baseline=     0d
+RXJ2129            F150W  n=  8 med_exp=    3114s baseline=  1119d
+RXJ2129            F200W  n=  4 med_exp=    2062s baseline=     0d
+RXJ2129            F277W  n=  1 med_exp=    2062s baseline=     0d
+RXJ2129            F356W  n=  1 med_exp=    4982s baseline=     0d
+RXJ2129            F410M  n=  1 med_exp=    1890s baseline=     0d
+RXJ2129            F444W  n=  2 med_exp=    1654s baseline=  1119d
+Abell370           F090W  n=  6 med_exp=    6399s baseline=     0d
+Abell370           F115W  n= 26 med_exp=    6399s baseline=  1324d
+Abell370           F150W  n= 37 med_exp=    1246s baseline=  1324d
+Abell370           F200W  n= 50 med_exp=    5690s baseline=  1324d
+Abell370           F277W  n= 16 med_exp=    6936s baseline=  1324d
+Abell370           F356W  n= 12 med_exp=    2802s baseline=  1324d
+Abell370           F410M  n=  4 med_exp=    3618s baseline=   355d
+Abell370           F444W  n=  6 med_exp=    1353s baseline=  1324d
+MACS1149           F090W  n= 10 med_exp=    4874s baseline=   257d
+MACS1149           F115W  n= 18 med_exp=    4123s baseline=   257d
+MACS1149           F150W  n= 30 med_exp=    4123s baseline=  1114d
+MACS1149           F200W  n= 18 med_exp=    4123s baseline=   257d
+MACS1149           F277W  n=  5 med_exp=    4123s baseline=   257d
+MACS1149           F356W  n=  5 med_exp=    4123s baseline=   257d
+MACS1149           F410M  n=  3 med_exp=    6399s baseline=   257d
+MACS1149           F444W  n=  7 med_exp=    4123s baseline=  1114d
+JADES-CDFS-Deep    F090W  n= 14 med_exp=   12369s baseline=   375d
+JADES-CDFS-Deep    F115W  n= 23 med_exp=   10994s baseline=  1472d
+JADES-CDFS-Deep    F150W  n= 58 med_exp=    4123s baseline=  1517d
+JADES-CDFS-Deep    F200W  n= 44 med_exp=    4123s baseline=  1517d
+JADES-CDFS-Deep    F277W  n= 32 med_exp=    4123s baseline=  1517d
+JADES-CDFS-Deep    F356W  n= 34 med_exp=    4123s baseline=  1517d
+JADES-CDFS-Deep    F410M  n= 13 med_exp=   12369s baseline=   374d
+JADES-CDFS-Deep    F444W  n= 24 med_exp=    7559s baseline=  1471d
+CEERS              F090W  n=  7 med_exp=    4209s baseline=     1d
+CEERS              F115W  n=  8 med_exp=    5669s baseline=   186d
+CEERS              F150W  n=  6 med_exp=    2834s baseline=   183d
+CEERS              F200W  n=  6 med_exp=    2834s baseline=   183d
+CEERS              F277W  n=  3 med_exp=    2834s baseline=   186d
+CEERS              F356W  n=  4 med_exp=    2834s baseline=   186d
+CEERS              F410M  n=  3 med_exp=    2834s baseline=   183d
+CEERS              F444W  n=  3 med_exp=    5669s baseline=   183d
+PRIMER-UDS         F090W  n= 15 med_exp=     838s baseline=   542d
+PRIMER-UDS         F115W  n= 14 med_exp=     838s baseline=   542d
+PRIMER-UDS         F150W  n= 16 med_exp=     838s baseline=  1051d
+PRIMER-UDS         F200W  n= 15 med_exp=     838s baseline=  1051d
+PRIMER-UDS         F277W  n=  9 med_exp=     838s baseline=  1051d
+PRIMER-UDS         F356W  n=  8 med_exp=     838s baseline=  1051d
+PRIMER-UDS         F410M  n=  7 med_exp=     838s baseline=   542d
+PRIMER-UDS         F444W  n=  8 med_exp=     838s baseline=   542d
+NEXUS              F090W  n= 23 med_exp=     838s baseline=   510d
+NEXUS              F115W  n= 62 med_exp=     848s baseline=  1252d
+NEXUS              F150W  n= 39 med_exp=     838s baseline=   880d
+NEXUS              F200W  n= 49 med_exp=     859s baseline=  1252d
+NEXUS              F277W  n= 19 med_exp=     838s baseline=   874d
+NEXUS              F356W  n= 22 med_exp=     848s baseline=  1246d
+NEXUS              F410M  n=  9 med_exp=     838s baseline=   609d
+NEXUS              F444W  n= 17 med_exp=     838s baseline=   880d
+NGDEEP             F090W  n= 44 med_exp=    7763s baseline=   447d
+NGDEEP             F115W  n= 23 med_exp=    8117s baseline=   622d
+NGDEEP             F150W  n= 19 med_exp=    6056s baseline=   622d
+NGDEEP             F200W  n= 31 med_exp=    6056s baseline=   973d
+NGDEEP             F277W  n=  9 med_exp=    5862s baseline=   621d
+NGDEEP             F356W  n= 16 med_exp=    2104s baseline=   622d
+NGDEEP             F410M  n=  7 med_exp=    6700s baseline=   358d
+NGDEEP             F444W  n= 11 med_exp=    6056s baseline=   734d
+
+wrote logs/fields_epochs.csv
+          field          role  n_epochs  best_epochs  depth_proxy  baseline
+        GOODS-S       deepest       134           47  1573.857839   1517.22
+     AbellS1063        lensed        33           17  1309.367155   1093.67
+JADES-CDFS-Deep  deepest-core        90           34  1289.299016   1517.22
+      Abell2744        lensed        63           28   933.333447   1485.57
+         NGDEEP         blank        36           16   704.369216    734.36
+     MoM-COSMOS  spec-z hosts       111           39   698.954663    913.66
+       Abell370        lensed        34           16   674.948019   1324.41
+          NEXUS         blank        58           22   571.789292   1245.80
+        GOODS-N          deep        66           38   555.508032   1209.52
+      SMACS0723        lensed        11            7   502.061057   1490.52
+       MACS0416        lensed        23            9   481.125136   1190.89
+       MACS1149        lensed        17            7   470.787927   1113.74
+     COSMOS-Web          wide        15            6   372.018575   1017.32
+     PRIMER-UDS         blank        25            9   365.575064   1050.70
+            EGS cross-program        12            5   359.650463   1096.95
+       MACS0417        lensed         8            4   349.907764   1088.49
+          CEERS         blank        10            4   339.083627    185.97
+            UDS       deepest        39           13   313.029551    377.46
+        RXJ2129        lensed         4            2   173.492841   1118.71
+        ElGordo        lensed         0            0     0.000000       NaN
+       MACS0308        lensed         0            0     0.000000       NaN
+       MACS0647        lensed         0            0     0.000000       NaN
+       PLCKG165        lensed         0            0     0.000000       NaN

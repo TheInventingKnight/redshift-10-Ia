@@ -1,0 +1,24 @@
+{
+  "cpu": 4,
+  "mem_gb": 16.4,
+  "gpu": "none",
+  "python": "3.13.15",
+  "disk": "overlay          72G   18G   55G  25% /",
+  "packages": {
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "astroquery": "0.4.12",
+    "sncosmo": "2.13.4",
+    "photutils": "3.2.0",
+    "reproject": "0.21.0",
+    "boto3": "1.45.10",
+    "s3fs": "0.4.2",
+    "skimage": "0.26.0",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  },
+  "cache_path": "/tmp/z10_cache",
+  "cache_free_gb": 58.3,
+  "scratch_cap_gb": 35
+}

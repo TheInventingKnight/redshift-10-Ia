@@ -1,0 +1,156 @@
+nohup: ignoring input
+[hosts] 8980 unique spec-z hosts with z>=3.0 grade>=2 -> logs/hosts_zspec.csv
+zbin
+3-5      5779
+5-6      1635
+6-8      1341
+8-9       148
+9-10       48
+10-12      23
+>12         6
+[GOODS-S] 39 hosts with 8.0<=z<20.0 within 12.0'
+[GOODS-S/F444W] 45 epochs x 39 hosts (baseline 1060 d)
+   epoch 1/45 @ 59852 (3s)
+   epoch 6/45 @ 59855 (18s)
+   epoch 11/45 @ 59857 (33s)
+   epoch 16/45 @ 59861 (49s)
+   epoch 21/45 @ 59873 (64s)
+   epoch 26/45 @ 59876 (93s)
+   epoch 31/45 @ 60218 (113s)
+   epoch 36/45 @ 60221 (132s)
+   epoch 41/45 @ 60226 (155s)
+[GOODS-S/F444W] cutout sets for 33 hosts
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0001_53.0743-27.8859: 3 epochs, median|SNR|=0.97, max|SNR|=1.55 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0002_53.1499-27.7765: 6 epochs, median|SNR|=1.27, max|SNR|=2.08 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0004_53.1664-27.8216: 7 epochs, median|SNR|=1.52, max|SNR|=3.07 (0s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0007_53.1648-27.7746: 3 epochs, median|SNR|=1.83, max|SNR|=2.10 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0011_53.1176-27.8882: 3 epochs, median|SNR|=1.12, max|SNR|=1.61 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0018_53.0708-27.8654: 4 epochs, median|SNR|=1.46, max|SNR|=1.53 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0022_53.1588-27.7735: 3 epochs, median|SNR|=1.37, max|SNR|=1.68 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0041_53.1755-27.7806: 2 epochs, median|SNR|=0.57, max|SNR|=0.57 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0042_53.1673-27.8075: 6 epochs, median|SNR|=2.07, max|SNR|=2.65 (0s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0075_53.1392-27.8485: 2 epochs, median|SNR|=1.11, max|SNR|=1.26 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0076_53.1336-27.8450: 3 epochs, median|SNR|=0.96, max|SNR|=2.42 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0087_53.1691-27.8029: 3 epochs, median|SNR|=1.09, max|SNR|=1.98 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0095_53.1586-27.8341: 5 epochs, median|SNR|=1.17, max|SNR|=3.07 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0100_53.1169-27.8006: 6 epochs, median|SNR|=1.39, max|SNR|=1.95 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0101_53.1011-27.8831: 2 epochs, median|SNR|=0.96, max|SNR|=1.08 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0109_53.1687-27.8170: 7 epochs, median|SNR|=1.38, max|SNR|=1.95 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0110_53.0721-27.8419: 3 epochs, median|SNR|=1.11, max|SNR|=1.14 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0113_53.1090-27.9008: 2 epochs, median|SNR|=1.99, max|SNR|=2.06 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0115_53.1760-27.8174: 7 epochs, median|SNR|=1.63, max|SNR|=3.12 (0s)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0134_53.0672-27.8473: 4 epochs, median|SNR|=1.58, max|SNR|=1.85 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0135_53.0584-27.8849: 5 epochs, median|SNR|=1.63, max|SNR|=2.67 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0137_53.1768-27.8178: 7 epochs, median|SNR|=1.62, max|SNR|=2.36 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0139_53.1250-27.8684: 2 epochs, median|SNR|=2.66, max|SNR|=2.84 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0146_53.1589-27.7651: 4 epochs, median|SNR|=0.88, max|SNR|=1.21 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0147_53.1645-27.8022: 3 epochs, median|SNR|=0.71, max|SNR|=1.06 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0153_53.0704-27.8631: 4 epochs, median|SNR|=1.43, max|SNR|=1.80 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0159_53.1835-27.7701: 5 epochs, median|SNR|=1.01, max|SNR|=1.50 (0s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0187_53.1078-27.8129: 5 epochs, median|SNR|=1.22, max|SNR|=2.01 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0191_53.1022-27.8593: 4 epochs, median|SNR|=1.38, max|SNR|=2.90 (0s)
+/workspace/project/redshift-10-Ia/src/hosts.py:216: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:217: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0194_53.1357-27.8388: 2 epochs, median|SNR|=1.61, max|SNR|=1.95 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0200_53.1368-27.8375: 2 epochs, median|SNR|=0.78, max|SNR|=0.81 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0201_53.0893-27.8727: 5 epochs, median|SNR|=1.80, max|SNR|=2.23 (0s)
+/workspace/project/redshift-10-Ia/src/img.py:258: RuntimeWarning: invalid value encountered in log10
+  return -2.5 * np.log10(np.asarray(f_njy, dtype=float) / 3631.0)
+  z0204_53.0758-27.8794: 3 epochs, median|SNR|=1.43, max|SNR|=1.60 (0s)
+wrote logs/hostlc_GOODS-S_F444W.csv (132 rows)
+              host_id  n  max_abs_snr      chi2  exptime_max  chi2_red
+z0115_53.1760-27.8174  7     3.120802 25.994012      12368.8  4.332335
+z0004_53.1664-27.8216  7     3.073546 21.593567      12368.8  3.598928
+z0095_53.1586-27.8341  5     3.066860 14.300774      12368.8  3.575193
+z0191_53.1022-27.8593  4     2.902002 13.439581      16491.7  4.479860
+z0139_53.1250-27.8684  2     2.840025 14.244817       6957.4 14.244817
+z0135_53.0584-27.8849  5     2.669720 16.790555      16491.7  4.197639
+z0042_53.1673-27.8075  6     2.646025 24.581937      12368.8  4.916387
+z0076_53.1336-27.8450  3     2.417429  7.491935       6957.4  3.745968
+z0137_53.1768-27.8178  7     2.359365 19.667231      12368.8  3.277872
+z0201_53.0893-27.8727  5     2.227648 17.271995      16491.7  4.317999
+z0007_53.1648-27.7746  3     2.100942  9.265600      12368.8  4.632800
+z0002_53.1499-27.7765  6     2.076844 11.497969      12368.8  2.299594
+z0113_53.1090-27.9008  2     2.062443  7.952603       6957.4  7.952603
+z0187_53.1078-27.8129  5     2.010256  9.135213      12368.8  2.283803
+z0087_53.1691-27.8029  3     1.976823  6.142561      12368.8  3.071280
