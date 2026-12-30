@@ -1,0 +1,21 @@
+nohup: ignoring input
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -27.349787 from OBSGEO-[XYZ].
+Set OBSGEO-B to     0.962479 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1261526743.765 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+  skip obsid 229871222 (no covering product)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -95.324852 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.926396 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1722993759.935 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+  skip obsid 268513327 (no covering product)
+  skip obsid 282598519 (no covering product)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.512592 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -29.457263 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1643369710.297 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+  skip obsid 300638074 (no covering product)
+  skip obsid 378222108 (no covering product)
+[miri NEXUS-Center/F1000W] <2 usable epochs
+no MIRI light curve
+  skip obsid 238309438 (no covering product)
+  skip obsid 183452031 (no covering product)
+[miri UDS-2/F770W] <2 usable epochs
+no MIRI light curve

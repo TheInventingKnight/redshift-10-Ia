@@ -1,0 +1,246 @@
+nohup: ignoring input
+[hosts] 8980 unique spec-z hosts with z>=3.0 grade>=2 -> logs/hosts_zspec.csv
+zbin
+3-5      5779
+5-6      1635
+6-8      1341
+8-9       148
+9-10       48
+10-12      23
+>12         6
+[scan] 208 hosts with 8.0 <= z < 99.0 in 17 fields
+field
+COSMOS-Web    40
+GOODS-S       39
+UDS           38
+MoM-COSMOS    19
+GOODS-N       18
+NGDEEP        11
+CEERS          9
+Abell2744      7
+MACS0416       7
+MACS1149       5
+Abell370       4
+RXJ2129        3
+MACS0647       3
+MACS0417       2
+AbellS1063     1
+NEXUS          1
+SMACS0723      1
+
+[Abell2744/F444W] 7 hosts
+[Abell2744/F444W] 11 epochs x 7 hosts (baseline 374 d)
+   epoch 6/11 @ 59890 (7s)
+   epoch 11/11 @ 60247 (13s)
+  cutout sets for 4 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  4 light curves, 0 with a >=5 sigma raw excess (18s)
+
+[Abell2744/F356W] 7 hosts
+[Abell2744/F356W] 11 epochs x 7 hosts (baseline 371 d)
+   epoch 1/11 @ 59873 (4s)
+   epoch 6/11 @ 59890 (19s)
+   epoch 11/11 @ 60243 (34s)
+  cutout sets for 4 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  4 light curves, 0 with a >=5 sigma raw excess (38s)
+
+[Abell370/F444W] 4 hosts
+[Abell370/F444W] 4 epochs x 4 hosts (baseline 1324 d)
+   epoch 1/4 @ 59942 (4s)
+  cutout sets for 3 hosts
+  3 light curves, 0 with a >=5 sigma raw excess (15s)
+
+[Abell370/F356W] 4 hosts
+[Abell370/F356W] 7 epochs x 4 hosts (baseline 1324 d)
+   epoch 1/7 @ 59942 (4s)
+   epoch 6/7 @ 61068 (21s)
+  cutout sets for 4 hosts
+  4 light curves, 0 with a >=5 sigma raw excess (27s)
+
+[AbellS1063/F444W] 1 hosts
+[AbellS1063/F444W] 8 epochs x 1 hosts (baseline 365 d)
+   epoch 1/8 @ 60576 (4s)
+   epoch 6/8 @ 60580 (21s)
+  cutout sets for 1 hosts
+  1 light curves, 0 with a >=5 sigma raw excess (28s)
+
+[AbellS1063/F356W] 1 hosts
+[AbellS1063/F356W] 4 epochs x 1 hosts (baseline 1 d)
+   epoch 1/4 @ 60582 (3s)
+  cutout sets for 1 hosts
+  1 light curves, 0 with a >=5 sigma raw excess (14s)
+
+[CEERS/F444W] 9 hosts
+[CEERS/F444W] 7 epochs x 9 hosts (baseline 728 d)
+   epoch 1/7 @ 59752 (6s)
+   epoch 6/7 @ 60123 (21s)
+  cutout sets for 1 hosts
+  1 light curves, 0 with a >=5 sigma raw excess (28s)
+
+[CEERS/F356W] 9 hosts
+[CEERS/F356W] 7 epochs x 9 hosts (baseline 728 d)
+   epoch 1/7 @ 59752 (6s)
+   epoch 6/7 @ 60123 (22s)
+  cutout sets for 1 hosts
+  1 light curves, 0 with a >=5 sigma raw excess (28s)
+
+[COSMOS-Web/F444W] 40 hosts
+[COSMOS-Web/F444W] 23 epochs x 40 hosts (baseline 1098 d)
+   epoch 1/23 @ 59752 (4s)
+   epoch 6/23 @ 59758 (23s)
+   epoch 11/23 @ 59935 (39s)
+   epoch 16/23 @ 60123 (54s)
+   epoch 21/23 @ 60748 (70s)
+  cutout sets for 14 hosts
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  14 light curves, 0 with a >=5 sigma raw excess (95s)
+
+[COSMOS-Web/F356W] 40 hosts
+[COSMOS-Web/F356W] 17 epochs x 40 hosts (baseline 1411 d)
+   epoch 1/17 @ 59752 (3s)
+   epoch 6/17 @ 59934 (22s)
+   epoch 11/17 @ 60123 (37s)
+   epoch 16/17 @ 60480 (52s)
+  cutout sets for 12 hosts
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+  12 light curves, 0 with a >=5 sigma raw excess (99s)
+
+[GOODS-N/F444W] 18 hosts
+[GOODS-N/F444W] 20 epochs x 18 hosts (baseline 1210 d)
+   epoch 1/20 @ 59978 (4s)
+   epoch 6/20 @ 59980 (20s)
+   epoch 11/20 @ 60417 (36s)
+   epoch 16/20 @ 61143 (51s)
+  cutout sets for 16 hosts
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  16 light curves, 0 with a >=5 sigma raw excess (75s)
+
+[GOODS-N/F356W] 18 hosts
+[GOODS-N/F356W] 18 epochs x 18 hosts (baseline 1210 d)
+   epoch 1/18 @ 59978 (4s)
+   epoch 6/18 @ 59980 (21s)
+   epoch 11/18 @ 60417 (37s)
+   epoch 16/18 @ 61188 (51s)
+  cutout sets for 13 hosts
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+  13 light curves, 0 with a >=5 sigma raw excess (68s)
+
+[GOODS-S/F444W] 39 hosts
+[GOODS-S/F444W] 72 epochs x 39 hosts (baseline 1471 d)
+   epoch 1/72 @ 59852 (3s)
+   epoch 6/72 @ 59855 (9s)
+   epoch 11/72 @ 59857 (12s)
+   epoch 21/72 @ 59873 (30s)
+   epoch 31/72 @ 59913 (53s)
+   epoch 51/72 @ 60231 (77s)
+   epoch 56/72 @ 60276 (86s)
+  cutout sets for 38 hosts
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: No sources were found. [photutils.detection.daofinder]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+  38 light curves, 0 with a >=5 sigma raw excess (143s)
+
+[GOODS-S/F356W] 39 hosts
+[GOODS-S/F356W] 77 epochs x 39 hosts (baseline 1517 d)
+   epoch 1/77 @ 59852 (3s)
+   epoch 6/77 @ 59855 (16s)
+   epoch 11/77 @ 59860 (25s)
+   epoch 16/77 @ 59861 (35s)
+   epoch 21/77 @ 59875 (44s)
+   epoch 26/77 @ 59913 (53s)
+   epoch 41/77 @ 60230 (79s)
+   epoch 46/77 @ 60264 (93s)
+   epoch 51/77 @ 60310 (108s)
+   epoch 56/77 @ 60954 (122s)
+   epoch 61/77 @ 60998 (128s)
+   epoch 66/77 @ 61041 (134s)
+   epoch 71/77 @ 61323 (149s)
+   epoch 76/77 @ 61369 (151s)
+  cutout sets for 38 hosts
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+  38 light curves, 0 with a >=5 sigma raw excess (192s)
+
+[MACS0416/F444W] 7 hosts
+[MACS0416/F444W] 10 epochs x 7 hosts (baseline 1191 d)
+   epoch 1/10 @ 59859 (3s)
+   epoch 6/10 @ 59956 (63s)

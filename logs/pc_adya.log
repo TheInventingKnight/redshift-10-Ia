@@ -1,0 +1,33 @@
+nohup: ignoring input
+[AT2023adya/F356W] 4 epochs x 1 hosts (baseline 1209 d)
+   epoch 1/4 @ 59979 (4s)
+
+=== AT2023adya F356W: 4 epochs (baseline 1209 d)
+ expstart  exptime       snr  mono_snr  dipole_ratio    amp_njy   raw_njy  raw_err_njy  ref_min_dt_days                                              assoc
+ 59978.51   3092.2 18.371196 12.738813      1.644129  30.820756 71.850914     0.960997          1164.58                   j123648p6213_goods-n-f356w_00087
+ 59978.65   2061.5 13.156867  9.807190      1.592408  35.267689 68.530959     1.698271          1164.44                   j123648p6213_goods-n-f356w_00113
+ 61143.09    944.8 -4.840081 -1.515714      1.254961 -21.238913 57.447158     3.079666          1164.44    j123636p6215_twinkle-pointing1-5324-f356w_00031
+ 61187.63   1245.5 -7.571707 -2.378783      0.570015 -22.203540 57.452226     1.849792          1208.98 j123644p6214_twinkle-pointing1-e2-5324-f356w_00013
+[AT2023adya/F444W] 4 epochs x 1 hosts (baseline 1209 d)
+   epoch 1/4 @ 59978 (3s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+
+=== AT2023adya F444W: 4 epochs (baseline 1209 d)
+ expstart  exptime      snr  mono_snr  dipole_ratio   amp_njy   raw_njy  raw_err_njy  ref_min_dt_days                                              assoc
+ 59978.33   3092.2 6.119332  5.140266      1.135415  5.988144 58.762274     1.505939          1164.74                   j123648p6213_goods-n-f444w_00053
+ 59978.56   2061.5 5.726838  3.054529      1.221705  9.359063 60.079124     2.689803          1164.51                   j123648p6213_goods-n-f444w_00090
+ 61143.07   1030.7 2.028897  2.274714      2.092913  9.599395 54.179432     3.065078          1164.51    j123636p6215_twinkle-pointing1-5324-f444w_00032
+ 61187.61   1245.5 2.644342  4.082851      1.481317 11.414437 60.710108     2.832763          1209.05 j123644p6214_twinkle-pointing1-e2-5324-f444w_00014
+[AT2023adya/F277W] 4 epochs x 1 hosts (baseline 1209 d)
+   epoch 1/4 @ 59978 (3s)
+
+=== AT2023adya F277W: 4 epochs (baseline 1209 d)
+ expstart  exptime       snr  mono_snr  dipole_ratio    amp_njy   raw_njy  raw_err_njy  ref_min_dt_days                                              assoc
+ 59978.46   3092.2 -7.909718  0.664932     11.259188 -13.607167 67.486902     1.050569          1164.64                   j123648p6213_goods-n-f277w_00080
+ 59978.61   2061.5  3.098198  5.622832      2.435093   8.415212 64.754500     1.777530          1164.49                   j123648p6213_goods-n-f277w_00100
+ 61143.10    944.8  3.233227  2.861746      0.470248  16.479520 76.675667     3.257542          1164.49    j123636p6215_twinkle-pointing1-5324-f277w_00030
+ 61187.65   1245.5  6.247274  3.590567      2.183643  20.003021 80.777801     2.048452          1209.04 j123644p6214_twinkle-pointing1-e2-5324-f277w_00012
+
+wrote validation/positive_control_AT2023adya.csv
+max monopole S/N = 12.74 at MJD 59979 (F356W); dipole ratio there = 1.64

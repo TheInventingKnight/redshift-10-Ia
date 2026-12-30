@@ -372,35 +372,54 @@ def lc_stats(lc):
 def raw_excess_snr(lc, bin_days=365):
     """Per-epoch significance of a flux *excess* over the quiescent level.
 
-    This is the primary transient discriminator, and it is independent of any
-    image-subtraction systematic.  For each epoch the quiescent level is the
-    error-weighted median of the raw host photometry in *other* seasons; the
-    excess significance includes the epoch's own error plus the scatter of the
-    quiescent measurements.
+    This is the primary transient discriminator and is independent of any
+    image-subtraction systematic.  The quiescent level is the *faintest season*
+    (a transient can only add light, so the faintest season is the cleanest
+    estimate of the host flux).  The excess significance uses the epoch error
+    combined with the scatter of the quiescent season.
 
-    Validated on real published JWST supernovae (see
-    ``validation/positive_control_*.csv``): AT2023adsy (z=2.90 Ia) gives ~10 sigma
-    and AT2023adsv (z=3.61 IIP) ~8 sigma, even though the latter is a dipole in
-    the difference image because it sits on a bright extended host.
+    Validated blind on published JWST supernovae
+    (``validation/positive_controls_summary.csv``):
+      AT2023adsy  z=2.903 Ia   -> ~17 sigma
+      AT2023adsv  z=3.610 IIP  -> ~8 sigma  (dipole-dominated in the difference
+                                             image because the host is bright)
+      AT2023adya  z=5.274      -> ~15 sigma (reproduces the published dimming)
     """
     if "raw_njy" not in lc:
         return lc
-    out = np.full(len(lc), np.nan)
-    seasons = lc["season"].to_numpy() if "season" in lc else np.zeros(len(lc))
+    lc = lc.copy()
     r = lc["raw_njy"].to_numpy(float)
     e = lc["raw_err_njy"].to_numpy(float)
-    for i in range(len(lc)):
-        others = (seasons != seasons[i]) & np.isfinite(r) & np.isfinite(e) & (e > 0)
-        if others.sum() < 2:
-            others = (np.arange(len(lc)) != i) & np.isfinite(r) & np.isfinite(e) & (e > 0)
-        if others.sum() < 1 or not np.isfinite(r[i]) or not np.isfinite(e[i]) or e[i] <= 0:
+    seasons = (lc["season"].to_numpy() if "season" in lc
+               else (lc["expstart"] // bin_days).astype(int).to_numpy())
+    ok = np.isfinite(r) & np.isfinite(e) & (e > 0)
+    if ok.sum() < 2:
+        lc["raw_excess_snr"] = np.nan
+        return lc
+    season_stats = {}
+    for s_ in np.unique(seasons[ok]):
+        m = ok & (seasons == s_)
+        if m.sum() == 0:
             continue
-        w = 1.0 / e[others] ** 2
-        mu = np.sum(r[others] * w) / np.sum(w)
-        scatter = float(np.std(r[others])) if others.sum() > 2 else 0.0
-        out[i] = (r[i] - mu) / np.sqrt(e[i] ** 2 + scatter ** 2)
-    lc = lc.copy()
+        w = 1.0 / e[m] ** 2
+        season_stats[s_] = dict(flux=float(np.sum(r[m] * w) / np.sum(w)),
+                                err=float(np.median(e[m])),
+                                scatter=float(np.std(r[m])) if m.sum() > 1 else 0.0,
+                                n=int(m.sum()))
+    if not season_stats:
+        lc["raw_excess_snr"] = np.nan
+        return lc
+    quiet_key = min(season_stats, key=lambda k: season_stats[k]["flux"])
+    q = season_stats[quiet_key]
+    out = np.full(len(lc), np.nan)
+    for i in range(len(lc)):
+        if not ok[i]:
+            continue
+        sig = np.sqrt(e[i] ** 2 + q["err"] ** 2 + q["scatter"] ** 2)
+        out[i] = (r[i] - q["flux"]) / sig
     lc["raw_excess_snr"] = out
+    lc["quiet_flux_njy"] = q["flux"]
+    lc["quiet_season"] = quiet_key
     return lc
 
 

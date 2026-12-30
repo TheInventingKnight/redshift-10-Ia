@@ -429,8 +429,13 @@ def tiled_blind(name, ra, dec, filt, tile_arcsec=25.0, max_epochs=8,
                 md = img.monopole_dipole_fit(diff, var * scale, psf, d["x"], d["y"])
                 yy, xx = int(round(d["y"])), int(round(d["x"]))
                 ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+                # local empirical noise: robust against unmodelled source residuals
+                loc = diff[max(0, yy - 12):yy + 13, max(0, xx - 12):xx + 13]
+                local_sigma = img.mad_sigma(loc)
+                local_snr = (d["flux"] / local_sigma) if local_sigma > 0 else np.nan
                 det_rows.append(dict(
                     tile=it, x=d["x"], y=d["y"], snr=d["snr"], amp_njy=d["flux"] * 10.0,
+                    local_sigma=float(local_sigma), local_snr=float(local_snr),
                     assoc=s["assoc"], expstart=s["expstart"], exptime=s["exptime"],
                     season=season, mono_snr=md["mono_snr"], dipole_ratio=md["dipole_ratio"],
                     ref_peak_snr=(ref_peak / ref_std if ref_std > 0 else np.nan)))
@@ -453,6 +458,8 @@ def tiled_blind(name, ra, dec, filt, tile_arcsec=25.0, max_epochs=8,
             sub = g.iloc[idx].sort_values("snr", ascending=False).drop_duplicates(subset=["assoc"])
             merged.append(dict(tile=tile, x=float(sub.x.mean()), y=float(sub.y.mean()),
                                n_epochs=int(len(sub)), max_snr=float(sub.snr.max()),
+                               max_local_snr=float(np.nanmax(sub.local_snr))
+                               if "local_snr" in sub else np.nan,
                                max_mono_snr=float(np.nanmax(sub.mono_snr)),
                                min_dipole_ratio=float(np.nanmin(sub.dipole_ratio)),
                                ref_peak_snr=float(np.nanmedian(sub.ref_peak_snr)),
