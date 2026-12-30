@@ -213,3 +213,268 @@ def _negative_lobe(diff, x, y, r_in=3.0, r_out=6.0):
     pos = np.nansum(diff[inner][diff[inner] > 0])
     neg = np.abs(np.nansum(diff[inner][diff[inner] < 0]))
     return float(neg / max(pos, 1e-12))
+
+
+# --------------------------------------------------------------------------- #
+# Tiled full-mosaic blind search (wide-baseline, season-split references)
+# --------------------------------------------------------------------------- #
+
+def _cache_mosaics(ra, dec, filt, max_epochs=8, min_exptime=800.0,
+                   epoch_bin_days=365, box_arcmin=3.0, log=print):
+    """Download selected epoch mosaics once and cache them as .npy memmaps."""
+    import json
+    from astropy.wcs import WCS
+
+    ep = dja.get_epochs(ra, dec, filters=[filt], box_arcmin=box_arcmin,
+                        round_epoch=30, min_exptime=min_exptime, verbose=False)
+    if ep.empty:
+        return [], pd.DataFrame()
+    if epoch_bin_days and len(ep) > 1:
+        ep = ep.copy()
+        ep["bin"] = (ep["expstart"] // epoch_bin_days).astype(int)
+        ep = ep.sort_values("exptime", ascending=False).drop_duplicates(subset=["bin"])
+    if max_epochs and len(ep) > max_epochs:
+        ep = ep.sort_values("exptime", ascending=False).head(max_epochs)
+    ep = ep.sort_values("expstart").reset_index(drop=True)
+
+    cdir = os.path.join(config.CACHE, "mosaic_npy")
+    os.makedirs(cdir, exist_ok=True)
+    out = []
+    for k, (_, e) in enumerate(ep.iterrows()):
+        tag = str(e["assoc_name"]).replace("/", "_")
+        sci_npy = os.path.join(cdir, tag + "_sci.npy")
+        wht_npy = os.path.join(cdir, tag + "_wht.npy")
+        hdr_json = os.path.join(cdir, tag + "_hdr.fits")
+        if not (os.path.exists(sci_npy) and os.path.exists(wht_npy) and os.path.exists(hdr_json)):
+            url = e["file"]
+            sci_path = os.path.join(config.MOSAIC, os.path.basename(url))
+            wht_path = sci_path.replace("_sci.fits.gz", "_wht.fits.gz")
+            try:
+                dja.download(url, sci_path)
+                try:
+                    dja.download(url.replace("_sci.fits.gz", "_wht.fits.gz"), wht_path)
+                except Exception:
+                    pass
+            except Exception as exc:
+                log(f"  !! download {tag}: {exc}")
+                continue
+            sci, hdr = dja._read_fits_any(sci_path)
+            wht = (dja._read_fits_any(wht_path)[0] if os.path.exists(wht_path)
+                   else np.where(np.isfinite(sci), 1.0, 0.0).astype(np.float32))
+            np.save(sci_npy, sci)
+            np.save(wht_npy, wht)
+            from astropy.io import fits as _fits
+            _fits.PrimaryHDU(header=hdr).writeto(hdr_json, overwrite=True)
+            for f in (sci_path, wht_path):
+                try:
+                    os.remove(f)
+                except OSError:
+                    pass
+            del sci, wht
+            dja.prune_cache()
+        from astropy.io import fits as _fits
+        wcs = WCS(_fits.getheader(hdr_json), naxis=2)
+        out.append(dict(assoc=tag, expstart=float(e["expstart"]), exptime=float(e["exptime"]),
+                        sci_npy=sci_npy, wht_npy=wht_npy, wcs=wcs))
+        log(f"   cached {k+1}/{len(ep)} {tag[:52]} {e['exptime']:.0f}s")
+    return out, ep
+
+
+def _footprint_union(epochs, ra, dec):
+    """Union sky bounding box (deg) of all valid pixels, in a local frame."""
+    import astropy.units as u
+    from astropy.coordinates import SkyCoord
+    center = SkyCoord(ra * u.deg, dec * u.deg)
+    lo0 = la0 = np.inf
+    lo1 = la1 = -np.inf
+    for e in epochs:
+        wht = np.load(e["wht_npy"], mmap_mode="r")
+        ny, nx = wht.shape
+        sub = np.asarray(wht[::32, ::32])
+        ys, xs = np.where(sub > 0)
+        if len(ys) < 10:
+            continue
+        ys = ys * 32
+        xs = xs * 32
+        w = e["wcs"].pixel_to_world(np.array([xs.min(), xs.max(), xs.min(), xs.max()], float),
+                                    np.array([ys.min(), ys.min(), ys.max(), ys.max()], float))
+        d = w.transform_to(center.skyoffset_frame())
+        lo0 = min(lo0, np.min(d.lon.deg)); lo1 = max(lo1, np.max(d.lon.deg))
+        la0 = min(la0, np.min(d.lat.deg)); la1 = max(la1, np.max(d.lat.deg))
+    if not np.isfinite(lo0):
+        return None
+    return lo0, lo1, la0, la1, center
+
+
+def tiled_blind(name, ra, dec, filt, tile_arcsec=25.0, max_epochs=8,
+                min_exptime=800.0, epoch_bin_days=365, season_bin_days=365,
+                thresh=5.0, min_dt_days=60.0, max_tiles=None, log=print,
+                max_epochs_per_tile=8):
+    """Wide-baseline blind difference search over the full mosaic footprint.
+
+    Every tile is differenced using only the epochs that actually cover it, with
+    the reference stack built from *other seasons* so that a transient lasting
+    ~(1+z) x weeks is never subtracted against itself.
+    """
+    import astropy.units as u
+    from astropy.coordinates import SkyCoord
+    from astropy.nddata import Cutout2D
+
+    epochs, ep = _cache_mosaics(ra, dec, filt, max_epochs=max_epochs,
+                                min_exptime=min_exptime,
+                                epoch_bin_days=epoch_bin_days, log=log)
+    if len(epochs) < 2:
+        log("[tiled] not enough epochs")
+        return pd.DataFrame(), pd.DataFrame()
+    fp = _footprint_union(epochs, ra, dec)
+    if fp is None:
+        return pd.DataFrame(), pd.DataFrame()
+    lo0, lo1, la0, la1, center = fp
+    nx = max(int((lo1 - lo0) * 3600 / tile_arcsec), 1)
+    ny = max(int((la1 - la0) * 3600 / tile_arcsec), 1)
+    tiles = []
+    for iy in range(ny):
+        for ix in range(nx):
+            c = SkyCoord(lon=(lo0 + (ix + 0.5) * tile_arcsec / 3600) * u.deg,
+                         lat=(la0 + (iy + 0.5) * tile_arcsec / 3600) * u.deg,
+                         frame=center.skyoffset_frame()).transform_to("icrs")
+            tiles.append((c.ra.deg, c.dec.deg))
+    log(f"[tiled {name}] {len(epochs)} epochs, {len(tiles)} tiles of {tile_arcsec:.0f}\" "
+        f"covering {(lo1-lo0)*60:.1f} x {(la1-la0)*60:.1f} arcmin")
+
+    # pre-select tiles that at least two epochs actually cover, and rank them by
+    # the number of covering epochs (so --max-tiles keeps the best tiles)
+    usable = []
+    for it, (tra, tdec) in enumerate(tiles):
+        pos = SkyCoord(tra * u.deg, tdec * u.deg)
+        cov = []
+        for e in epochs:
+            wht = np.load(e["wht_npy"], mmap_mode="r")
+            try:
+                px, py = e["wcs"].world_to_pixel(pos)
+            except Exception:
+                continue
+            if not (0 <= px < wht.shape[1] and 0 <= py < wht.shape[0]):
+                continue
+            if float(np.nanmax(np.asarray(wht[max(0, int(py) - 2):int(py) + 3,
+                                            max(0, int(px) - 2):int(px) + 3]))) > 0:
+                cov.append(e)
+        if len(cov) >= 2:
+            t = np.array([c["expstart"] for c in cov])
+            if t.max() - t.min() >= min_dt_days:
+                usable.append((len(cov), it, tra, tdec))
+    usable.sort(reverse=True)
+    if max_tiles:
+        usable = usable[:max_tiles]
+    log(f"[tiled {name}] {len(usable)} usable tiles "
+        f"({usable[0][0] if usable else 0} epochs at best)")
+
+    det_rows = []
+    for ncov, it, tra, tdec in usable:
+        pos = SkyCoord(tra * u.deg, tdec * u.deg)
+        stamps = []
+        for e in epochs:
+            wht = np.load(e["wht_npy"], mmap_mode="r")
+            try:
+                px, py = e["wcs"].world_to_pixel(pos)
+            except Exception:
+                continue
+            if not (0 <= px < wht.shape[1] and 0 <= py < wht.shape[0]):
+                continue
+            if float(np.nanmax(np.asarray(wht[max(0, int(py) - 2):int(py) + 3,
+                                            max(0, int(px) - 2):int(px) + 3]))) <= 0:
+                continue
+            sci = np.load(e["sci_npy"], mmap_mode="r")
+            try:
+                cs = Cutout2D(np.asarray(sci), pos, tile_arcsec * u.arcsec, wcs=e["wcs"],
+                              mode="partial", fill_value=np.nan)
+                cw = Cutout2D(np.asarray(wht), pos, tile_arcsec * u.arcsec, wcs=e["wcs"],
+                              mode="partial", fill_value=0.0)
+            except Exception:
+                continue
+            if np.nanmean(cw.data > 0) < 0.5:
+                continue
+            stamps.append(dict(assoc=e["assoc"], expstart=e["expstart"], exptime=e["exptime"],
+                               sci=cs.data.astype(np.float32), wht=cw.data.astype(np.float32)))
+        if len(stamps) < 2:
+            continue
+        if max_epochs_per_tile and len(stamps) > max_epochs_per_tile:
+            # keep an even sampling of the baseline
+            idx = np.linspace(0, len(stamps) - 1, max_epochs_per_tile).round().astype(int)
+            stamps = [stamps[i] for i in sorted(set(idx))]
+        seasons = sorted(set(int(s["expstart"] // season_bin_days) for s in stamps))
+        for s in stamps:
+            season = int(s["expstart"] // season_bin_days)
+            if len(seasons) > 1:
+                others = [o for o in stamps if int(o["expstart"] // season_bin_days) != season]
+            else:
+                others = [o for o in stamps if o["assoc"] != s["assoc"]]
+            if len(others) < 1:
+                continue
+            ref2, refw2 = hosts.make_reference(
+                [dict(sci=o["sci"], wht=o["wht"], exptime=o["exptime"],
+                      expstart=o["expstart"], assoc=o["assoc"]) for o in others])
+            try:
+                diff, var, kern, psf = hosts.subtract_epoch(ref2, refw2, s["sci"], s["wht"])
+            except Exception:
+                continue
+            scale = img.variance_scale(diff, var)
+            snr, amp = img.matched_filter(diff, var * scale, psf)
+            dets = img.detect_sources(snr, amp, thresh=thresh)
+            nyx = snr.shape
+            ref_std = img.mad_sigma(ref2[np.isfinite(ref2)])
+            for d in dets:
+                if not (8 < d["x"] < nyx[1] - 8 and 8 < d["y"] < nyx[0] - 8):
+                    continue
+                md = img.monopole_dipole_fit(diff, var * scale, psf, d["x"], d["y"])
+                yy, xx = int(round(d["y"])), int(round(d["x"]))
+                ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+                det_rows.append(dict(
+                    tile=it, x=d["x"], y=d["y"], snr=d["snr"], amp_njy=d["flux"] * 10.0,
+                    assoc=s["assoc"], expstart=s["expstart"], exptime=s["exptime"],
+                    season=season, mono_snr=md["mono_snr"], dipole_ratio=md["dipole_ratio"],
+                    ref_peak_snr=(ref_peak / ref_std if ref_std > 0 else np.nan)))
+    if not det_rows:
+        log("[tiled] no detections")
+        return pd.DataFrame(), pd.DataFrame()
+    det = pd.DataFrame(det_rows)
+    from scipy.spatial import cKDTree
+    merged = []
+    for tile, g in det.groupby("tile"):
+        xy = g[["x", "y"]].to_numpy()
+        tree = cKDTree(xy)
+        used = set()
+        for i in range(len(xy)):
+            if i in used:
+                continue
+            idx = [j for j in tree.query_ball_point(xy[i], r=2.5) if j not in used]
+            for j in idx:
+                used.add(j)
+            sub = g.iloc[idx].sort_values("snr", ascending=False).drop_duplicates(subset=["assoc"])
+            merged.append(dict(tile=tile, x=float(sub.x.mean()), y=float(sub.y.mean()),
+                               n_epochs=int(len(sub)), max_snr=float(sub.snr.max()),
+                               max_mono_snr=float(np.nanmax(sub.mono_snr)),
+                               min_dipole_ratio=float(np.nanmin(sub.dipole_ratio)),
+                               ref_peak_snr=float(np.nanmedian(sub.ref_peak_snr)),
+                               expstart_min=float(sub.expstart.min()),
+                               expstart_max=float(sub.expstart.max()),
+                               amp_max_njy=float(sub.amp_njy.max()),
+                               snr_list=";".join(f"{r.snr:.1f}@{r.expstart:.0f}"
+                                                 for r in sub.itertuples())))
+    cand = pd.DataFrame(merged)
+    pix = 0.04  # arcsec/px on the DJA grid
+    half = tile_arcsec / pix / 2.0
+    ras, decs = [], []
+    for r in cand.itertuples():
+        tra, tdec = tiles[int(r.tile)]
+        c = SkyCoord(tra * u.deg, tdec * u.deg)
+        w = c.spherical_offsets_by(-(r.x - half) * pix * u.arcsec,
+                                   (r.y - half) * pix * u.arcsec)
+        ras.append(w.ra.deg)
+        decs.append(w.dec.deg)
+    cand["ra"] = ras
+    cand["dec"] = decs
+    cand["field"] = name
+    cand["filter"] = filt
+    log(f"[tiled {name}] {len(det)} epoch detections -> {len(cand)} merged candidates")
+    return cand, det

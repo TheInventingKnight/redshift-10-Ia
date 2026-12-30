@@ -293,3 +293,62 @@ def flux_limit_map(var, psf, nsig=5.0):
     good = den > 0
     out[good] = nsig / np.sqrt(den[good])
     return out
+
+
+def monopole_dipole_fit(diff, var, psf, x, y, half=8, nshift=0.5):
+    """Separate a true on-source monopole from a centroid-offset dipole.
+
+    A real transient at (x, y) is a *monopole*: the difference image matches the
+    PSF with no derivative terms.  An imperfectly subtracted static source
+    produces a *dipole*: the residual is the derivative of the PSF along the
+    centroid-offset direction.  We fit
+
+        diff = A * PSF + Bx * dPSF/dx + By * dPSF/dy + const
+
+    on a small stamp by linear least squares with the propagated variance, and
+    report the monopole significance A/sigma_A and the dipole-to-monopole ratio
+    sqrt(Bx^2 + By^2)/|A|.
+    """
+    ny, nx = diff.shape
+    xi, yi = int(round(x)), int(round(y))
+    y0, y1 = max(0, yi - half), min(ny, yi + half + 1)
+    x0, x1 = max(0, xi - half), min(nx, xi + half + 1)
+    if (y1 - y0) < 7 or (x1 - x0) < 7:
+        return dict(mono=np.nan, mono_err=np.nan, mono_snr=np.nan, dipole_ratio=np.nan)
+    d = np.nan_to_num(diff[y0:y1, x0:x1]).astype(float)
+    v = np.asarray(var[y0:y1, x0:x1], float)
+    ok = np.isfinite(v) & (v > 0)
+    if ok.sum() < 20:
+        return dict(mono=np.nan, mono_err=np.nan, mono_snr=np.nan, dipole_ratio=np.nan)
+
+    def shift(a, dx, dy):
+        return shift_subpix(a, dx, dy)
+
+    p0 = psf
+    pdx = (shift(psf, nshift, 0) - shift(psf, -nshift, 0)) / (2 * nshift)
+    pdy = (shift(psf, 0, nshift) - shift(psf, 0, -nshift)) / (2 * nshift)
+    hy, hx = p0.shape[0] // 2, p0.shape[1] // 2
+    cy, cx = yi - y0, xi - x0
+    ty0, ty1 = cy - hy, cy + hy + 1
+    tx0, tx1 = cx - hx, cx + hx + 1
+    if ty0 < 0 or tx0 < 0 or ty1 > d.shape[0] or tx1 > d.shape[1]:
+        return dict(mono=np.nan, mono_err=np.nan, mono_snr=np.nan, dipole_ratio=np.nan)
+
+    stamp_shape = (ty1 - ty0, tx1 - tx0)
+    cols = [p0, pdx, pdy, np.ones(stamp_shape)]
+    M = np.array([c.reshape(-1) for c in cols]).T
+    yv = d[ty0:ty1, tx0:tx1].reshape(-1)
+    w = 1.0 / v[ty0:ty1, tx0:tx1].reshape(-1)
+    good = np.isfinite(w) & (w > 0)
+    Mw = M[good] * np.sqrt(w[good])[:, None]
+    yw = yv[good] * np.sqrt(w[good])
+    try:
+        coef, *_ = np.linalg.lstsq(Mw, yw, rcond=None)
+        cov = np.linalg.inv(Mw.T @ Mw)
+    except np.linalg.LinAlgError:
+        return dict(mono=np.nan, mono_err=np.nan, mono_snr=np.nan, dipole_ratio=np.nan)
+    A, Bx, By = coef[0], coef[1], coef[2]
+    sigA = float(np.sqrt(max(cov[0, 0], 1e-30)))
+    dip = float(np.hypot(Bx, By))
+    return dict(mono=float(A), mono_err=sigA, mono_snr=float(A / sigA),
+                dipole_ratio=float(dip / abs(A)) if A != 0 else np.inf)
