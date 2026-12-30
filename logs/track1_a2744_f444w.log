@@ -1,0 +1,34 @@
+nohup: ignoring input
+[hosts] 8980 unique spec-z hosts with z>=3.0 grade>=2 -> logs/hosts_zspec.csv
+zbin
+3-5      5779
+5-6      1635
+6-8      1341
+8-9       148
+9-10       48
+10-12      23
+>12         6
+[Abell2744] 7 hosts with 8.0<=z<20.0 within 2.5'
+[Abell2744/F444W] 15 epochs x 7 hosts (baseline 734 d)
+   epoch 1/15 @ 59873 (4s)
+   epoch 6/15 @ 59890 (22s)
+   epoch 11/15 @ 60160 (37s)
+[Abell2744/F444W] cutout sets for 6 hosts
+  z0028_3.5671-30.3779: n=3 maxSNR=1.75 rawChi2=0.18 (0s)
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+WARNING: NoDetectionsWarning: Sources were found, but none pass the filtering criteria [photutils.detection.core]
+  z0037_3.5925-30.4015: n=4 maxSNR=3.49 rawChi2=0.17 (0s)
+  z0038_3.5950-30.4007: n=4 maxSNR=2.84 rawChi2=0.43 (0s)
+  z0048_3.5681-30.3831: n=4 maxSNR=3.10 rawChi2=0.90 (0s)
+  z0056_3.6172-30.4255: n=3 maxSNR=3.36 rawChi2=0.65 (0s)
+  z0163_3.6038-30.4158: n=3 maxSNR=2.64 rawChi2=0.62 (0s)
+wrote logs/hostlc_Abell2744_F444W.csv (21 rows)
+             host_id  n_epochs  max_abs_snr  max_pos_snr  n_epochs_snr5  chi2_red  raw_chi2_red  raw_med_njy  raw_med_err_njy   raw_mag
+z0037_3.5925-30.4015         4     3.487966     3.487966              0 10.109784      0.171543    15.096571         1.432547 28.452870
+z0056_3.6172-30.4255         3     3.358113     3.358113              0  7.917241      0.650123    73.308393         2.404703 26.737181
+z0048_3.5681-30.3831         4     3.098620     1.875435              0  4.793931      0.897213     6.899711         1.818629 29.302988
+z0038_3.5950-30.4007         4     2.839039     1.733578              0  4.672177      0.429735    14.083638         1.441789 28.528279
+z0163_3.6038-30.4158         3     2.636616     2.029500              0  5.801283      0.617651     6.571275         1.044350 29.355942
+z0028_3.5671-30.3779         3     1.747785     1.586259              0  3.083148      0.178637    22.406051         2.480871 28.024152

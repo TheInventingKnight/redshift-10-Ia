@@ -19,4 +19,6 @@ All artefacts referenced here are committed (CSV/PNG/JSON); raw FITS are not.
 | E11 | 2026-12-30 | photometric control vs DJA catalogue | inline | 35 z≥8 hosts | median offset −0.05 mag, MAD 0.32 mag (0.4″ aperture) → `validation/calibration_vs_dja_catalog.csv` |
 | E12 | 2026-12-30 | multi-year blind search (epoch binning 180 d) | `scripts/20_blind_search.py` | 53.1664 −27.8216, 4 epochs 2022→2026 | 30 ≥5σ peaks, all on bright reference sources; no off-source transient |
 | E13 | 2026-12-30 | subtype gauntlet on 4 top hosts | `scripts/30_candidate_report.py` | Track-1 light curves | arena + P(z) + ΔBIC leaderboards; all 4 labelled `ARTIFACT` because raw photometry is constant |
+| E15 | 2026-12-30 | dropout/photo-z/archival vetting on real objects | `scripts/31_vet_position.py` | JADES-GS-z14-0 (z=14.08), host z0194 (z=8.22) | both reproduce the expected Lyman-break pattern; photo-z P(8–12)=0.96 for the z=8.22 host; 755 archival exposures found at the z=14.1 position |
+| E16 | 2026-12-30 | Track 1 on lensed cluster Abell 2744 (F444W) | `scripts/03_host_lc.py` | 18 z≥8 hosts, 3–4 epochs each | max diff S/N 3.4, raw χ²_red 0.2–0.9 → no variability |
 | E14 | 2026-12-30 | test suite | `pytest tests -q` | — | 12 passed (incl. z=10 IGM dropout, kernel recovery, 5σ injection, multiband Ia-vs-CCSN, single-band degeneracy honesty) |

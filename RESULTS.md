@@ -77,6 +77,24 @@ photometry measurement for every epoch.
 spectroscopically confirmed z ≥ 8 galaxies shows a transient with a 5σ
 F444W amplitude above the per-epoch limit (~29.0 AB, i.e. ~9 nJy).
 
+## 3b. Phase 4 vetting machinery validated on real objects
+
+`scripts/31_vet_position.py` runs multi-band deep photometry (DJA combined
+stacks, 6 bands), a redshift-aware Lyman-break test, a flat-prior photo-z grid
+with dust, and the full archival exposure history at any position. Validated on
+two real objects with spectroscopic redshifts:
+
+| object | z_spec | break (µm) | blueward bands | max blue S/N | redward detections | P(8-12) | P(<4) |
+|---|---|---|---|---|---|---|---|
+| JADES-GS-z14-0 | 14.08 | 1.83 | F090W, F115W | 2.7σ | F200W–F444W (8–12σ) | 0.04 | 0.00 |
+| host z0194 | 8.22 | 1.12 | F090W | 3.1σ | F115W–F444W (26–49σ) | **0.96** | 0.00 |
+
+Both show the expected Lyman-break pattern, and the photo-z posterior recovers
+the spectroscopic redshift window in both cases. The archival tool finds
+**755 public exposures (MJD 52489 → 60954, i.e. 2012–2025)** at the z = 14.1
+position — the multi-year history needed for the "one-shot explosion vs
+flickering AGN" test is fully available.
+
 ## 4. Blind difference imaging (Tracks 2/3/4)
 
 * 10-epoch blind search over the JADES-deep 60″×60″ ROI: 35 ≥5σ peaks, **all**
