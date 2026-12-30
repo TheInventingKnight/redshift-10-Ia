@@ -32,4 +32,6 @@ All artefacts referenced here are committed (CSV/PNG/JSON); raw FITS are not.
 | E25 | 2026-12-30 | z>=10 host scan (all 32 hosts, 3 filters) | `scripts/04_host_scan_all.py` | GOODS-S/N, COSMOS, UDS, MoM, NGDEEP, A2744 | 56 light curves, **0 detections**, max raw excess 3.3σ |
 | E26 | 2026-12-30 | z>=8 host scan (208 hosts, 17 fields) | same | all DJA fields | 225 light curves / 122 hosts completed, **0 detections**, 2 hosts at 5σ raw excess (vetted) |
 | E27 | 2026-12-30 | MIRI F1000W multi-epoch differencing | `src/miri.py`, `scripts/60_miri_search.py` | MIRI-XDF (GOODS-S), 4x28 ks | 5σ limit **30.7 AB (1.9 nJy)**; 110 epoch detections, **0 monopoles**; variance rescaling 4-7 |
+| E28 | 2026-12-30 | raw-photometry vetting of 200 blind survivors | `scripts/52_vet_blind_survivors.py` | GOODS-S tiled survivors | **0/200 at >=5 sigma** (max 3.22σ, median 1.18σ) |
+| E29 | 2026-12-30 | tiled blind search, Abell 2744 F444W | `scripts/50_tiled_blind.py` | 158 tiles, up to 6 epochs | 56 258 epoch detections -> 52 879 merged -> 2 812 after filters -> **0/40 top survivors pass the raw-photometry test** |
 | E14 | 2026-12-30 | test suite | `pytest tests -q` | — | 12 passed (incl. z=10 IGM dropout, kernel recovery, 5σ injection, multiband Ia-vs-CCSN, single-band degeneracy honesty) |

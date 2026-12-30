@@ -182,9 +182,12 @@ uses only the epochs that actually cover it, with season-split references.
 
 * GOODS-S F444W: **262 usable tiles (up to 14 epochs each) covering
   164 arcmin²** — ~160× the Session-1 blind area.
-* 30 983 raw merged difference peaks → 2 776 pass local-noise + monopole +
-  faint-source filters → **0 of the top 25 (and 0 of 25 random survivors) show a
-  ≥5σ raw flux excess** (max 3.2σ).  All are subtraction/edge artifacts.
+* GOODS-S: 30 983 raw merged difference peaks → 2 776 pass local-noise +
+  monopole + faint-source filters → **0 of the top 200 show a ≥5σ raw flux
+  excess** (max 3.22σ, median 1.18σ).  All are subtraction/edge artifacts.
+* **Abell 2744** (lensed cluster, F444W): 158 usable tiles (up to 6 epochs),
+  56 258 epoch detections → 52 879 merged candidates → 2 812 after the same
+  filters → **0 of the top 40 show a ≥5σ raw flux excess**.
 * Same test, same code, on real SNe: 12.5σ (adsy), 14.1σ (adsv) — so the test is
   demonstrably sensitive, not vacuous.
 
