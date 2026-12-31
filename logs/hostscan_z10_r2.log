@@ -1,0 +1,77 @@
+[hosts] reusing committed catalogue logs/hosts_zspec.csv (8980 hosts z>=3.0)
+[scan] 29 hosts with 10.0 <= z < 99.0 in 9 fields
+field
+GOODS-S       7
+NGDEEP        6
+COSMOS-Web    6
+UDS           4
+MoM-COSMOS    2
+Abell2744     1
+CEERS         1
+GOODS-N       1
+MACS0647      1
+
+[Abell2744/F444W] 1 hosts
+[Abell2744/F444W] 2 epochs x 1 hosts (baseline 714 d)
+   epoch 1/2 @ 59890 (4s)
+  cutout sets for 0 hosts
+
+[Abell2744/F356W] 1 hosts
+[Abell2744/F356W] 5 epochs x 1 hosts (baseline 399 d)
+   epoch 1/5 @ 59890 (4s)
+  cutout sets for 1 hosts
+  1 light curves, 0 with a >=5 sigma raw excess (19s)
+
+[Abell2744/F277W] 1 hosts
+[Abell2744/F277W] 1 epochs x 1 hosts (baseline 0 d)
+   epoch 1/1 @ 59890 (4s)
+  cutout sets for 0 hosts
+
+[CEERS/F444W] 1 hosts
+[CEERS/F444W] 1 epochs x 1 hosts (baseline 0 d)
+   epoch 1/1 @ 59934 (3s)
+  cutout sets for 0 hosts
+
+[CEERS/F356W] 1 hosts
+[CEERS/F356W] 1 epochs x 1 hosts (baseline 0 d)
+   epoch 1/1 @ 59934 (3s)
+  cutout sets for 0 hosts
+
+[CEERS/F277W] 1 hosts
+[CEERS/F277W] 1 epochs x 1 hosts (baseline 0 d)
+   epoch 1/1 @ 59934 (3s)
+  cutout sets for 0 hosts
+
+[COSMOS-Web/F444W] 6 hosts
+[COSMOS-Web/F444W] 14 epochs x 6 hosts (baseline 1097 d)
+   epoch 1/14 @ 59752 (3s)
+   epoch 6/14 @ 59935 (20s)
+   epoch 11/14 @ 60480 (37s)
+  cutout sets for 4 hosts
+  4 light curves, 0 with a >=5 sigma raw excess (49s)
+
+[COSMOS-Web/F356W] 6 hosts
+[COSMOS-Web/F356W] 12 epochs x 6 hosts (baseline 1097 d)
+   epoch 1/12 @ 59752 (3s)
+   epoch 6/12 @ 59938 (24s)
+Traceback (most recent call last):
+  File "/workspace/project/redshift-10-Ia/scripts/04_host_scan_all.py", line 145, in <module>
+  File "/workspace/project/redshift-10-Ia/scripts/04_host_scan_all.py", line 101, in main
+        continue
+         ^^^^^^^
+    t0 = time.time()
+    ^^^^^^^^^^^^^^^^
+    print(f"\n[{field}/{filt}] {len(todo)} hosts")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/project/redshift-10-Ia/src/hosts.py", line 143, in run_field_cutouts
+    sci, hdr = dja._read_fits_any(sci_path)
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/workspace/project/redshift-10-Ia/src/dja.py", line 112, in _read_fits_any
+    with gzip.open(path, "rb") as fh:
+         ~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/gzip.py", line 66, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+  File "/usr/local/lib/python3.13/gzip.py", line 205, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/z10_cache/mosaic/j141956p5252_60480-3990-f356w_00065-f356w-clear_drc_sci.fits.gz'

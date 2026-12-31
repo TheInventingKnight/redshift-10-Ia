@@ -226,3 +226,115 @@ def test_raw_excess_rejects_constant_source():
     lc["season"] = (lc.expstart // 365).astype(int)
     out = H.raw_excess_snr(lc)
     assert np.nanmax(out.raw_excess_snr) < 4.0
+
+
+# --------------------------------------------------------------------------- #
+# anti-artifact QA (Session 11): mode annotation, quadrant split, DQ veto
+# --------------------------------------------------------------------------- #
+
+def test_dja_mode_annotation_keeps_grism_program_direct_images():
+    """Direct imaging frames of a grism program are imaging epochs, not grism."""
+    from src import dja
+    df = pd.DataFrame(dict(
+        assoc_name=["j033236m2745_unknown-f444w-grismr_00059",
+                    "j033236m2745_unknown-f444w-grismr_00051",
+                    "j033244m2748_nircam-epoch-1a-12577-f444w_00029",
+                    "j0332_grism-gr150r"],
+        filter=["F444W-CLEAR", "F444W-GRISM", "F444W-CLEAR", "CLEAR-GRISM"],
+        exptime=[934.0, 1200.0, 4122.0, 2500.0],
+    ))
+    out = dja.annotate_mode(df)
+    assert list(out.is_direct) == [True, False, True, False]
+    assert list(out.is_grism_program) == [True, True, False, True]
+    assert list(out.shallow_grism_ref) == [True, True, False, False]
+
+
+def test_quadrant_split_isolates_a_single_wedge():
+    from src import qa
+    yy, xx = np.mgrid[0:61, 0:61]
+    rr = np.hypot(xx - 30, yy - 30)
+    diff = np.zeros((61, 61))
+    diff[(rr > 3) & (rr <= 6) & (yy > 30) & (yy - 30 > np.abs(xx - 30))] = 1.0
+    q = qa.quadrant_split(diff, 30, 30)
+    assert q["N"] > 0
+    assert abs(q["S"]) < 1e-9 and abs(q["E"]) < 1e-9 and abs(q["W"]) < 1e-9
+
+
+def test_redistribution_toward_star_is_rejected():
+    """z0194 pattern: positive in the star quadrant, negative opposite."""
+    from src import qa
+    yy, xx = np.mgrid[0:61, 0:61]
+    rr = np.hypot(xx - 30, yy - 30)
+    ring = (rr > 3) & (rr <= 6)
+    diff = np.zeros((61, 61))
+    diff[ring & (yy < 30) & (30 - yy > np.abs(xx - 30))] = 1.0     # south wedge
+    diff[ring & (yy > 30) & (yy - 30 > np.abs(xx - 30))] = -0.4    # north wedge
+    q = qa.quadrant_split(diff, 30, 30)
+    out = qa.redistribution_test(q, star_pa_deg=180.0)             # star to the south
+    assert out["verdict"] == "REDISTRIBUTION_TOWARD_STAR"
+    out2 = qa.redistribution_test(q, star_pa_deg=0.0)              # star to the north
+    assert out2["verdict"] == "SINGLE_QUADRANT_AWAY_FROM_STAR"
+
+
+def test_redistribution_flat_field_is_no_excess():
+    from src import qa
+    rng = np.random.default_rng(11)
+    diff = rng.normal(0.0, 0.05, (61, 61))
+    q = qa.quadrant_split(diff, 30, 30)
+    assert qa.redistribution_test(q, star_pa_deg=90.0)["verdict"] == "NO_EXCESS"
+
+
+def test_quadrant_of_pa_mapping():
+    from src import qa
+    assert qa.quadrant_of_pa(0.0) == "N"
+    assert qa.quadrant_of_pa(90.0) == "E"
+    assert qa.quadrant_of_pa(180.0) == "S"
+    assert qa.quadrant_of_pa(270.0) == "W"
+    assert qa.quadrant_of_pa(359.0) == "N"
+
+
+def test_dq_veto_drops_a_flagged_dither(tmp_path):
+    """A dither with >5 % flagged aperture pixels must not enter the mean."""
+    from astropy.io import fits
+    from src import qa
+
+    ra, dec = 150.0, 2.2
+    ny = nx = 121
+    wcs_hdr = fits.Header(dict(NAXIS=2, NAXIS1=nx, NAXIS2=ny, CTYPE1="RA---TAN", CTYPE2="DEC--TAN",
+                   CRPIX1=61, CRPIX2=61, CRVAL1=ra, CRVAL2=dec,
+                   CD1_1=-1.111e-5, CD1_2=0.0, CD2_1=0.0, CD2_2=1.111e-5,
+                   PIXAR_SR=9.3e-14, PA_V3=308.0, EXPTIME=1000.0,
+                   DETECTOR="NRCALONG", FILTER="F444W"))
+    yy, xx = np.mgrid[0:ny, 0:nx]
+    rr = np.hypot(xx - 60, yy - 60)
+
+    def write(path, flux_njy, dq_frac, pa):
+        sci = np.full((ny, nx), 1.0)
+        sci[rr <= 3] += flux_njy / 10.0                    # 10 nJy per MJy/sr unit
+        err = np.full((ny, nx), 0.01)
+        dq = np.zeros((ny, nx), np.int16)
+        if dq_frac > 0:
+            k = int(dq_frac * (rr <= 3).sum())
+            flat = np.argsort(rr.ravel())[:k]
+            dq.ravel()[flat] = 1
+        hdr = wcs_hdr.copy()
+        hdr["PA_V3"] = pa
+        fits.HDUList([fits.PrimaryHDU(),
+                      fits.ImageHDU(sci, header=hdr, name="SCI"),
+                      fits.ImageHDU(err, name="ERR"),
+                      fits.ImageHDU(dq, name="DQ")]).writeto(path, overwrite=True)
+
+    clean = tmp_path / "clean_cal.fits"
+    dirty = tmp_path / "dirty_cal.fits"
+    write(clean, 20.0, 0.0, 308.0)
+    write(dirty, 200.0, 0.6, 52.0)                          # 60 % flagged, 10x brighter
+
+    m1 = qa.measure_cal(str(clean), ra, dec)
+    m2 = qa.measure_cal(str(dirty), ra, dec)
+    assert m1["dq_frac"] < 0.05
+    assert m2["dq_frac"] > 0.05
+    assert abs(m1["pa_v3"] - 308.0) < 1e-6
+    assert abs(m2["pa_v3"] - 52.0) < 1e-6
+    # the flagged dither is brighter and must be excluded by the veto
+    assert m2["flux_njy"] > 2 * m1["flux_njy"]
+    assert (m2["dq_frac"] >= 0.05) is True

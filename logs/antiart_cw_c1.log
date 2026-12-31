@@ -1,0 +1,61 @@
+=== COSMOS-Web-c1 (150.063810 +2.268798) F444W ===
+[qa] COSMOS-Web-c1 F444W @ 59908.5: no MAST exposures
+[qa] COSMOS-Web-c1 F444W @ 60075.7: no MAST exposures
+[qa] COSMOS-Web-c1 F444W @ 60076.4: no MAST exposures
+[qa] COSMOS-Web-c1 F444W @ 60082.4: no MAST exposures
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    92.291829 from OBSGEO-[XYZ].
+Set OBSGEO-B to    12.223256 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1668825667.126 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    92.294239 from OBSGEO-[XYZ].
+Set OBSGEO-B to    12.220247 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1668839729.736 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    92.296618 from OBSGEO-[XYZ].
+Set OBSGEO-B to    12.217275 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1668853618.926 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] COSMOS-Web-c1 F444W 60286.9: 1/3 clean dithers, -1.78 +/- 5.12 nJy, max DQ_frac 0.07, PA_V3 293.0
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.343286 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.934055 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696313124.819 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.343861 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.933881 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696311556.893 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.344813 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.933593 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696308950.071 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.345406 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.933414 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696307321.111 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] COSMOS-Web-c1 F444W 60307.4: 1/2 clean dithers, 1.27 +/- 8.75 nJy, max DQ_frac 0.21, PA_V3 293.1
+[qa] COSMOS-Web-c1 F444W @ 60451.1: no MAST exposures
+[raw] DQ-clean season-split excess 0.20 sigma (-1.0 -> 1.3 nJy, 2 epochs)
+WARNING: FITSFixedWarning: The WCS transformation has more axes (2) than the image it is associated with (0) [astropy.wcs.wcs]
+   cached 1/13 j100020p0214_bluejay-master-north-1810-f444w_00007 21989s
+   cached 2/13 j100020p0214_bluejay-master-north-1810-f444w_00002 21989s
+   cached 3/13 j100028p0217_cosmos-1-f444w_00326 838s
+   cached 4/13 j100028p0217_cosmos-1-f444w_00413 838s
+   cached 5/13 j100028p0217_cosmos-1-f444w_00454 838s
+   cached 6/13 j100028p0217_cosmos-1-f444w_00460 838s
+   cached 7/13 j100024p0221_cosmos-1-f444w_00159 838s
+   cached 8/13 j100024p0221_cosmos-1-f444w_00249 838s
+   cached 9/13 j100028p0215_v156-2514-f444w_02260 2319s
+   cached 10/13 j100028p0215_v156-2514-f444w_02265 2319s
+   cached 11/13 j095944p0222_cwebtile-3-8-1727-f444w_07222 1031s
+   cached 12/13 j095944p0222_cwebtile-3-7-1727-f444w_07246 1031s
+   cached 13/13 j100028p0217_cosmos-1-tile-22-1837-f444w_00547 838s
+/workspace/project/redshift-10-Ia/src/hosts.py:230: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:231: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:230: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:231: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:230: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:231: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+[quad] {'verdict': 'NO_EXCESS', 'star_quadrant': None, 'pos_quadrants': '', 'neg_quadrants': ''}
+[quad] N +6.9 E +3.3 S +2.0 W -4.1 nJy; star PA None
+[dropout] max blue S/N nan -> BLUE CONTINUUM (low z)
+[verdict] KILLED_NO_DQ_CLEAN_EXCESS
+wrote validation/antiart/COSMOS-Web-c1.json

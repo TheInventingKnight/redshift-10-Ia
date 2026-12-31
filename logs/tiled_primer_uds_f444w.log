@@ -1,0 +1,1564 @@
+WARNING: FITSFixedWarning: The WCS transformation has more axes (2) than the image it is associated with (0) [astropy.wcs.wcs]
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/blind.py:431: RuntimeWarning: All-NaN slice encountered
+  ref_peak = float(np.nanmax(ref2[max(0, yy - 3):yy + 4, max(0, xx - 3):xx + 4]))
+/workspace/project/redshift-10-Ia/src/blind.py:465: RuntimeWarning: All-NaN slice encountered
+  ref_peak_snr=float(np.nanmedian(sub.ref_peak_snr)),
+/workspace/project/redshift-10-Ia/src/blind.py:461: RuntimeWarning: All-NaN axis encountered
+  max_local_snr=float(np.nanmax(sub.local_snr))
+/workspace/project/redshift-10-Ia/src/blind.py:463: RuntimeWarning: All-NaN axis encountered
+  max_mono_snr=float(np.nanmax(sub.mono_snr)),
+/workspace/project/redshift-10-Ia/src/blind.py:464: RuntimeWarning: All-NaN axis encountered
+  min_dipole_ratio=float(np.nanmin(sub.dipole_ratio)),
+   cached 1/35 j021728m0510_unknown-f444w_00080 1675s
+   cached 2/35 j021728m0510_unknown-f444w_00082 1675s
+   cached 3/35 j021744m0514_unknown-f444w_00291 838s
+   cached 4/35 j021728m0514_unknown-f444w_00454 838s
+   cached 5/35 j021728m0514_unknown-f444w_00874 838s
+   cached 6/35 j021728m0514_unknown-f444w_00916 838s
+   cached 7/35 j021728m0509_uds-2-f444w_00159 838s
+   cached 8/35 j021728m0509_uds-2-f444w_00206 838s
+   cached 9/35 j021728m0509_uds-2-f444w_00209 838s
+   cached 10/35 j021728m0509_uds-2-f444w_00253 838s
+   cached 11/35 j021728m0509_uds-2-f444w_00255 838s
+   cached 12/35 j021728m0509_uds-2-f444w_00420 838s
+   cached 13/35 j021728m0509_uds-2-f444w_00425 838s
+   cached 14/35 j021728m0509_uds-2-tile-7-copy-f444w_00467 838s
+   cached 15/35 j021728m0509_uds-2-tile-7-copy-f444w_00462 838s
+   cached 16/35 j021728m0509_uds-2-f444w_00509 838s
+   cached 17/35 j021728m0509_uds-2-f444w_00596 838s
+   cached 18/35 j021728m0509_uds-2-f444w_00590 838s
+   cached 19/35 j021728m0509_uds-2-tile-6-copy-f444w_00639 838s
+   cached 20/35 j021728m0509_uds-2-tile-6-copy-f444w_00632 838s
+   cached 21/35 j021728m0509_uds-2-f444w_00680 838s
+   cached 22/35 j021728m0509_uds-2-f444w_00674 838s
+   cached 23/35 j021728m0509_uds-2-f444w_00718 838s
+   cached 24/35 j021728m0509_uds-2-f444w_00717 838s
+   cached 25/35 j021732m0509_uds-2-f444w_00844 838s
+   cached 26/35 j021732m0509_uds-2-f444w_00846 838s
+   cached 27/35 j021732m0509_uds-2-f444w_01992 838s
+   cached 28/35 j021732m0509_uds-2-f444w_01985 838s
+   cached 29/35 j021700m0504_v022-3990-f444w_00014 18940s
+   cached 30/35 j021652m0508_v064-3990-f444w_00049 18940s
+   cached 31/35 j021652m0508_v064-3990-f444w_00044 18940s
+   cached 32/35 j021712m0509_uds-2-tile-8-1837-f444w_00035 838s
+   cached 33/35 j021712m0509_uds-2-tile-8-1837-f444w_00036 838s
+   cached 34/35 j021716m0509_uds-2-tile-10-1837-f444w_00079 838s
+   cached 35/35 j021716m0509_uds-2-tile-10-1837-f444w_00084 838s
+[tiled PRIMER-UDS-F444W] 35 epochs, 650 tiles of 25" covering 10.9 x 10.8 arcmin
+[tiled PRIMER-UDS-F444W] 166 usable tiles (7 epochs at best)
+[tiled PRIMER-UDS-F444W] 32462 epoch detections -> 31765 merged candidates
+
+31765 merged candidates, 6180 pass the monopole filter
+       ra       dec  n_epochs     max_snr  max_mono_snr  min_dipole_ratio  ref_peak_snr  amp_max_njy                  snr_list
+34.311102 -5.090499         1 3812.449600   3890.058452          0.258356   1193.774536 32646.928187              3812.4@60514
+34.273196 -5.108207         1 3009.789473   3033.143271          0.259386    909.702637 23531.952626              3009.8@60154
+34.292248 -5.122086         2 3088.143918   2120.048483          0.351729           NaN  8351.599889 3088.1@60322;1074.7@60509
+34.312051 -5.082377         1 3110.105778   1744.714631          0.581988           NaN  8012.355843              3110.1@60298
+34.285954 -5.140619         2 2947.911315   1589.685087          0.216964           NaN 20963.872113 2947.9@60154;2801.4@60154
+34.290214 -5.151797         2  922.370632   1311.606706          0.266263   5868.438965  7157.224068   922.4@60154;855.2@60154
+34.328056 -5.159111         1 1868.471658   1253.263911          0.205685           NaN 13186.768494              1868.5@60514
+34.329060 -5.163444         1 1538.423579   1016.628814          0.243996           NaN 10380.971169              1538.4@60514
+34.323987 -5.089122         2 1515.321201    817.442800          0.677515   1922.985596  2902.308069   1515.3@60298;67.1@60514
+34.275759 -5.125774         1 3118.559853    797.320062          0.371778           NaN  6907.264902              3118.6@60322
+34.284838 -5.140830         2  998.727350    753.386684          0.203539           NaN  7242.610101   998.7@60154;986.1@60154
+34.329681 -5.085822         2  544.007359    612.370230          0.583542   1833.574341  7893.428170   544.0@60514;205.8@60298
+34.313030 -5.128232         1  854.284787    557.914323          0.510901    797.583435  6658.118386               854.3@60509
+34.314982 -5.135610         1 1176.197042    548.711022          1.059921           NaN 10486.359216              1176.2@60514
+34.327880 -5.089277         1  191.946171    548.702818          1.868367   4079.726807  1464.058470               191.9@60298
+34.274074 -5.129463         1 2842.449668    522.381461          0.359460           NaN  6042.385390              2842.4@60322
+34.283455 -5.143163         2 1295.968809    507.296432          0.359378           NaN  8998.012267 1296.0@60154;1261.6@60154
+34.299501 -5.168692         2 3383.449624    488.349742          0.385540           NaN 22113.212994 3383.4@60322;1354.1@60509
+34.266067 -5.108017         1 1021.413886    462.649239          1.492539           NaN  1664.321434              1021.4@60322
+34.294354 -5.144309         2  630.989118    432.184216          0.490426           NaN  4081.989728   631.0@60154;608.9@60154

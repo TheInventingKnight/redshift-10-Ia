@@ -632,3 +632,134 @@ unaffected: the three published SNe recovered blind and the null results on
   covered windows, and finds none in the small blind-search areas probed here.
 * **No cosmological prior was used at any stage.** Candidates were never
   down-weighted for being at z ≈ 10; the null result is purely photometric.
+
+## 11. SESSION 11 (ROUND 2) — grism-program epochs unlocked, mandatory anti-artifact battery, six new fields
+
+### 11.1 The epoch-unlocking fix (`z0194` lesson 1)
+
+`dja.get_epochs` used to drop every association whose *name* contained "grism".
+That silently deleted the **direct imaging frames taken inside grism programs**,
+which are ordinary imaging epochs drizzled with a normal filter (`F444W-CLEAR`).
+`dja.annotate_mode` now classifies each product by its **filter/mode** — only a
+product whose filter carries a dispersive token (`GRISM`, `GR150`, `G102`,
+`G141`, `PRISM`, `MRS`) is rejected — and flags the short grism-program direct
+frames as `shallow_grism_ref` so they can be weighted or vetoed explicitly.
+
+Effect on the epoch inventories (`min_exptime = 800 s`, box 1′):
+
+| field | F444W epochs before | after | grism-program direct frames |
+|---|---|---|---|
+| CEERS | 3 | **14** | 4 |
+| PRIMER-UDS | 11 | **35** | 12 |
+| COSMOS-Web | 14 | **41** | 8 |
+| GOODS-S | 42 (name-filtered) | **39 usable / 4 grism-program** | 4, incl. 2026-09 |
+| GOODS-N | 20 | **35** | 24 (mostly 2025) |
+
+### 11.2 The mandatory anti-artifact battery (`src/qa.py`, `scripts/88_antiart_vet.py`)
+
+Every candidate at ≥4.5σ now has to pass, in order:
+
+1. **Per-dither DQ audit** of the raw level-2 `_cal.fits` (streamed from MAST,
+   one at a time, deleted after the cutout).  A dither with `DQ_frac > 0.05` in
+   the r = 3 px aperture is *reported and never averaged*; the epoch mean is an
+   inverse-variance weighted mean of the clean dithers only.  Dithers are
+   selected by **visit id** (the DJA association prefix `jw01837008001`), not by
+   a ±6 d window, because neighbouring visits of the same field otherwise leak
+   into the epoch.
+2. **`PA_V3` from the raw header** of every dither (never from a north-up mosaic).
+3. **Season-split raw-photometry excess recomputed from the DQ-clean dither
+   means**, so a DQ-corrupted epoch can no longer manufacture a detection.
+4. **N/E/S/W quadrant split** of the season-split difference image with the
+   direction of the nearest bright star.  Quadrants are *disjoint* 45° wedges, so
+   a compact source lights exactly one wedge while a PSF/wing change lights the
+   wedge facing the star.  `REDISTRIBUTION_TOWARD_STAR` is a kill.
+5. **Lyman-break dropout**: F090W/F115W must be flat; a detected blue continuum
+   means the object is low redshift.
+6. Star-masked ±1.5″ zoom difference PNG, inspected visually.
+
+`tests/test_pipeline.py` now also covers the mode annotation, the wedge
+isolation, the redistribution verdict (both star directions), the flat-field
+null, the position-angle mapping and the DQ veto.
+
+### 11.3 Six new blind fields, all peaks raw-tested
+
+`blind.tiled_blind` + `scripts/53_bulk_survivor_rawtest.py` (season-split raw
+excess on **every** filtered peak, not just the top ranks) plus the new
+`scripts/55_field_coverage.py` (honest area from the weight maps):
+
+| field | filter | epochs | usable tiles | searched area | coverage ≥2 ep & ≥2 seasons | merged candidates | ≥4.5σ |
+|---|---|---|---|---|---|---|---|
+| CEERS | F444W | 14 | 89 | 15.5′² | 27.4′² | 8 360 | 2 |
+| PRIMER-UDS | F444W | 35 | 166 | 28.8′² | 28.0′² | 31 765 | 9 |
+| COSMOS-Web | F444W | 41 | 269 | 46.7′² | 43.2′² | 60 672 | 13 |
+| MACS J0417 | F444W | 5 | 57 | 9.9′² | 11.5′² | 21 134 | 10 |
+| SMACS J0723 | F444W | 8 | 70 | 12.2′² | 45.4′² | 43 681 | 23 |
+| Abell 370 | F356W | 14 | 87 | 15.1′² | 15.4′² | 85 099 | 39 |
+| **new total** | | | **738** | **128.2′²** | | **250 711** | **96** |
+
+Together with the Session-3 fields (GOODS-S 45.5, A2744 27.4, GOODS-N 26.6,
+A S1063 9.4, MACS J0416 10.4 = 119.3′²) the survey has now differenced
+**247.5 arcmin² = 2.1 × 10⁻⁵ sr** of public JWST imaging.
+
+### 11.4 Every ≥4.5σ survivor, and what killed it
+
+`validation/round2_candidates.csv` (registry) and
+`validation/round2_triage_quad.csv` (batch quadrant triage) hold every
+≥4.5σ survivor (96 from the six new fields, 82 rows in the registry file plus
+the older-field entries).  The five that were put through the *full* battery all died:
+
+| candidate | field | raw excess | DQ-clean excess | quadrant pattern | verdict |
+|---|---|---|---|---|---|
+| PRIMER-UDS-c1 (34.326104 −5.138766) | PRIMER-UDS | 6.5σ (8 → 127 nJy) | **0.84σ** | all four wedges positive | `KILLED_NO_DQ_CLEAN_EXCESS` — the 2022 epoch has 24 % of the aperture DQ-flagged and the 2025 epoch 48 %; the F090W flux (25.1 AB, S/N 69) shows a **blue continuum**: a low-z galaxy, not a z ≈ 10 source |
+| COSMOS-Web-c1 (150.063810 2.268798) | COSMOS-Web | 10.9σ | **0.20σ** | +6.9/+3.3/+2.0/−4.1 nJy | `KILLED_NO_DQ_CLEAN_EXCESS` |
+| COSMOS-Web-c2 (150.091566 2.179543) | COSMOS-Web | 9.5σ | **0.52σ** | −26.3/−13.8/+0.3/+6.2 nJy | `KILLED_NO_DQ_CLEAN_EXCESS` (one dither 72 % flagged) |
+| SMACS0723-c1 (110.762495 −73.479553) | SMACS J0723 | 35.4σ (0.9 → 606 nJy) | undefined | all four wedges **negative** | `KILLED_NO_DQ_CLEAN_EXCESS` — the 2024 epoch (PID 12774, 816 s) has 0/4 clean dithers, and the 2022 epoch has 100 % of the aperture flagged |
+| SMACS0723-c2 (110.797171 −73.452259) | SMACS J0723 | 7.1σ | **0.37σ** | N −4.6 E +5.8 S +7.5 W −3.5 nJy, star at PA 113° | `KILLED_NO_DQ_CLEAN_EXCESS` |
+
+**This is the single most important result of the round:** the four largest
+"detections" (10–35σ by the raw-photometry statistic) are produced by epochs
+whose aperture is 20–100 % DQ-flagged.  Exactly the `z0194` failure mode, now
+caught automatically before any candidate reaches the arena.
+
+The remaining survivors are all on bright reference sources
+(`ref_peak_snr` 400–13 000, i.e. subtraction residuals at foreground stars and
+galaxies, quiet fluxes of 0.5–23 μJy) or fail the quadrant test; the batch
+triage table records each one.
+
+### 11.5 MIRI F560W / F770W
+
+* `miri.query_epochs` accepted only a MAST *target name*, so every field query
+  silently returned nothing ("UDS-1-2", "NEXUS-Center" are not target names).
+  It now queries by **sky position** and prefers the combined level-3 mosaic
+  (memmap cutouts, 1.7 GB mosaics allowed).
+* **NEXUS-Center F770W** (2 epochs, 24.6 ks @ 60849 and 45.4 ks @ 61077,
+  Δt = 228 d): 5σ point-source limit **28.3 / 28.5 AB**, monopole S/N 1.08 and
+  −0.84 → **no transient**.
+* **UDS-1 / UDS-2 F770W** (SMILES, PID 1837, 43–54 ks): the combined mosaics are
+  the only products that reach the search position (per-exposure `_i2d` frames
+  are 29.5 MB cutouts that mostly miss it), and only **one visit per position**
+  covers the pointing centre, so no multi-epoch difference is possible there.
+  This is a genuine archive limitation, not a pipeline bug.
+* **A2744 F560W/F770W** (41/38 epochs, 430–510 s) and **CEERS/COSMOS-Web F770W**
+  exist but each position is covered by a single pointing of the mapping
+  programs; they are not multi-epoch at fixed sky positions.
+
+### 11.6 z ≥ 10 host re-scan with the unlocked epochs
+
+`scripts/04_host_scan_all.py --zmin 10` re-runs Track 1 on the 29 grade ≥ 2
+z ≥ 10 hosts in the committed catalogue with the newly unlocked epochs
+(`logs/hostscan_z10_r2*.csv`).  No host shows a ≥5σ raw excess.  Two field-table
+bugs were fixed on the way: "NGDEEP" was pointing at the Abell 2744 parallel
+(3.55, −30.40) instead of the HUDF (53.16, −27.78), and `build_host_catalog` now
+falls back to the committed catalogue when the 133 MB DJA NIRSpec dump is not
+reachable.
+
+### 11.7 Volumetric limit after the round
+
+247.5 arcmin² = 2.10 × 10⁻⁵ sr searched, 8 < z < 12 shell V = 7.8 × 10⁻⁴ Gpc³,
+rest-frame 30 d visibility, T_eff = 5–12 yr per tile, zero surviving events:
+
+> **R(8 < z < 12) < 3.4 × 10² Gpc⁻³ yr⁻¹ (95 %, 3 events)**
+
+still ~6 orders of magnitude above the plausible SN Ia rate at z ≈ 10: the
+survey's value remains per-object and methodological, not cosmological.

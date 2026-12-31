@@ -1,0 +1,77 @@
+{
+  "name": "SMACS0723-c1",
+  "ra": 110.762495,
+  "dec": -73.479553,
+  "field": "SMACS0723",
+  "dropout": {
+    "0": {
+      "flux_njy": 1.1973554638097994,
+      "err_njy": 2.2608687550840476,
+      "snr": 0.5295997218402392,
+      "mag": 31.204507871467264
+    },
+    "1": {
+      "flux_njy": -3.332267878076891,
+      "err_njy": 1.4683462190881635,
+      "snr": -2.2694020216473296,
+      "mag": NaN
+    },
+    "2": {
+      "flux_njy": 4.420206189097371,
+      "err_njy": 2.3417155155163187,
+      "snr": 1.8875931597193911,
+      "mag": 29.78645930145552
+    },
+    "3": {
+      "flux_njy": 5.3556200391903985,
+      "err_njy": 1.3549223586308377,
+      "snr": 3.952713603901485,
+      "mag": 29.578041227541526
+    },
+    "4": {
+      "flux_njy": 5.50823385361582,
+      "err_njy": 1.3529468523705197,
+      "snr": 4.071286203123764,
+      "mag": 29.54753469710588
+    },
+    "5": {
+      "flux_njy": 6.3980380439898,
+      "err_njy": 0.674637192593555,
+      "snr": 9.48367228227275,
+      "mag": 29.38494857689227
+    },
+    "max_blue_snr": NaN,
+    "dropout": false
+  },
+  "final_verdict": "KILLED_NO_DQ_CLEAN_EXCESS",
+  "filter": "F444W",
+  "n_epochs_mosaic": 3,
+  "raw_excess": {
+    "max_excess": NaN,
+    "quiet_njy": NaN,
+    "peak_njy": NaN,
+    "peak_expstart": NaN,
+    "n_epoch": 0
+  },
+  "quadrant": {
+    "assoc": "j072252m7328_smacs0723-glsn-1-12774-f444w_00004",
+    "expstart": 61227.74,
+    "peak_snr": 128.86183654760978,
+    "star_pa": null,
+    "star_sep_px": NaN,
+    "verdict": "NO_EXCESS",
+    "pos_quadrants": "",
+    "neg_quadrants": "N",
+    "N": -9.129993338868411,
+    "E": -4.908498057199409,
+    "S": -4.543633151480747,
+    "W": -1.8613503437899726,
+    "png": "plots/antiart_SMACS0723-c1_zoom.png"
+  },
+  "max_dq_frac": 1.0,
+  "n_dithers": 10,
+  "pa_v3_range": [
+    121.26357002865406,
+    174.91131539607247
+  ]
+}

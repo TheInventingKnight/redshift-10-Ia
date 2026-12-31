@@ -42,7 +42,10 @@ FIELDS = [
     ("RXJ2129", 322.4160, 0.0897, 0.12),
     ("NEXUS", 150.10, 2.20, 0.20),
     ("CEERS", 214.83, 52.82, 0.20),
-    ("NGDEEP", 3.55, -30.40, 0.20),
+    # PID 2079 (NGDEEP) actually points at the HUDF; the old (3.55, -30.40)
+    # entry was the Abell 2744 parallel field
+    ("NGDEEP-UDF", 53.16, -27.78, 0.20),
+    ("A2744-parallel", 3.55, -30.40, 0.20),
 ]
 
 

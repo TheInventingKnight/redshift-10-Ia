@@ -25,6 +25,13 @@ NIJY = 10.0  # mosaic pixel unit = 10 nJy
 def build_host_catalog(path=None, zmin=3.0, zgrade_min=2, out="logs/hosts_zspec.csv"):
     """Unique NIRSpec (DJA/msaexp) hosts with a reliable spec-z."""
     path = path or os.path.join(config.CACHE, "nirspec_merged_v4.4.csv.gz")
+    if not os.path.exists(path) and os.path.exists(out):
+        # the DJA merged catalogue is not re-downloadable anonymously from every
+        # host; the committed catalogue carries every column used below
+        d = pd.read_csv(out, low_memory=False)
+        d = d[(d.z_best >= zmin) & (d.zgrade >= zgrade_min)]
+        print(f"[hosts] reusing committed catalogue {out} ({len(d)} hosts z>={zmin})")
+        return d.reset_index(drop=True)
     d = pd.read_csv(path, low_memory=False,
                     usecols=["ra", "dec", "z_best", "z_phot", "grade", "zgrade",
                              "effexptm", "grating", "filter", "dataset", "srcid",

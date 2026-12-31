@@ -18,16 +18,21 @@ MIRI_CACHE = os.path.join(config.CACHE, "miri")
 
 
 def query_epochs(target_name=None, ra=None, dec=None, filt="F770W", arcmin=None,
-                 calib_level=3):
-    """Public MIRI imaging observations for a target or sky position."""
+                 calib_level=3, radius_deg=0.15):
+    """Public MIRI imaging observations for a sky position or a target name.
+
+    A sky-position query is preferred whenever ``ra``/``dec`` are given: field
+    names ("UDS-1-2", "NEXUS-Center") are not MAST target names, so a
+    name-only query silently returns nothing.
+    """
     from astroquery.mast import Observations
     kw = dict(obs_collection="JWST", instrument_name="MIRI/IMAGE",
               dataRights="PUBLIC", calib_level=calib_level)
-    if target_name:
-        kw["target_name"] = target_name
-    if ra is not None and arcmin:
+    if ra is not None and dec is not None:
         kw["coordinates"] = f"{ra} {dec}"
-        kw["radius"] = f"{arcmin} deg"
+        kw["radius"] = f"{arcmin or radius_deg} deg"
+    elif target_name:
+        kw["target_name"] = target_name
     o = Observations.query_criteria(**kw)
     if len(o) == 0:
         return pd.DataFrame()
@@ -40,7 +45,7 @@ def query_epochs(target_name=None, ra=None, dec=None, filt="F770W", arcmin=None,
               "s_ra", "s_dec", "filters", "proposal_id"]]
 
 
-def product_urls(obsid, filt, max_mb=1600.0, log=print):
+def product_urls(obsid, filt, max_mb=1800.0, log=print):
     """Preferred level-3 i2d products for one observation."""
     from astroquery.mast import Observations
     o = Observations.query_criteria(obs_collection="JWST", obsid=int(obsid))
@@ -84,7 +89,9 @@ def read_i2d_cutout(path, ra, dec, size_arcsec=30.0):
     from astropy.coordinates import SkyCoord
     from astropy.wcs import WCS
     import astropy.units as u
-    with fits.open(path, memmap=False) as h:
+    # memmap keeps a 1.7 GB combined mosaic out of RAM: Cutout2D only touches
+    # the slice it needs
+    with fits.open(path, memmap=True) as h:
         sci = None
         err = None
         hdr = None
@@ -124,7 +131,7 @@ def read_i2d_cutout(path, ra, dec, size_arcsec=30.0):
 def miri_lightcurve(target_name, ra, dec, filt="F770W", size_arcsec=25.0,
                     max_epochs=6, log=print):
     """Download all MIRI epochs for a target and run the difference pipeline."""
-    ep = query_epochs(target_name=target_name, filt=filt)
+    ep = query_epochs(target_name=target_name, ra=ra, dec=dec, filt=filt)
     if ep.empty:
         log(f"[miri {target_name}/{filt}] no public epochs")
         return pd.DataFrame()
@@ -132,7 +139,7 @@ def miri_lightcurve(target_name, ra, dec, filt="F770W", size_arcsec=25.0,
         ep = ep.sort_values("t_exptime", ascending=False).head(max_epochs).sort_values("t_min")
     stamps = []
     for k, r in ep.reset_index(drop=True).iterrows():
-        prods = product_urls(r["obsid"], filt, max_mb=1600.0, log=log)
+        prods = product_urls(r["obsid"], filt, max_mb=1800.0, log=log)
         cut, best = None, None
         for cand in prods[:45]:
             dest = os.path.join(MIRI_CACHE, cand["filename"])
@@ -190,7 +197,7 @@ def miri_lightcurve(target_name, ra, dec, filt="F770W", size_arcsec=25.0,
 def miri_blind(target_name, ra, dec, filt="F770W", size_arcsec=40.0,
                max_epochs=6, thresh=5.0, log=print):
     """Blind difference search inside a MIRI cutout; returns per-epoch detections."""
-    ep = query_epochs(target_name=target_name, filt=filt)
+    ep = query_epochs(target_name=target_name, ra=ra, dec=dec, filt=filt)
     if ep.empty:
         log(f"[miri {target_name}/{filt}] no public epochs")
         return pd.DataFrame()
@@ -198,7 +205,7 @@ def miri_blind(target_name, ra, dec, filt="F770W", size_arcsec=40.0,
         ep = ep.sort_values("t_exptime", ascending=False).head(max_epochs).sort_values("t_min")
     stamps = []
     for r in ep.reset_index(drop=True).itertuples():
-        prods = product_urls(r.obsid, filt, max_mb=1600.0, log=lambda *a: None)
+        prods = product_urls(r.obsid, filt, max_mb=1800.0, log=lambda *a: None)
         cut, best = None, None
         for cand in prods[:45]:
             dest = os.path.join(MIRI_CACHE, cand["filename"])

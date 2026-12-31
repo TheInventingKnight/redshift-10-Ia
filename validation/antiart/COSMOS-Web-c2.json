@@ -1,0 +1,77 @@
+{
+  "name": "COSMOS-Web-c2",
+  "ra": 150.091566,
+  "dec": 2.179543,
+  "field": "COSMOS-Web",
+  "dropout": {
+    "0": {
+      "flux_njy": -1.087081830628449,
+      "err_njy": 2.8504236863401715,
+      "snr": -0.3813755252729527,
+      "mag": NaN
+    },
+    "1": {
+      "flux_njy": -7.034420627751388,
+      "err_njy": 2.183453970669924,
+      "snr": -3.2216940325941916,
+      "mag": NaN
+    },
+    "2": {
+      "flux_njy": -2.9866281629074365,
+      "err_njy": 1.348970748366423,
+      "snr": -2.214005134302715,
+      "mag": NaN
+    },
+    "3": {
+      "flux_njy": -0.04585517424857244,
+      "err_njy": 1.2674805052658644,
+      "snr": -0.036178208704641134,
+      "mag": NaN
+    },
+    "4": {
+      "flux_njy": -1.5294242186064366,
+      "err_njy": 1.0471405144886359,
+      "snr": -1.4605720984383082,
+      "mag": NaN
+    },
+    "5": {
+      "flux_njy": 2.5431848484731745,
+      "err_njy": 0.940405525761137,
+      "snr": 2.7043491119586887,
+      "mag": 30.38662080348439
+    },
+    "max_blue_snr": NaN,
+    "dropout": false
+  },
+  "final_verdict": "KILLED_NO_DQ_CLEAN_EXCESS",
+  "filter": "F444W",
+  "n_epochs_mosaic": 3,
+  "raw_excess": {
+    "max_excess": 0.5158072887551032,
+    "quiet_njy": -0.7702635224058113,
+    "peak_njy": 4.372667372799645,
+    "peak_expstart": 60290.56,
+    "n_epoch": 2
+  },
+  "quadrant": {
+    "assoc": "j100020p0214_bluejay-master-south-1810-f444w_00045",
+    "expstart": 59940.07,
+    "peak_snr": 118.78046295584981,
+    "star_pa": null,
+    "star_sep_px": NaN,
+    "verdict": "NO_EXCESS",
+    "pos_quadrants": "",
+    "neg_quadrants": "N,E",
+    "N": -26.341132725923515,
+    "E": -13.757463507031343,
+    "S": 0.2534516841788823,
+    "W": 6.2336784931695375,
+    "png": "plots/antiart_COSMOS-Web-c2_zoom.png"
+  },
+  "max_dq_frac": 0.7241379310344828,
+  "n_dithers": 6,
+  "pa_v3_range": [
+    288.0662468914752,
+    296.0921289558547
+  ]
+}

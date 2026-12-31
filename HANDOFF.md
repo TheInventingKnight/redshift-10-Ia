@@ -183,3 +183,68 @@ source exists in the ring in any band.
    two false "detections" in successive sessions.
 4. **Roll angle matters** (PA_V3 from raw `_cal.fits`, never from the north-up DJA
    mosaics): a 104° roll change re-samples every PSF wing in the field.
+
+## Session 11 (Round 2) — what changed and what to run next
+
+### New/changed code
+* `src/dja.py` — `annotate_mode()` + `get_epochs(exclude_grism=...)` now classify
+  DJA products by **filter/mode**, so the direct imaging frames of grism
+  programs are usable epochs (`shallow_grism_ref` flags the short ones).
+* `src/qa.py` — the mandatory anti-artifact battery: `dither_audit` (per-dither
+  `DQ_frac < 0.05` from raw `_cal.fits`, visit-id selection, `PA_V3` from the raw
+  header), `quadrant_split` (disjoint N/E/S/W wedges), `brightest_neighbour`,
+  `redistribution_test`, `point_in_region` (MAST `s_region` polygons).
+* `scripts/88_antiart_vet.py` — the full battery for one candidate, writes
+  `validation/antiart/<name>.json`, `<name>_dithers.csv`, `<name>_quadrant.csv`
+  and `plots/antiart_<name>_zoom.png`.
+* `scripts/55_field_coverage.py` — honest searched area from the weight maps.
+* `scripts/89_collect_candidates.py` — registry of every ≥4.5σ survivor.
+* `scripts/90_batch_quadrant_scan.py` — cheap quadrant triage of a whole
+  candidate list (`--no-dropout` skips the mosaic-download-heavy dropout test).
+* `src/miri.py` — `query_epochs` accepts a sky position; combined 1.7 GB level-3
+  mosaics are allowed and cut with memmap.
+* `src/hosts.build_host_catalog` — falls back to the committed
+  `logs/hosts_zspec.csv` when the DJA NIRSpec dump is unavailable.
+
+### Reproduce the round
+```bash
+python3 scripts/50_tiled_blind.py --name CEERS-F444W --ra 214.83 --dec 52.82 \
+        --filter F444W --tile 25 --max-epochs 0 --min-exptime 800 --epoch-bin 0
+python3 scripts/53_bulk_survivor_rawtest.py --field CEERS-F444W --ra 214.83 \
+        --dec 52.82 --filter F444W \
+        --survivors logs/tiled_candidates_CEERS-F444W.csv \
+        --out logs/bulk_rawtest_CEERS-F444W.csv
+python3 scripts/55_field_coverage.py --name CEERS-F444W --ra 214.83 --dec 52.82
+python3 scripts/89_collect_candidates.py
+python3 scripts/90_batch_quadrant_scan.py --no-dropout
+python3 scripts/88_antiart_vet.py --name CEERS-c1 --ra 214.842869 --dec 52.776595 \
+        --field CEERS --filter F444W
+```
+
+### Lessons that must not be lost
+1. **A raw-photometry excess is only as good as its epochs.**  Four of the five
+   largest "detections" of this round (6.5–35σ) were produced by epochs with
+   20–100 % of the aperture DQ-flagged.  Run the dither audit *before* believing
+   any candidate.
+2. **Select dithers by visit id**, not by a ±N-day window: neighbouring visits
+   of the same field fall inside the window and silently replace the epoch.
+3. **A DJA association's pointing centre is not its footprint.**  Test the MAST
+   `s_region` polygon, otherwise whole epochs are declared "not observed".
+4. **The aperture must match the pixel scale**: `_cal` frames are 63 mas/pixel
+   (NIRCam LW) while DJA mosaics are drizzled to 40 mas, so "r = 3 px" is 0.19″
+   in one and 0.12″ in the other.
+5. **The bulk raw-excess annulus (6–11 px) sits inside an extended source.**  For
+   a 25 AB galaxy it under-subtracts the background and can fake a 6σ change;
+   always cross-check with a 16–26 px annulus or a multiband SED.
+
+### Highest-value next steps
+1. Re-difference **GOODS-S and GOODS-N F444W/F356W with the unlocked epochs**
+   (GOODS-N gained 24 grism-program direct frames, mostly 2025; GOODS-S gained a
+   2026-09 epoch) — the only fields whose new baselines were not used yet.
+2. Run the full dither audit on the **Abell 370 F356W** survivors (39 ≥4.5σ, all
+   on the cluster arcs) and on the GOODS-N survivors.
+3. **MIRI**: only NEXUS-Center and (marginally) UDS-1/UDS-2 are differentiable
+   with level-3 products; a deeper F560W search needs per-exposure mosaicking
+   (reproject the 122 UDS-2 `_i2d` cutouts) rather than the combined mosaic.
+4. `El Gordo`, `MACS J0647`, `MACS J0308`, `PLCK G165` still need raw
+   MAST/`s3://stpubdata` mosaicking before they can be searched.

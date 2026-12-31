@@ -1,0 +1,121 @@
+=== SMACS0723-c2 (110.797171 -73.452259) F444W ===
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.768017 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.915296 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675665046.823 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.768019 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.915295 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675665026.596 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.762783 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.918855 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675723404.750 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.762785 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.918854 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675723384.527 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.757489 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.922454 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675782434.947 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.757491 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.922453 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675782414.727 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.752258 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.926011 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675840770.444 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.752260 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.926009 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675840750.229 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.747028 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.929566 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675899098.746 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.747029 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.929565 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675899078.535 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.741799 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.933120 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675957411.767 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.741801 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.933119 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1675957391.559 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.736571 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.936673 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1676015717.524 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.736573 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.936672 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1676015697.383 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.731344 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.940225 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1676074011.997 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.731346 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.940224 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1676073987.757 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.726119 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.943776 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1676132291.000 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.726121 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -32.943775 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1676132270.804 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] SMACS0723-c2 F444W 59737.2: 6/9 clean dithers, -3.84 +/- 1.65 nJy, max DQ_frac 0.59, PA_V3 144.8
+[qa] SMACS0723-c2 F444W @ 60441.9: no MAST exposures
+[qa] SMACS0723-c2 F444W @ 60441.9: no MAST exposures
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.737847 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.868809 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562304.088 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.737847 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.868809 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562304.060 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.737227 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.869305 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562473.085 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.737227 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.869305 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562473.058 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.736608 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.869800 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562637.408 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.736608 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.869800 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562637.381 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.735989 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.870295 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562797.056 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -98.735989 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.870295 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1741562797.030 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] SMACS0723-c2 F444W 61196.9: 2/4 clean dithers, -5.76 +/- 4.96 nJy, max DQ_frac 0.17, PA_V3 145.4
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.394026 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.521868 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725300950.023 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.394027 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.521868 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725300954.818 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.393215 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.521358 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725291696.796 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.393216 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.521358 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725291701.592 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.392404 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.520847 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725282444.784 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.392405 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.520847 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725282449.580 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.391593 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.520336 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725273189.110 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -94.391593 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.520337 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1725273193.907 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] SMACS0723-c2 F444W 61227.7: 0/4 clean dithers, nan +/- nan nJy, max DQ_frac 0.24, PA_V3 174.9
+[raw] DQ-clean season-split excess 0.37 sigma (-5.8 -> -3.8 nJy, 2 epochs)
+WARNING: FITSFixedWarning: The WCS transformation has more axes (2) than the image it is associated with (0) [astropy.wcs.wcs]
+   cached 1/6 j072304m7328_smacs-j0723.3-7327-f444w_00023 7537s
+   cached 2/6 j072304m7328_smacs-j0723.3-7327-f444w_00029 2512s
+   cached 3/6 j072312m7327_smacsproto-4043-f444w-grismc-grismr_000 23707s
+   cached 4/6 j072312m7327_smacsproto-4043-f444w-grismc-grismr_000 23707s
+   cached 5/6 j072300m7328_sj0723.3-7327-6882-f444w_00019 1246s
+   cached 6/6 j072252m7328_smacs0723-glsn-1-12774-f444w_00004 816s
+[quad] {'verdict': 'NO_EXCESS', 'star_quadrant': 'E', 'pos_quadrants': '', 'neg_quadrants': ''}
+[quad] N -4.6 E +5.8 S +7.5 W -3.5 nJy; star PA 112.90523578274166
+[dropout] max blue S/N nan -> BLUE CONTINUUM (low z)
+[verdict] KILLED_NO_DQ_CLEAN_EXCESS
+wrote validation/antiart/SMACS0723-c2.json

@@ -1,0 +1,275 @@
+WARNING: InputWarning: Coordinate string is being interpreted as an ICRS coordinate provided in degrees. [astroquery.utils.commons]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.543443 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.378285 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707903743.602 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.547349 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.382517 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707942610.804 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.548933 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.384234 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707958389.377 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.545037 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.380012 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707919605.995 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.528694 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.362312 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707757334.700 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.527101 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.360588 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707741557.992 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.524769 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.358064 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707718471.527 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.523167 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.356330 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707702610.826 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.509480 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.341522 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707567425.153 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.503960 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.335554 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707513037.800 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.505562 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.337286 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707528813.338 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.507880 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.339792 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707551649.470 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.847467 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.532114 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704486027.703 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.853798 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.536622 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704533725.582 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.819728 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.512369 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704276448.704 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.856397 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.538474 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704553291.944 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.654345 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.394983 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703006728.908 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.800761 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.498878 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704132588.398 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.762443 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.471646 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703840579.345 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.683781 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.415837 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703235276.556 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.768884 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.476221 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703889788.817 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.850068 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.533966 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704505630.454 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.559552 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.327939 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702263120.824 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -72.868871 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.843118 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696481786.452 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.681126 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.413955 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703214706.149 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.798144 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.497017 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704112703.508 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.677315 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.411255 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703185169.489 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -72.894829 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.861259 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696710886.920 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -72.861778 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.838161 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696419024.794 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.828703 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.518756 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704344363.519 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -72.858903 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.836153 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696393570.754 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.826109 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.516910 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704324742.634 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.771497 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.478078 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703909741.729 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.674658 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.409372 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703164561.032 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.822366 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.514246 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704296418.697 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.556872 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.326045 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702241926.902 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.630095 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.377817 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702817610.303 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.639239 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.384288 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702889010.083 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.791768 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.492484 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1704064223.431 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.636569 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.382399 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702868176.830 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.765059 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.473504 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703860569.599 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -72.891963 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.859256 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1696685637.713 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.632738 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.379687 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702838262.711 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.550266 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.321380 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702189651.101 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -73.552977 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -34.323294 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1702211108.436 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+  skip obsid 238309438 (no covering product)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   101.338502 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.473885 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1695365792.583 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   101.341997 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.473600 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1695369520.607 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   101.340991 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.473681 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1695368461.514 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   101.339513 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.473802 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1695366885.618 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.367982 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.990824 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680957772.845 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.372186 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.993197 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680908572.866 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.370961 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.992506 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680922900.154 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.369199 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.991511 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680943524.532 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.385932 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.000988 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680747697.458 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.382935 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.999285 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680782775.050 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.384161 from OBSGEO-[XYZ].
+Set OBSGEO-B to     7.999981 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680768430.011 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.387152 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.001682 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680733424.366 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.400272 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.009170 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680579909.327 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.399051 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.008471 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680594200.314 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.396049 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.006755 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680629322.432 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.397270 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.007453 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680615033.705 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.412144 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.015985 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680441042.454 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.413368 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.016689 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680426734.766 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.410354 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.014955 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680461976.765 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.409125 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.014248 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680476357.139 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.422304 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.021847 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680322235.724 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.436777 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.030244 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680153085.389 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.438559 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.031282 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680132259.779 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.435550 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.029530 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680167421.749 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.439786 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.031997 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680117920.256 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.425315 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.023589 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680287033.299 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.426541 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.024299 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680272709.976 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   103.423536 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.022559 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1680307839.405 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.323446 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.623868 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1670693587.225 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.327037 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.626467 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1670660767.474 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.321978 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.622805 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1670707015.483 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.325560 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.625398 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1670674259.375 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.434915 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.704798 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669697629.181 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.438598 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.707478 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669665514.681 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.436419 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.705893 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669684504.385 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.440096 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.708568 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669652467.282 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.472669 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.732283 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669370835.858 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.467417 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.728458 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669415982.517 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.468927 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.729558 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669402991.789 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.452598 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.717668 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669543919.259 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.454786 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.719261 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669524976.146 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.456315 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.720374 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669511754.315 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.451086 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.716567 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669557011.856 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.471150 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.731176 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1669383887.494 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   104.638647 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.853191 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1667994010.376 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+  skip obsid 238309424 (no covering product)
+[miri UDS-1/F770W] <2 usable epochs
+no MIRI light curve

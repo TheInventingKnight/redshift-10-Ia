@@ -1,0 +1,73 @@
+=== COSMOS-Web-c2 (150.091566 +2.179543) F444W ===
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.106993 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.086236 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684591303.312 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.114452 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.077417 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684701892.967 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.114452 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.077417 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684701891.775 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.121993 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.068593 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684813762.675 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.121993 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.068593 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684813761.481 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.129494 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.059906 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684925095.489 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   100.129494 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.059906 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1684925094.291 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] COSMOS-Web-c2 F444W 59940.1: 1/4 clean dithers, -0.77 +/- 1.75 nJy, max DQ_frac 0.72, PA_V3 296.1
+[qa] COSMOS-Web-c2 F444W @ 60049.3: no MAST exposures
+[qa] COSMOS-Web-c2 F444W @ 60075.6: no MAST exposures
+[qa] COSMOS-Web-c2 F444W @ 60086.6: no MAST exposures
+[qa] COSMOS-Web-c2 F444W @ 60282.0: no MAST exposures
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    93.002635 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.244958 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1673774757.560 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    93.003280 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.243984 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1673780540.708 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    93.003280 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.243984 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1673780539.631 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    93.004368 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.242341 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1673790302.045 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    93.004368 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.242341 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1673790300.967 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    93.005013 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.241368 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1673796088.350 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] COSMOS-Web-c2 F444W 60290.6: 1/2 clean dithers, 4.37 +/- 9.82 nJy, max DQ_frac 0.41, PA_V3 288.1
+[raw] DQ-clean season-split excess 0.52 sigma (-0.8 -> 4.4 nJy, 2 epochs)
+WARNING: FITSFixedWarning: The WCS transformation has more axes (2) than the image it is associated with (0) [astropy.wcs.wcs]
+   cached 1/8 j100020p0214_bluejay-master-south-1810-f444w_00046 21989s
+   cached 2/8 j100020p0214_bluejay-master-south-1810-f444w_00045 21989s
+   cached 3/8 j095944p0222_cwebtile-4-8-f444w_06753 1031s
+   cached 4/8 j100028p0217_cosmos-1-f444w_00332 838s
+   cached 5/8 j100032p0218_cosmos-1-f444w_00080 838s
+   cached 6/8 j100028p0215_v165-2514-f444w_02320 2319s
+   cached 7/8 j095944p0222_cwebtile-4-9-1727-f444w_06850 1031s
+   cached 8/8 j100028p0217_cosmos-1-tile-21-1837-f444w_00501 838s
+/workspace/project/redshift-10-Ia/src/hosts.py:230: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:231: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:230: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:231: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:230: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:231: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+[quad] {'verdict': 'NO_EXCESS', 'star_quadrant': None, 'pos_quadrants': '', 'neg_quadrants': 'N,E'}
+[quad] N -26.3 E -13.8 S +0.3 W +6.2 nJy; star PA None
+[dropout] max blue S/N nan -> BLUE CONTINUUM (low z)
+[verdict] KILLED_NO_DQ_CLEAN_EXCESS
+wrote validation/antiart/COSMOS-Web-c2.json

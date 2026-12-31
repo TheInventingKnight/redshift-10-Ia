@@ -170,22 +170,58 @@ def extract_cutout(sci_url, ra, dec, size_arcsec=12.0, keep_source=False):
     return out
 
 
-def get_epochs(ra, dec, filters=("F444W",), box_arcmin=0.3, round_epoch=30,
-               min_exptime=200.0, status_min=2, verbose=True, exclude_grism=True):
-    """Epoch table of usable public mosaics covering (ra, dec) for given filters."""
-    df = assoc_mosaic(ra, dec, box_arcmin=box_arcmin, filters=filters, round_epoch=round_epoch)
+#: tokens that identify a *dispersive* DJA product (grism / prism / MRS)
+DISPERSIVE_TOKENS = ("GRISM", "GRISMR", "GRISMC", "GR150", "G102", "G141", "PRISM", "MRS")
+
+
+def annotate_mode(df):
+    """Add ``is_direct`` / ``is_grism_program`` / ``shallow_grism_ref`` columns.
+
+    The **product filter** decides whether an association mosaic is direct
+    imaging, not the association name: the direct reference images of a grism
+    program are drizzled with a normal imaging filter (``F444W-CLEAR``) and are
+    perfectly usable epochs (PID 4549 supplies an otherwise missing 2025 F356W
+    epoch of GOODS-S).  Only products whose filter carries a dispersive token
+    are rejected.  ``shallow_grism_ref`` flags the short direct images taken
+    inside grism programs so that callers can weight or veto them explicitly.
+    """
     if df.empty:
         return df
     df = df.copy()
+    flt = df["filter"].astype(str).str.upper()
+    name = df["assoc_name"].astype(str).str.upper()
+    dispersive = flt.str.contains("|".join(DISPERSIVE_TOKENS))
+    df["is_direct"] = (~dispersive) & (
+        flt.str.endswith("-CLEAR") | flt.str.match(r"^F\d{3}[WMN](-CLEAR)?$")
+        | flt.str.match(r"^F\d{2,3}W$"))
+    df["is_grism_program"] = name.str.contains("GRISM|GR150|G102|G141|PRISM")
+    df["shallow_grism_ref"] = df["is_grism_program"] & (df["exptime"] < 1500.0)
+    return df
+
+
+def get_epochs(ra, dec, filters=("F444W",), box_arcmin=0.3, round_epoch=30,
+               min_exptime=200.0, status_min=2, verbose=True, exclude_grism=True,
+               drop_shallow_grism_ref=False, grism_ref_min_exptime=0.0):
+    """Epoch table of usable public mosaics covering (ra, dec) for given filters.
+
+    ``exclude_grism`` now rejects only genuinely *dispersive* products (grism,
+    prism, MRS) using the product filter/mode, never the program name, so the
+    direct imaging frames of grism programs stay in the epoch list.
+    """
+    df = assoc_mosaic(ra, dec, box_arcmin=box_arcmin, filters=filters, round_epoch=round_epoch)
+    if df.empty:
+        return df
+    df = annotate_mode(df)
     df["filter_short"] = df["filter"].str.replace("-CLEAR", "", regex=False).str.replace("-GRISM", "", regex=False)
     df = df[df["status"] >= status_min]
     df = df[df["exptime"] >= min_exptime]
     df = df[df["file"].str.contains("_sci.fits.gz", na=False)]
     if exclude_grism:
-        # direct images taken as grism references are shallow and have a
-        # different effective PSF; they dominated the worst subtraction
-        # residuals in the first pass (see EXPERIMENTS.md E8/E17)
-        df = df[~df["assoc_name"].str.contains("grism", case=False, na=False)]
+        df = df[df["is_direct"]]
+    if drop_shallow_grism_ref:
+        df = df[~df["shallow_grism_ref"]]
+    if grism_ref_min_exptime:
+        df = df[~df["shallow_grism_ref"] | (df["exptime"] >= grism_ref_min_exptime)]
     df = df.sort_values("expstart").reset_index(drop=True)
     if verbose:
         print(f"[dja] {len(df)} usable epochs for ({ra:.4f},{dec:+.4f}) filters={filters}")
@@ -196,10 +232,28 @@ def free_cache_gb():
     return shutil.disk_usage(config.CACHE).free / 1e9
 
 
+def cache_used_gb(path=None):
+    """Bytes actually held by the cache directory (not the whole filesystem).
+
+    ``shutil.disk_usage`` reports the filesystem, which on a shared overlay is
+    tens of gigabytes even when the cache itself is small — using it as the cap
+    made ``prune_cache`` delete mosaics out from under running jobs.
+    """
+    root_dir = path or config.CACHE
+    total = 0
+    for root, _, files in os.walk(root_dir):
+        for f in files:
+            try:
+                total += os.path.getsize(os.path.join(root, f))
+            except OSError:
+                pass
+    return total / 1e9
+
+
 def prune_cache(cap_gb=None):
     """Delete raw mosaics if the cache exceeds the hard cap."""
     cap = cap_gb or config.CACHE_CAP_GB
-    used = shutil.disk_usage(config.CACHE).used / 1e9
+    used = cache_used_gb()
     if used <= cap:
         return 0
     removed = 0
@@ -208,7 +262,7 @@ def prune_cache(cap_gb=None):
             try:
                 os.remove(os.path.join(root, f))
                 removed += 1
-                if shutil.disk_usage(config.CACHE).used / 1e9 <= cap * 0.8:
+                if cache_used_gb() <= cap * 0.8:
                     return removed
             except OSError:
                 pass

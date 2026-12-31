@@ -1,0 +1,73 @@
+=== PRIMER-UDS-c1 (34.326104 -5.138766) F444W ===
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.516811 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.349452 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707639773.348 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.516811 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.349452 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707639775.264 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.515184 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.347692 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707623710.136 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.515184 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -35.347693 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1707623712.051 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] PRIMER-UDS-c1 F444W 59789.6: 0/4 clean dithers, nan +/- nan nJy, max DQ_frac 0.24, PA_V3 253.2
+[qa] PRIMER-UDS-c1 F444W @ 60153.7: no MAST exposures
+[qa] PRIMER-UDS-c1 F444W @ 60153.8: no MAST exposures
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -68.487313 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.679693 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1646915900.283 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -68.487313 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.679693 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1646915905.681 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -68.483760 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.676987 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1646870617.299 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] PRIMER-UDS-c1 F444W 60163.7: 2/2 clean dithers, 223.07 +/- 5.67 nJy, max DQ_frac 0.00, PA_V3 250.0
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.690034 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.067529 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1636750016.596 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.690035 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.067529 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1636750022.138 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.686381 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.064703 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1636703531.238 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -67.686382 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -30.064704 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1636703536.780 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] PRIMER-UDS-c1 F444W 60165.1: 1/2 clean dithers, 201.52 +/- 7.81 nJy, max DQ_frac 0.07, PA_V3 250.0
+[qa] PRIMER-UDS-c1 F444W @ 60322.1: no MAST exposures
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.265990 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.834728 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703637845.553 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.265990 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.834728 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703637849.085 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.263227 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.833073 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703608797.008 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   -80.263228 from OBSGEO-[XYZ].
+Set OBSGEO-B to   -33.833073 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1703608800.543 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] PRIMER-UDS-c1 F444W 60514.2: 0/2 clean dithers, nan +/- nan nJy, max DQ_frac 0.48, PA_V3 250.0
+[raw] DQ-clean season-split excess 0.84 sigma (215.6 -> 223.1 nJy, 2 epochs)
+WARNING: FITSFixedWarning: The WCS transformation has more axes (2) than the image it is associated with (0) [astropy.wcs.wcs]
+   cached 1/13 j021728m0510_unknown-f444w_00082 1675s
+   cached 2/13 j021728m0510_unknown-f444w_00080 838s
+   cached 3/13 j021728m0509_uds-2-f444w_00206 838s
+   cached 4/13 j021728m0509_uds-2-f444w_00253 838s
+   cached 5/13 j021728m0509_uds-2-tile-7-copy-f444w_00467 838s
+   cached 6/13 j021728m0509_uds-2-tile-7-copy-f444w_00462 838s
+   cached 7/13 j021728m0509_uds-2-f444w_00596 838s
+   cached 8/13 j021728m0509_uds-2-tile-6-copy-f444w_00639 838s
+   cached 9/13 j021728m0509_uds-2-f444w_00717 838s
+   cached 10/13 j021652m0508_v064-3990-f444w_00044 18940s
+   cached 11/13 j021712m0509_uds-2-tile-8-1837-f444w_00035 838s
+   cached 12/13 j021712m0509_uds-2-tile-8-1837-f444w_00036 838s
+   cached 13/13 j021716m0509_uds-2-tile-10-1837-f444w_00079 838s
+[quad] {'verdict': 'MULTI_QUADRANT', 'star_quadrant': None, 'pos_quadrants': 'E,W', 'neg_quadrants': ''}
+[quad] N +6.8 E +8.0 S +2.6 W +17.5 nJy; star PA None
+[dropout] max blue S/N nan -> BLUE CONTINUUM (low z)
+[verdict] KILLED_NO_DQ_CLEAN_EXCESS
+wrote validation/antiart/PRIMER-UDS-c1.json

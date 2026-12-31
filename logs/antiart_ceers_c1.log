@@ -1,0 +1,86 @@
+=== CEERS-c1 (214.842869 +52.776595) F444W ===
+[qa] CEERS-c1 F444W @ 59935.2: no MAST exposures
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.142949 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735824 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299121768.600 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.142947 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735824 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299121775.326 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.150229 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735560 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299089050.453 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.150228 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735560 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299089057.177 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.157510 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735296 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299056337.723 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.157509 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735296 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299056344.447 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.164792 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735031 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299023630.517 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.164791 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.735031 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1299023637.239 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.172075 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.734765 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1298990928.834 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.179358 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.734500 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1298958232.780 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.186643 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.734233 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1298925535.338 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.186641 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.734233 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1298925542.057 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.193927 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.733966 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1298892850.139 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to   142.193926 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.733966 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1298892856.962 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+[qa] CEERS-c1 F444W 60735.2: 4/8 clean dithers, 2621.07 +/- 10.38 nJy, max DQ_frac 0.28, PA_V3 243.5
+[raw] DQ-clean season-split excess 0.00 sigma (2621.1 -> 2621.1 nJy, 1 epochs)
+WARNING: FITSFixedWarning: The WCS transformation has more axes (2) than the image it is associated with (0) [astropy.wcs.wcs]
+   cached 1/5 j141940p5254_unknown-f444w_00106 2834s
+   cached 2/5 j141948p5253_unknown-f444w_00209 2834s
+   cached 3/5 j141948p5253_unknown-f444w_00345 2834s
+   cached 4/5 j141948p5253_unknown-f444w_00343 2834s
+   cached 5/5 j141944p5246_par-6434-5015v008-f444w-grismr_00026 1632s
+/workspace/project/redshift-10-Ia/src/hosts.py:223: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(stack, axis=0)
+/workspace/project/redshift-10-Ia/src/hosts.py:224: RuntimeWarning: All-NaN slice encountered
+  mad = 1.4826 * np.nanmedian(np.abs(stack - med), axis=0)
+Traceback (most recent call last):
+  File "/home/openhands/.local/lib/python3.13/site-packages/astropy/table/row.py", line 52, in __getitem__
+    out = OrderedDict.__getitem__(self._table.columns, item)[self._index]
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'xcentroid'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/project/redshift-10-Ia/scripts/88_antiart_vet.py", line 257, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/project/redshift-10-Ia/scripts/88_antiart_vet.py", line 221, in main
+    best, verdict, stamps = mosaic_quadrants(args.ra, args.dec, args.filter,
+                            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                             min_exptime=args.min_exptime)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/project/redshift-10-Ia/scripts/88_antiart_vet.py", line 127, in mosaic_quadrants
+    nb = qa.brightest_neighbour(best["ref"], best["x"], best["y"],
+                               sep_min_px=6.0, sep_max_px=60.0)
+  File "/workspace/project/redshift-10-Ia/src/qa.py", line 318, in brightest_neighbour
+    dx = float(r["xcentroid"]) - x
+               ~^^^^^^^^^^^^^
+  File "/home/openhands/.local/lib/python3.13/site-packages/astropy/table/row.py", line 62, in __getitem__
+    out = self._table.columns[item][self._index]
+          ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/openhands/.local/lib/python3.13/site-packages/astropy/table/table.py", line 266, in __getitem__
+    return OrderedDict.__getitem__(self, item)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'xcentroid'

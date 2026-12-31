@@ -2,6 +2,49 @@
 
 _Living status log. Newest entries first._
 
+## 2026-12-31 — Session 11 (Round 2: epochs unlocked, anti-artifact battery, six new fields)
+
+### Done
+- **Grism-program direct imaging unlocked.** `dja.annotate_mode` classifies DJA
+  products by *filter/mode* instead of by association name.  Epoch counts jump:
+  CEERS F444W 3 → **14**, PRIMER-UDS 11 → **35**, COSMOS-Web 14 → **41**,
+  GOODS-N 20 → **35** (24 grism-program direct frames, mostly 2025), GOODS-S
+  39 usable incl. a **2026-09** epoch.
+- **`src/qa.py` — the mandatory battery.** Per-dither DQ audit from raw
+  `_cal.fits` (visit-id selection, `DQ_frac < 0.05`, no averaging of flagged
+  dithers), `PA_V3` from the raw header, season-split raw excess recomputed from
+  clean dithers only, disjoint N/E/S/W wedge split with the bright-star
+  direction, and a star-masked ±1.5″ zoom PNG.
+- **Six new blind fields fully differenced and every peak raw-tested**
+  (250 711 merged candidates, 96 at ≥4.5σ):
+  CEERS 15.5′², PRIMER-UDS 28.8′², COSMOS-Web 46.7′², MACS J0417 9.9′²,
+  SMACS J0723 12.2′², Abell 370 (F356W) 15.1′² = **128.2 arcmin² new**,
+  247.5 arcmin² total.
+- **All five fully vetted survivors are dead**, and the killers are the
+  DQ-corrupted epochs: PRIMER-UDS-c1 (6.5σ → 0.84σ DQ-clean, plus a blue
+  F090W continuum = low-z galaxy), COSMOS-Web-c1 (10.9 → 0.20σ),
+  COSMOS-Web-c2 (9.5 → 0.52σ), SMACS0723-c1 (35.4σ → no clean epoch at all;
+  all four difference wedges negative), SMACS0723-c2 (7.1 → 0.37σ).
+- **MIRI fixed and extended**: `query_epochs` now queries by sky position
+  (a target-name query silently returned nothing), combined 1.7 GB mosaics are
+  allowed and cut with memmap.  NEXUS-Center F770W (2 epochs, 24.6 + 45.4 ks):
+  5σ = 28.3/28.5 AB, monopole S/N 1.08/−0.84 → no transient.  UDS-1/UDS-2
+  F770W have only one visit covering the pointing centre → not differentiable.
+- **z ≥ 10 host re-scan** with the unlocked epochs: 29 hosts, no ≥5σ raw excess.
+- Fixed two field-table bugs (NGDEEP pointed at the A2744 parallel; the host
+  catalogue now falls back to the committed CSV when the DJA dump is missing).
+- Tests: 22 pass (6 new: mode annotation, wedge isolation, redistribution both
+  star directions, flat-field null, PA mapping, DQ veto).
+
+### Open
+- GOODS-S / GOODS-N were **not** re-differenced with their newly unlocked
+  epochs in this round (only the z ≥ 10 host scan used them); the 2025–2026
+  baselines there are the obvious next target.
+- Abell 370 F356W produced 39 ≥4.5σ survivors, all on the bright cluster arcs;
+  none has had the full dither audit yet.
+- `El Gordo`, `MACS J0647`, `MACS J0308`, `PLCK G165` are still absent from DJA
+  and would need raw MAST/s3 mosaicking.
+
 
 
 
