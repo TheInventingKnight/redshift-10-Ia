@@ -1,0 +1,102 @@
+nohup: ignoring input
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.541428 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.904840 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236129404.944 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2022-10 F090W jw01180028001_03201_00003_nrca1_ca tgt6=-0.512 n_ctrl=4 ring_med=-0.344 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.819515 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.013228 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236335909.798 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148771 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140501 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588206.236 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2022-10 F150W jw01180028001_15201_00002_nrca1_ca tgt6=+1.313 n_ctrl=3 ring_med=-0.113 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.707314 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.969595 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236251861.705 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2022-10 F200W jw01180028001_07201_00002_nrca1_ca tgt6=+1.572 n_ctrl=3 ring_med=-0.373 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.080237 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.114104 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236534998.474 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2022-10 F277W jw01180028001_13201_00003_nrcalong tgt6=+0.538 n_ctrl=9 ring_med=-0.005 mirror_med=+0.179
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148771 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140501 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588206.236 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2022-10 F356W jw01180028001_15201_00002_nrcalong tgt6=+0.387 n_ctrl=8 ring_med=-0.005 mirror_med=+0.195
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.937797 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.059082 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236425576.009 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2022-10 F444W jw01180028001_11201_00002_nrcalong tgt6=+0.834 n_ctrl=7 ring_med=-0.052 mirror_med=+0.187
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.513870 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.799979 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562636830.864 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.639406 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.732294 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1563756376.118 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.544055 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.783746 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562905291.834 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.708319 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.694945 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564374362.676 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.716578 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.690460 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564448584.162 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.687847 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.706054 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564190523.401 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.504444 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.805043 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562553091.409 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-10 F444W jw01180219001_02101_00004_nrcblong tgt6=+0.763 n_ctrl=7 ring_med=+0.073 mirror_med=+0.187
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.829024 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846885 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693513710.823 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F090W jw01180223001_02101_00004_nrca1_ca tgt6=+0.429 n_ctrl=6 ring_med=+0.247 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862882 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219121.884 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F115W jw01180223001_08101_00006_nrca1_ca tgt6=+1.659 n_ctrl=4 ring_med=+0.090 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.835963 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846596 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693454255.909 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F150W jw01180223001_04101_00002_nrca1_ca tgt6=+2.579 n_ctrl=1 ring_med=+0.213 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.872299 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845573 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693135214.104 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F200W jw01180223001_10101_00006_nrca1_ca tgt6=+1.885 n_ctrl=6 ring_med=+0.238 mirror_med=+nan
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.864898 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845714 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693201226.611 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F277W jw01180223001_10101_00001_nrcalong tgt6=+0.934 n_ctrl=15 ring_med=+0.035 mirror_med=+0.313
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.854709 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845964 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693291248.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F356W jw01180223001_08101_00001_nrcalong tgt6=+0.806 n_ctrl=9 ring_med=-0.000 mirror_med=+0.327
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.832290 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846745 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693485785.011 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2023-11 F444W jw01180223001_02101_00006_nrcalong tgt6=+0.904 n_ctrl=7 ring_med=-0.017 mirror_med=+0.220
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.559043 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.128808 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1253810222.574 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.712577 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.166875 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254358343.191 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+  2025-10 F356W jw04549003001_03101_00001_nrcblong tgt6=+0.711 n_ctrl=3 ring_med=+0.052 mirror_med=+0.026
+
+wrote logs/z0194_referee_tests.csv (15 measurements)

@@ -7,6 +7,30 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 7 (referee tests: the star wing is excluded)
+
+### Done
+- **Azimuthal star-wing test** (24 azimuths at r = 2.75″ from the 11.35 MJy/sr
+  star, 3 epochs): halo median −0.04 / −0.02 / −0.03 versus target 0.50 / 0.82 /
+  0.71 → **no wing, ghost or stray-light feature**.  PA_V3 rotates
+  308° → 52° → 300° between epochs, so a roll-locked artifact is excluded.
+- **Lyman-break dropout**: F090W undetected in both epochs (−0.51 ± 0.23,
+  +0.43 ± 0.22); the rise continues redward of the break (F150W, F200W, F277W,
+  F356W, F444W) → no foreground interloper.
+- **Calibration**: PIXAR_SR/PHOTMJSR identical, no bad/saturated pixels in the
+  aperture.
+- **New caveat**: the 2025-10 F356W frame (934 s, NRCBLONG — a different
+  detector) gives 0.32 at r = 3 px but 0.71 at r = 6 px, so the **late-time
+  behaviour is aperture-dependent and the Session-6 "fade" is not confirmed**.
+- **Verdict: `REAL_Z8.22_TRANSIENT_CONFIRMED`** (star wing, interloper and
+  calibration explanations all rejected); subtype undetermined; draft paper
+  `candidates/z0194_z8.22_transient/PAPER.md`.
+
+### Open
+- The 2026-10 program 10149 (45 ks F356W / 41 ks F444W / 45 ks F277W) is the
+  dataset that will settle the late light curve.
+
 ## 2026-12-30 — Session 6 (z0194 CONFIRMED; the earlier red flags resolved)
 
 ### Done

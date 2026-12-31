@@ -8,3 +8,36 @@ WARNING: File may have been truncated: actual file length (400001) is smaller th
   MJD 59861.44 F356W    NRCALONG   PA_V3=308.0698795782231  det_pa(CD)=217.9  prog=01180  exptime=None
   MJD 59861.48 F277W    NRCALONG   PA_V3=308.0699082547618  det_pa(CD)=217.9  prog=01180  exptime=None
   MJD 59861.52 F444W    NRCALONG   PA_V3=308.0700981033742  det_pa(CD)=217.9  prog=01180  exptime=None
+WARNING: File may have been truncated: actual file length (400001) is smaller than the expected size (423360) [astropy.io.fits.file]
+  MJD 59896.34 F444W;GRISMR NRCALONG   PA_V3=None  det_pa(CD)=nan  prog=01895  exptime=None
+  MJD 59896.43 F444W    NRCALONG   PA_V3=359.99218613356413  det_pa(CD)=269.8  prog=01895  exptime=None
+  MJD 59901.51 F444W    NRCBLONG   PA_V3=0.5985430643365616  det_pa(CD)=270.7  prog=02198  exptime=None
+  MJD 60156.72 F356W;MASKBAR NRCALONG   PA_V3=247.70163183663166  det_pa(CD)=158.5  prog=04452  exptime=None
+  MJD 60156.72 F356W;MASKBAR NRCALONG   PA_V3=247.70160132269206  det_pa(CD)=158.5  prog=04452  exptime=None
+  MJD 60156.72 F356W;MASKBAR NRCALONG   PA_V3=247.70162433657666  det_pa(CD)=158.5  prog=04452  exptime=None
+  MJD 60156.72 F356W;MASKBAR NRCALONG   PA_V3=247.70164277360112  det_pa(CD)=158.5  prog=04452  exptime=None
+  MJD 60156.73 F356W;MASKBAR NRCALONG   PA_V3=247.70161729306636  det_pa(CD)=158.5  prog=04452  exptime=None
+  MJD 60263.37 F444W    NRCBLONG   PA_V3=356.12276877038846  det_pa(CD)=266.2  prog=01180  exptime=None
+  MJD 60263.59 F356W    NRCALONG   PA_V3=356.1221694668482  det_pa(CD)=266.0  prog=01180  exptime=None
+  MJD 60263.67 F277W    NRCALONG   PA_V3=356.12358653671726  det_pa(CD)=266.0  prog=01180  exptime=None
+  MJD 60310.22 F277W    NRCALONG   PA_V3=42.96186211584762  det_pa(CD)=312.8  prog=01180  exptime=None
+  MJD 60310.31 F277W    NRCBLONG   PA_V3=45.380951801916424  det_pa(CD)=315.5  prog=06541  exptime=None
+  MJD 60310.33 F444W    NRCALONG   PA_V3=45.38091315326384  det_pa(CD)=315.3  prog=06541  exptime=None
+  MJD 60310.35 F356W    NRCALONG   PA_V3=45.380992523259415  det_pa(CD)=315.3  prog=06541  exptime=None
+  MJD 60310.84 F444W    NRCALONG   PA_V3=52.02281665352103  det_pa(CD)=321.9  prog=01180  exptime=None
+  MJD 60311.07 F356W    NRCALONG   PA_V3=52.02507597245212  det_pa(CD)=321.9  prog=01180  exptime=None
+  MJD 60311.14 F277W    NRCALONG   PA_V3=52.0251540042962  det_pa(CD)=321.9  prog=01180  exptime=None
+WARNING: File may have been truncated: actual file length (400001) is smaller than the expected size (446400) [astropy.io.fits.file]
+  MJD 60948.65 F356W;GRISMR NRCALONG   PA_V3=None  det_pa(CD)=nan  prog=04549  exptime=None
+  MJD 60948.74 F356W    NRCBLONG   PA_V3=300.0641553471915  det_pa(CD)=210.1  prog=04549  exptime=None
+WARNING: File may have been truncated: actual file length (400001) is smaller than the expected size (820800) [astropy.io.fits.file]
+  MJD 60948.76 F356W;GRISMR NRCBLONG   PA_V3=None  det_pa(CD)=nan  prog=04549  exptime=None
+  MJD 60948.85 F356W    NRCBLONG   PA_V3=300.0627608835645  det_pa(CD)=210.1  prog=04549  exptime=None
+   !! 454613421: 401 Client Error: Unauthorized for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10149001001_05201_00002_nrcalong_cal.fits
+   !! 454613424: 401 Client Error: Unauthorized for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10149001001_05201_00002_nrcalong_cal.fits
+   !! 454613418: 401 Client Error: Unauthorized for url: https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw10149001001_03201_00001_nrcalong_cal.fits
+
+wrote logs/z0194_raw_pav3.csv
+
+PA_V3 spread over the epochs: 0.6 - 360.0 deg
+detector PA (from raw CD): 158.5 - 321.9 deg

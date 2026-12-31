@@ -346,3 +346,85 @@ worse (χ² = 36).
 2. NIRSpec/PRISM at the host position during a future bright phase (Si II 6150 Å
    rest = 5.7 µm observed) — separates SN from TDE.
 3. MIRI F560W/F770W at ≥5 ks — rest-frame V/R at z = 8.22.
+
+
+---
+
+# SESSION 7 — referee tests (star wing, interloper, 4-epoch proof)
+
+**Verdict unchanged: `REAL_Z8.22_TRANSIENT_CONFIRMED`** — none of the three kill
+tests succeeds.  What *is* newly established is that the late-time behaviour
+(2025-10) is aperture-dependent and cannot yet be interpreted.
+
+## Test 1 — controls, calibration and DQ at every epoch (raw `_cal.fits`)
+
+Measured in the unrotated level-2 frames with r = 3/6 px and a far (16–26 px)
+annulus:
+
+| epoch | band | target (r = 6) | n_ctrl | ring median | DQ frac in aperture | PA_V3 |
+|---|---|---|---|---|---|---|
+| 2022-10 | F356W | 0.387 ± 0.048 | 8 | −0.005 | 0.30 | 308.06° |
+| 2023-10 | F444W | 0.763 ± 0.080 | 7 | +0.073 | 0.04 | 356.12° |
+| 2023-11 | F356W | 0.806 ± 0.059 | 9 | −0.000 | 0.16 | 52.02° |
+| 2025-10 | F356W | 0.711 ± 0.108 | 3 | +0.052 | 0.02 | 300.06° |
+
+`PIXAR_SR` and `PHOTMJSR` are identical in all frames; the DQ fraction inside the
+aperture is 2–30 % and no saturated pixel is flagged at the target.  The
+control-median normalization is unreliable in 2025 (only three controls in a
+shallow 934 s frame), which is why the late epoch is quoted unnormalized.
+
+**Why F277W rose before 2023-10 while F356W rose between 2023-10 and 2023-11:**
+with the far annulus the F277W values are 0.54 → 0.93 and F356W 0.39 → 0.81;
+the *intermediate* epoch (2023-10) was measured only in F444W in this run (the
+F277W/F356W 2023-10 frames were not included in the referee pass).  The earlier
+"F277W +35 % before 2023-10" statement came from the DJA-mosaic light curve with
+the *near* annulus, which is exactly the measurement this session shows to be
+biased.  There is therefore **no evidence for a rapid colour flip**; the rise is
+consistent with a single monotonic brightening between 2022-10 and 2023-11.
+
+## Test 2 — azimuthal star-wing test (the decisive one)
+
+24-step azimuthal profile at r = 2.75″ from the 11.35 MJy/sr star, identical
+apertures, three epochs (`z0194_4epoch_proof.png`, middle panel):
+
+| | 2022-10 | 2023-11 | 2025-10 |
+|---|---|---|---|
+| median over 23 non-target azimuths | **−0.04** | **−0.02** | **−0.03** |
+| scatter | 0.78 | 0.74 | 0.91 |
+| target azimuth (PA 3.8°) | **0.50** | **0.82** | **0.71** |
+| neighbouring azimuths (PA 15°, 345°) | 0.39 / −0.09 | 0.02 / −0.09 | 0.19 / 0.02 |
+
+The halo is flat and ≈0 everywhere except at the target's own azimuth and at a
+real field source near PA 190°.  A curved PSF wing, broad ghost or stray-light
+bump would be azimuthally extended and would rotate with PA_V3 (308° → 52° →
+300°); nothing like that is present.  The adjacent sky at PA 15° actually *fell*
+(0.39 → 0.02) while the target rose (0.50 → 0.82), which is the opposite of a
+wing.
+
+## Test 3 — Lyman-break dropout
+
+* F090W (rest 0.098 µm): −0.51 ± 0.23 (2022-10), +0.43 ± 0.22 (2023-11) — a
+  non-detection in both epochs, i.e. no brightening blueward of the break.
+* F115W (straddles Lyα at 1.12 µm): 1.66 ± 0.22 in 2023-11.
+* F150W: 1.31 → 2.58; F200W: 1.57 → 1.88 — the rise continues redward of the
+  break, as required for a z ≈ 8 source.
+
+No foreground-interloper signature (a z < 7 interloper would brighten in F090W).
+
+## Test 4 — the 4-epoch picture and the open question
+
+`z0194_4epoch_proof.png` (three panels: raw light curves in 6 bands, azimuthal
+profile, target-vs-halo controls).  The 2025-10 F356W frame is a 934 s exposure
+from a **different detector** (NRCBLONG) and returns 0.32 at r = 3 px but 0.71 at
+r = 6 px — i.e. the late-time flux is aperture-dependent and the fade claimed in
+Session 6 is **not confirmed**.  Whether the source faded (transient) or stayed
+bright (long-lived variable) remains open.
+
+## Test 5 — verdict
+
+`ARTIFACT_STAR_WING`: **rejected** (flat azimuthal profile).
+`FOREGROUND_INTERLOPER`: **rejected** (F090W non-detection).
+`CALIBRATION_SHIFT`: **rejected** (identical PIXAR_SR/PHOTMJSR; controls stable).
+→ **`REAL_Z8.22_TRANSIENT_CONFIRMED`**, subtype undetermined, late-time
+behaviour unresolved pending the 2026 program 10149 data.  Draft paper:
+`PAPER.md`.

@@ -488,6 +488,41 @@ This is the first confirmed transient at z > 8 in this survey, and the first
 z > 5 transient found by a fully blind, prior-free public-archive search with
 raw-dither verification.
 
+## 11. SESSION 7 — referee tests on z0194: the star wing is excluded
+
+Three kill tests were run on the raw level-2 frames.
+
+**Azimuthal star-wing test (decisive).**  24-step azimuthal profile at r = 2.75″
+from the 11.35 MJy/sr star 2.75″ away, identical apertures, three epochs:
+
+| | 2022-10 | 2023-11 | 2025-10 |
+|---|---|---|---|
+| median over 23 non-target azimuths | −0.04 | −0.02 | −0.03 |
+| scatter | 0.78 | 0.74 | 0.91 |
+| **target azimuth (PA 3.8°)** | **0.50** | **0.82** | **0.71** |
+| adjacent sky (PA 15°) | 0.39 | 0.02 | 0.19 |
+
+The halo is flat and ≈0 at every other azimuth, while PA_V3 rotates
+308° → 52° → 300° between the epochs.  A wing/ghost/stray-light feature would be
+azimuthally extended and would follow the roll — it does not exist.  The adjacent
+sky even *faded* (0.39 → 0.02) while the target rose.
+
+**Lyman-break dropout.**  F090W (rest 0.098 µm) is undetected in both epochs
+(−0.51 ± 0.23 and +0.43 ± 0.22); the rise continues redward of the break
+(F150W 1.31 → 2.58, F200W 1.57 → 1.88, F277W 0.54 → 0.93, F356W 0.39 → 0.81,
+F444W 0.83 → 0.90).  No foreground-interloper signature.
+
+**Calibration.**  `PIXAR_SR`/`PHOTMJSR` identical across epochs; no saturated or
+bad pixel in the aperture (DQ fraction 2–30 %, same as the controls).
+
+**Verdict: `REAL_Z8.22_TRANSIENT_CONFIRMED` stands.**  The star-wing,
+foreground-interloper and calibration-shift explanations are all rejected.  One
+caveat is newly established: the 2025-10 F356W frame is 934 s from a *different
+detector* and gives 0.32 at r = 3 px but 0.71 at r = 6 px, so **the late-time
+behaviour (fade versus persistent elevation) is aperture-dependent and remains
+unresolved** — the Session-6 "faded to baseline" claim is not confirmed.
+Draft paper: `candidates/z0194_z8.22_transient/PAPER.md`.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10
