@@ -463,3 +463,36 @@ one at every radius, i.e. **the source did return to near baseline**.
 Figures: `nirspec_compare_1286_vs_6541.png`, `z0194_radial_psf_audit.png`.
 Data: `nirspec_msa_coverage.csv`, `nirspec_1286_lines.csv`,
 `nirspec_synth_photometry.csv`, `../../logs/z0194_radial_profile.csv`.
+
+
+---
+
+# SESSION 10 — FINAL: `KILLED_DQ_AND_OR_RING_ARTIFACT`
+
+Every public dither of F277W/F356W/F444W in the four epochs was measured with
+strictly DQ-free pixels (`logs/z0194_dither_forensics.csv`, 49 dithers).
+
+**The ring excess is real in the difference image** (F356W 3–6 px: 24.9 ± 3.6 →
+44.0 ± 3.1 nJy, **+19.2 ± 1.9 = 9.9σ**; 16.1σ in the clean subset) — but it is
+**entirely in the SOUTH quadrant**, the direction of the bright star:
+
+| filter | N | E | **S** | W |
+|---|---|---|---|---|
+| F356W | −4.4 | −3.2 | **+18.9** | +4.9 |
+| F277W | −6.3 | −7.7 | **+21.7** | +2.9 |
+| F444W | −7.2 | −2.5 | **+16.9** | −1.8 |
+
+N/E/W are *negative*: flux moved from north/east/west to south, which is the
+signature of a PSF/wing pattern change, not of a new source.  The roll changed by
+104° between the two epochs (PA_V3 308.06° → 52.03°).  The masked zoom difference
+image (`z0194_clean_zoom_diff.png`) shows the S excess contiguous with the star's
+subtraction dipole, and no compact source anywhere in the ring.  The 2° azimuthal
+profile over 3–12 px shows no slice with |Δ| > 2 nJy — not a narrow spike either.
+
+The nucleus changed by only **+5.7 ± 1.4 nJy (4.1σ)** in the clean subset, inside
+the same halo gradient and with the same sign as the ring residual — not
+independent evidence.
+
+**Verdict: `KILLED_DQ_AND_OR_RING_ARTIFACT`.**  z0194 is a genuine z = 8.221
+[O III] emitter, not a transient.  Data: `ring_quadrants.csv`,
+`ring_azimuthal_2deg.csv`, `z0194_clean_zoom_diff.png`.

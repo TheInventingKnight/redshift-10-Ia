@@ -1,13 +1,22 @@
-# JADES-GS-53.13569-27.83884: a blue nuclear variable at z = 8.221
+# JADES-GS-53.13569-27.83884: a z = 8.221 [O III] emitter, not a transient
 
 **Draft — internal, not submitted.**
-**Final audit verdict: `WEAKENED_BY_F090W_OR_APERTURE_NOISE`.**
-The flux change is real and is not an interloper or a diffraction artifact, but
-the amplitude is **smaller than first reported** and the "supernova in a host"
-reading does not survive: the change is concentrated in the nucleus, the only
-spectrum of the source was taken before the event and cannot be compared with a
-later one (the deeper PRISM never placed a shutter on the source), and the
-2025-10 epoch is close to the 2022 baseline.
+**FINAL VERDICT (Session 10): `KILLED_DQ_AND_OR_RING_ARTIFACT`.**
+
+The apparent brightening of this z_spec = 8.221 galaxy is a changing
+**wing/dipole residual of the bright star 2.75″ to the south**, driven by the
+104° change in telescope roll between the epochs.  Measured dither-by-dither with
+strictly DQ-free pixels, the entire "excess" lies in the **south quadrant** of the
+3–6 px ring — the direction of the star — while the north, east and west
+quadrants are *negative*, and the masked difference image shows the excess
+contiguous with the star's subtraction dipole.  No compact source exists anywhere
+in the ring in F277W, F356W or F444W.  The galaxy is a genuine z = 8.221
+[O III] emitter ([O III] 5007/4959 = 2.93) and nothing more.
+
+Earlier verdicts in this file (`REAL_Z8.22_TRANSIENT_CONFIRMED`,
+`WEAKENED_BY_F090W_OR_APERTURE_NOISE`) are superseded; the corrections that led
+here are listed below and the full audit is in the Session 9 and Session 10
+sections at the end.
 
 ### Corrections to earlier drafts of this file (Session 9)
 
@@ -343,3 +352,92 @@ amplitude is 40 % rather than 108 %, the fade by 2025-10 is confirmed in the rin
 profile, and neither a supernova nor an AGN can be demonstrated with the data in
 hand.  The decisive observations remain the proprietary GO 10149 imaging
 (2026-09) and a NIRSpec spectrum taken *during* a future bright phase.
+
+
+---
+
+# SESSION 10 — FINAL VERDICT: `KILLED_DQ_AND_OR_RING_ARTIFACT`
+
+Every public dither of F277W, F356W and F444W in the four epochs was measured
+individually with strictly DQ-free pixels (`logs/z0194_dither_forensics.csv`,
+49 dither measurements).  The question was where the +18.4 nJy "excess" in the
+3–6 px ring comes from.  The answer is unambiguous.
+
+## 1. Per-dither photometry (F356W, nJy, DQ-free pixels only)
+
+| epoch | dither | DQ(0–3 px) | DQ(0–6 px) | core 0–3 px | ring 3–6 px |
+|---|---|---|---|---|---|
+| 2022-10-09 | 0 | **0.71** | 0.29 | 6.30 ± 1.40 | 30.30 ± 4.10 |
+| 2022-10-09 | 1 | 0.00 | 0.13 | 29.06 ± 2.62 | 27.81 ± 3.97 |
+| 2022-10-09 | 2 | 0.25 | 0.26 | 19.72 ± 2.29 | 20.27 ± 3.80 |
+| 2022-10-09 | 3 | 0.04 | 0.11 | 27.80 ± 2.59 | 24.02 ± 4.08 |
+| 2022-10-09 | 4 | 0.07 | 0.05 | 27.61 ± 2.59 | 24.26 ± 4.34 |
+| 2022-10-09 | 11 | 0.00 | 0.13 | 31.93 ± 2.62 | 22.58 ± 3.97 |
+| 2024-01-02 | 0 | 0.39 | 0.16 | 27.35 ± 2.35 | 48.56 ± 4.60 |
+| 2024-01-02 | 1 | 0.11 | 0.12 | 32.01 ± 2.69 | 46.09 ± 4.38 |
+| 2024-01-02 | 6 | 0.04 | 0.20 | 37.04 ± 2.76 | 40.02 ± 3.99 |
+| 2024-01-02 | 7 | 0.04 | 0.20 | 33.23 ± 2.71 | 43.62 ± 3.99 |
+| 2024-01-02 | 9 | 0.00 | 0.02 | 38.05 ± 2.84 | 41.59 ± 4.68 |
+| 2024-01-02 | 11 | 0.00 | 0.03 | 34.30 ± 2.69 | 44.32 ± 4.62 |
+| 2025-10-01 | 0 | 0.00 | 0.02 | 25.97 ± 4.82 | 33.80 ± 8.09 |
+| 2025-10-01 | 3 | 0.07 | 0.04 | 28.70 ± 4.56 | 52.42 ± 8.15 |
+| 2025-10-01 | 4 | 0.00 | 0.04 | 36.25 ± 4.89 | 33.25 ± 7.96 |
+
+Epoch means: core 23.7 ± 9.5 → 33.7 ± 3.8 → 30.3 ± 5.3; ring 24.9 ± 3.6 →
+44.0 ± 3.1 → 39.8 ± 10.9.  **2024 − 2022: core +9.9 ± 4.2 (2.4σ), ring +19.2 ±
+1.9 (9.9σ)**; restricting to dithers with DQ(0–6 px) < 0.15 gives core +5.7 ± 1.4
+(4.1σ) and ring +19.3 ± 1.2 (16.1σ).  The ring excess is therefore not a DQ
+artifact — it is real *in the difference image*.  The question is what it is.
+
+## 2. The excess is entirely in the SOUTH quadrant — toward the bright star
+
+3–6 px ring split into quadrants (nJy, DQ-free stacks):
+
+| filter | N | E | **S** | W |
+|---|---|---|---|---|
+| F356W | −4.4 | −3.2 | **+18.9** | +4.9 |
+| F277W | −6.3 | −7.7 | **+21.7** | +2.9 |
+| F444W | −7.2 | −2.5 | **+16.9** | −1.8 |
+
+The star is at PA 183.8° — **due south**.  All of the excess is in the S quadrant,
+in all three bands, while N, E and W are *negative*.  This is not an off-nuclear
+source (which would be localized in one quadrant but with no relation to the star)
+and it is not a narrow diffraction spike (the 2° azimuthal profile over 3–12 px
+shows no slice with |Δ| > 2 nJy) — it is a **broad wing/dipole residual of the
+bright star**, whose sampling changed because the roll changed by 104° between
+2022-10-09 (PA_V3 = 308.06°) and 2024-01-02 (52.03°).
+
+## 3. The zoom difference image confirms it
+
+`z0194_clean_zoom_diff.png` (DQ-free stacks, star masked, ±0.05 MJy/sr stretch):
+the difference panels are dominated by the star's subtraction dipole at the bottom
+of each frame, and the positive (red) lobe of that dipole extends northward
+through the 3–6 px ring on the southern side of z0194.  There is **no crisp, round,
+isolated point source** anywhere in the ring in any band.
+
+## 4. What survives
+
+* The nucleus itself changed by only **+5.7 ± 1.4 nJy (4.1σ)** in the clean
+  subset — but that region is also inside the star's halo gradient, and the
+  change has the same sign and geometry as the ring residual, so it is not
+  independent evidence.
+* No narrow spike, no compact off-nuclear source, no AGN lines, no F090W
+  brightening.
+
+## 5. Final verdict
+
+**`KILLED_DQ_AND_OR_RING_ARTIFACT`.**  The apparent brightening of
+JADES-GS-53.13569-27.83884 is a changing **wing/dipole residual of the bright
+star 2.75″ to the south**, driven by the 104° change in telescope roll between
+the two epochs.  All of the "excess" sits in the south quadrant, is contiguous
+with the star's residual in the masked difference image, and no compact source
+exists anywhere in the 3–6 px ring.
+
+This supersedes the earlier verdicts (`REAL_Z8.22_TRANSIENT_CONFIRMED`,
+`WEAKENED_BY_F090W_OR_APERTURE_NOISE`).  The galaxy remains a genuine
+z_spec = 8.221 [O III]-emitter; it is **not** a transient.
+
+Nothing in this work affects the rest of the survey: the three published JWST
+supernovae recovered blind (AT 2023adsy, AT 2023adsv, AT 2023adya) remain the
+validation of the pipeline, and the null results on 158 z ≥ 8 hosts and
+~119 arcmin² of tiled blind searching stand.

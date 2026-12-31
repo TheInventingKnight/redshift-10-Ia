@@ -161,3 +161,25 @@ python3 scripts/60_miri_search.py --target MIRI-XDF-new --ra 53.155 \
    of the peak epoch) so shallow-program mosaics stop generating candidates.
 4. MIRI UDS-1/UDS-2/NEXUS: use the combined 0.7–1.5 GB mosaics with a streamed
    cutout reader.
+
+
+## Session 10 — z0194 is closed
+
+**`KILLED_DQ_AND_OR_RING_ARTIFACT`.**  The apparent brightening of
+JADES-GS-53.13569-27.83884 (z = 8.221) is a changing wing/dipole residual of the
+bright star 2.75″ to the south: the whole 3–6 px "excess" sits in the south
+quadrant (N/E/W are negative), the roll changed 104° between epochs, and the
+masked difference image shows it contiguous with the star's residual.  No compact
+source exists in the ring in any band.
+
+### Lessons for future candidate vetting (add to the checklist)
+1. **Quadrant-split every ring measurement.**  A real off-nuclear source appears
+   in one quadrant *independent of any bright star*; a wing/dipole residual always
+   sits in the quadrant pointing at the nearest bright star.
+2. **Report the *sign* of the other quadrants.**  Negative N/E/W with a positive S
+   is a redistribution (PSF/astrometry), not a new source.
+3. **Per-dither DQ audit before any epoch mean** — one dither with 72 % of the
+   aperture flagged shifted the 2022 reference by a factor of five and produced
+   two false "detections" in successive sessions.
+4. **Roll angle matters** (PA_V3 from raw `_cal.fits`, never from the north-up DJA
+   mosaics): a 104° roll change re-samples every PSF wing in the field.

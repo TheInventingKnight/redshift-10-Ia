@@ -1,0 +1,377 @@
+nohup: ignoring input
+[2022-10-09 F356W] obsid 224908640: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148771 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140501 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588206.236 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.71 DQ6=0.29 | core=   +6.3+/-  1.4 ring=  +30.3+/-  4.1 tot=  +36.6+/-  4.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.578596 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.919374 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236156654.702 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.00 DQ6=0.13 | core=  +29.1+/-  2.6 ring=  +27.8+/-  4.0 tot=  +56.9+/-  4.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.118371 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.128798 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236564560.303 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d2           expt=    nan DQ3=0.25 DQ6=0.26 | core=  +19.7+/-  2.3 ring=  +20.3+/-  3.8 tot=  +40.0+/-  4.4
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.608622 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.931105 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236178747.474 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d3           expt=    nan DQ3=0.04 DQ6=0.11 | core=  +27.8+/-  2.6 ring=  +24.0+/-  4.1 tot=  +51.8+/-  4.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179175 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611927.262 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.07 DQ6=0.05 | core=  +27.6+/-  2.6 ring=  +24.3+/-  4.3 tot=  +51.9+/-  5.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148769 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140500 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588204.904 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.118370 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.128797 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236564558.975 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.638940 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.942940 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236201126.396 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179173 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611925.925 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d11           expt=    nan DQ3=0.00 DQ6=0.13 | core=  +31.9+/-  2.6 ring=  +22.6+/-  4.0 tot=  +54.5+/-  4.8
+   -> NO clean dither (all DQ_frac > 0.05)
+[2022-10-09 F277W] obsid 224874567: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.080237 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.114104 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236534998.474 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.29 DQ6=0.18 | core=  +22.0+/-  2.4 ring=  +25.7+/-  4.4 tot=  +47.7+/-  5.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.020037 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.090876 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236488560.884 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.39 DQ6=0.21 | core=  +15.0+/-  2.2 ring=  +17.7+/-  4.4 tot=  +32.6+/-  4.9
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.676985 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.957778 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236229312.013 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d2           expt=    nan DQ3=0.14 DQ6=0.09 | core=  +18.2+/-  2.6 ring=  +43.3+/-  4.6 tot=  +61.5+/-  5.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.050135 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.102494 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236511743.410 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d3           expt=    nan DQ3=0.04 DQ6=0.23 | core=  +27.8+/-  2.8 ring=  +18.4+/-  4.0 tot=  +46.3+/-  4.9
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.707314 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.969595 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236251861.705 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.18 DQ6=0.12 | core=  +16.1+/-  2.5 ring=  +21.8+/-  4.4 tot=  +37.9+/-  5.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.737361 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.981293 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236274272.960 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.050134 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.102493 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236511742.092 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.080235 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.114103 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236534997.152 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d10           expt=    nan DQ3=0.04 DQ6=0.23 | core=  +34.4+/-  2.8 ring=  +11.1+/-  3.9 tot=  +45.5+/-  4.8
+   -> NO clean dither (all DQ_frac > 0.05)
+[2022-10-09 F444W] obsid 224874552: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.937797 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.059082 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236425576.009 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.21 DQ6=0.24 | core=  +39.6+/-  3.1 ring=  +33.3+/-  5.1 tot=  +72.9+/-  6.0
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.973613 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.072937 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236452941.576 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.21 DQ6=0.29 | core=  +30.0+/-  3.1 ring=  +23.0+/-  4.9 tot=  +53.0+/-  5.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.819513 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.013227 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236335908.512 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d2           expt=    nan DQ3=0.07 DQ6=0.19 | core=  +36.0+/-  3.3 ring=  +37.2+/-  5.2 tot=  +73.2+/-  6.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.783442 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.999214 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236308780.589 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d3           expt=    nan DQ3=0.25 DQ6=0.14 | core=  +36.5+/-  3.0 ring=  +44.6+/-  5.5 tot=  +81.1+/-  6.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.901416 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.044994 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236397880.553 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.855879 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.027341 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236363360.067 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d7           expt=    nan DQ3=0.00 DQ6=0.02 | core=  +43.1+/-  3.4 ring=  +42.1+/-  5.8 tot=  +85.1+/-  6.7
+   d8           expt=    nan DQ3=0.29 DQ6=0.19 | core=  +29.6+/-  2.9 ring=  +40.9+/-  5.4 tot=  +70.5+/-  6.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.973611 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.072936 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236452940.269 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   -> clean stack from 1 dithers (DQ_frac < 0.05)
+[2023-11-15 F356W] obsid 192112125: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.687847 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.706054 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564190523.401 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.650686 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.726189 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1563857365.836 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.660031 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.721130 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1563941078.135 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d2           expt=    nan DQ3=0.07 DQ6=0.08 | core=  +25.4+/-  2.4 ring=  +43.5+/-  4.0 tot=  +68.9+/-  4.6
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.659936 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.721181 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1563940224.078 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.678515 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.711115 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564106792.569 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.07 DQ6=0.12 | core=  +30.3+/-  2.4 ring=  +25.7+/-  3.8 tot=  +56.0+/-  4.5
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.669277 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.716122 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564023945.978 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.669275 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.716122 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564023935.688 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d6           expt=    nan DQ3=0.00 DQ6=0.03 | core=  +29.1+/-  2.4 ring=  +39.9+/-  4.0 tot=  +69.0+/-  4.7
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.687846 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.706055 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564190513.111 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d7           expt=    nan DQ3=0.00 DQ6=0.04 | core=  +33.5+/-  2.5 ring=  +39.1+/-  4.0 tot=  +72.6+/-  4.7
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.678516 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.711114 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564106802.858 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.697077 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.701047 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564273378.975 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.650685 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.726190 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1563857355.547 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d10           expt=    nan DQ3=0.04 DQ6=0.09 | core=  +37.1+/-  2.4 ring=  +36.7+/-  3.9 tot=  +73.7+/-  4.6
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.697076 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.701048 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564273368.686 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d11           expt=    nan DQ3=0.07 DQ6=0.12 | core=  +31.2+/-  2.4 ring=  +25.4+/-  3.8 tot=  +56.7+/-  4.4
+   -> clean stack from 2 dithers (DQ_frac < 0.05)
+[2023-11-15 F277W] obsid 192112340: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.716578 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.690460 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564448584.162 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.716577 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.690461 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564448573.873 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.04 DQ6=0.05 | core=  +33.5+/-  2.7 ring=  +31.5+/-  4.5 tot=  +65.0+/-  5.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.725025 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.685871 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564524538.856 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.741905 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.676694 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564676424.771 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.725119 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.685820 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564525387.713 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.00 DQ6=0.04 | core=  +40.4+/-  2.8 ring=  +22.7+/-  4.4 tot=  +63.1+/-  5.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.733465 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.681283 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564600465.996 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d5           expt=    nan DQ3=0.00 DQ6=0.03 | core=  +34.0+/-  2.8 ring=  +30.5+/-  4.6 tot=  +64.5+/-  5.4
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.733466 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.681283 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564600476.285 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.708318 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.694946 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564374347.242 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d7           expt=    nan DQ3=0.00 DQ6=0.06 | core=  +32.7+/-  2.8 ring=  +33.8+/-  4.5 tot=  +66.6+/-  5.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.750243 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.672158 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564751503.335 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d8           expt=    nan DQ3=0.07 DQ6=0.12 | core=  +35.8+/-  2.7 ring=  +25.2+/-  4.3 tot=  +61.0+/-  5.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.741904 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.676694 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564676414.482 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d9           expt=    nan DQ3=0.25 DQ6=0.08 | core=  +24.8+/-  2.4 ring=  +30.1+/-  4.6 tot=  +54.9+/-  5.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.750244 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.672157 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564751513.624 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.708319 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.694945 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1564374357.532 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   -> clean stack from 2 dithers (DQ_frac < 0.05)
+[2023-11-15 F444W] obsid 192112284: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.504444 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.805043 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562553091.409 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.00 DQ6=0.05 | core=  +38.9+/-  3.7 ring=  +27.0+/-  6.0 tot=  +65.9+/-  7.0
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.476430 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.820078 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562304471.747 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.00 DQ6=0.02 | core=  +43.4+/-  3.7 ring=  +48.9+/-  6.1 tot=  +92.3+/-  7.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.495112 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.810054 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562470225.892 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.513870 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.799979 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562636830.864 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.495111 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.810055 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562470220.747 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.00 DQ6=0.01 | core=  +42.7+/-  3.7 ring=  +49.9+/-  6.2 tot=  +92.7+/-  7.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.523193 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.794968 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562719694.769 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d5           expt=    nan DQ3=0.07 DQ6=0.07 | core=  +40.9+/-  3.5 ring=  +38.3+/-  6.0 tot=  +79.2+/-  6.9
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.504445 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.805043 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562553096.555 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.485773 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.815067 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562387344.090 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d7           expt=    nan DQ3=0.07 DQ6=0.17 | core=  +30.7+/-  3.5 ring=  +28.0+/-  5.5 tot=  +58.8+/-  6.6
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.476430 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.820078 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562304476.893 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.513870 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.799979 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562636825.718 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d9           expt=    nan DQ3=0.00 DQ6=0.01 | core=  +45.2+/-  3.7 ring=  +44.6+/-  6.2 tot=  +89.8+/-  7.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.485773 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.815066 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562387349.235 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    80.523193 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.794968 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1562719699.915 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   -> clean stack from 3 dithers (DQ_frac < 0.05)
+[2024-01-02 F356W] obsid 200061690: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.854709 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845964 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693291248.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.39 DQ6=0.16 | core=  +27.3+/-  2.4 ring=  +48.6+/-  4.6 tot=  +75.9+/-  5.2
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276779.429 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.11 DQ6=0.12 | core=  +32.0+/-  2.7 ring=  +46.1+/-  4.4 tot=  +78.1+/-  5.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276780.333 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861254 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233533.694 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.916 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862881 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219122.780 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862882 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219121.884 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d6           expt=    nan DQ3=0.04 DQ6=0.20 | core=  +37.0+/-  2.8 ring=  +40.0+/-  4.0 tot=  +77.1+/-  4.9
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861255 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233532.799 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d7           expt=    nan DQ3=0.04 DQ6=0.20 | core=  +33.2+/-  2.7 ring=  +43.6+/-  4.0 tot=  +76.8+/-  4.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262437.080 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262436.189 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d9           expt=    nan DQ3=0.00 DQ6=0.02 | core=  +38.1+/-  2.8 ring=  +41.6+/-  4.7 tot=  +79.6+/-  5.5
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.024 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d11           expt=    nan DQ3=0.00 DQ6=0.03 | core=  +34.3+/-  2.7 ring=  +44.3+/-  4.6 tot=  +78.6+/-  5.3
+   -> clean stack from 2 dithers (DQ_frac < 0.05)
+[2024-01-02 F277W] obsid 200061686: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.864898 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845714 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693201226.611 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.04 DQ6=0.04 | core=  +46.3+/-  3.4 ring=  +41.8+/-  5.3 tot=  +88.1+/-  6.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.864898 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845714 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693201227.509 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.869336 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845625 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693161705.683 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.870826 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845598 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693148393.837 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.870826 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845598 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693148392.934 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.25 DQ6=0.10 | core=  +36.8+/-  2.8 ring=  +40.1+/-  5.1 tot=  +77.0+/-  5.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.872299 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845573 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693135214.104 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d5           expt=    nan DQ3=0.04 DQ6=0.04 | core=  +39.8+/-  3.1 ring=  +37.5+/-  5.1 tot=  +77.3+/-  6.0
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.867862 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845653 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693174848.458 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.872299 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845573 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693135215.007 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.869336 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845625 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693161704.782 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d8           expt=    nan DQ3=0.25 DQ6=0.16 | core=  +31.8+/-  2.6 ring=  +38.7+/-  5.0 tot=  +70.5+/-  5.6
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.866389 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845682 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693187971.860 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.867862 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845653 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693174847.558 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d10           expt=    nan DQ3=0.00 DQ6=0.04 | core=  +40.6+/-  3.2 ring=  +35.0+/-  5.2 tot=  +75.5+/-  6.1
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.866389 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845682 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693187970.961 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d11           expt=    nan DQ3=0.07 DQ6=0.04 | core=  +36.6+/-  3.1 ring=  +34.3+/-  5.2 tot=  +70.9+/-  6.1
+   -> clean stack from 4 dithers (DQ_frac < 0.05)
+[2024-01-02 F444W] obsid 200072033: 12 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.832290 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846745 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693485785.011 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.29 DQ6=0.16 | core=  +29.8+/-  3.5 ring=  +52.1+/-  6.6 tot=  +81.9+/-  7.5
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.830657 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846814 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693499759.411 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d1           expt=    nan DQ3=0.00 DQ6=0.06 | core=  +44.5+/-  4.2 ring=  +45.4+/-  6.7 tot=  +89.9+/-  7.9
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.827391 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846957 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693527637.455 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d2           expt=    nan DQ3=0.21 DQ6=0.14 | core=  +43.0+/-  3.8 ring=  +48.8+/-  6.8 tot=  +91.8+/-  7.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.829024 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846885 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693513709.957 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d3           expt=    nan DQ3=0.00 DQ6=0.06 | core=  +46.9+/-  4.1 ring=  +39.0+/-  6.8 tot=  +85.9+/-  7.9
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.824123 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.847107 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693555419.588 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.832290 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846745 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693485785.880 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.824123 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.847107 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693555418.727 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d6           expt=    nan DQ3=0.11 DQ6=0.15 | core=  +42.4+/-  4.1 ring=  +38.0+/-  6.6 tot=  +80.4+/-  7.8
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.825757 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.847031 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693541540.112 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.829024 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846885 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693513710.823 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d10           expt=    nan DQ3=0.18 DQ6=0.16 | core=  +47.4+/-  3.9 ring=  +40.8+/-  6.6 tot=  +88.2+/-  7.6
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.830657 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.846814 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693499760.278 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   -> NO clean dither (all DQ_frac > 0.05)
+[2025-10-01 F356W] obsid 353046270: 6 dithers
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.712577 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.166875 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254358343.191 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d0           expt=    nan DQ3=0.00 DQ6=0.02 | core=  +26.0+/-  4.8 ring=  +33.8+/-  8.1 tot=  +59.8+/-  9.4
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.727696 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.170613 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254412464.580 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.712579 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.166876 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254358349.054 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.738138 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.173194 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254449861.727 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d3           expt=    nan DQ3=0.07 DQ6=0.04 | core=  +28.7+/-  4.6 ring=  +52.4+/-  8.1 tot=  +81.1+/-  9.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.727694 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.170613 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254412458.714 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   d4           expt=    nan DQ3=0.00 DQ6=0.04 | core=  +36.3+/-  4.9 ring=  +33.3+/-  8.0 tot=  +69.5+/-  9.3
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    16.738140 from OBSGEO-[XYZ].
+Set OBSGEO-B to    20.173194 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1254449867.686 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   -> clean stack from 3 dithers (DQ_frac < 0.05)
+
+wrote logs/z0194_dither_forensics.csv (57 dither measurements) and /tmp/z10_cache/stacks.npz

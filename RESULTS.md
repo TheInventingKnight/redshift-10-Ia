@@ -591,6 +591,37 @@ and the fade by 2025-10 is now confirmed in the ring profile, but the amplitude 
 supernova nor an AGN can be demonstrated with the data in hand.
 `candidates/z0194_z8.22_transient/PAPER.md` §SESSION 9 carries the full synthesis.
 
+## 14. SESSION 10 — z0194 KILLED: the excess is the bright star's wing
+
+Every public dither of F277W/F356W/F444W in the four epochs was measured with
+strictly DQ-free pixels (49 dithers, `logs/z0194_dither_forensics.csv`).
+
+* F356W 3–6 px ring: 24.9 ± 3.6 (2022-10-09) → 44.0 ± 3.1 nJy (2024-01-02),
+  **+19.2 ± 1.9 nJy = 9.9σ** (16.1σ in the subset with DQ(0–6 px) < 0.15).  The
+  ring excess is *real in the difference image*.
+* **But it is entirely in the SOUTH quadrant** — the direction of the bright star
+  2.75″ away (PA 183.8°): F356W N −4.4, E −3.2, **S +18.9**, W +4.9 nJy; the same
+  pattern in F277W (−6.3, −7.7, **+21.7**, +2.9) and F444W (−7.2, −2.5, **+16.9**,
+  −1.8).  Flux moved from N/E/W into S: the signature of a PSF/wing change, not a
+  new source.
+* The telescope roll changed by 104° between the two epochs (PA_V3 308.06° →
+  52.03°), which re-samples the star's wing pattern.
+* The masked zoom difference image (`z0194_clean_zoom_diff.png`, DQ-free stacks,
+  ±0.05 MJy/sr) shows the southern excess contiguous with the star's subtraction
+  dipole; no compact source exists anywhere in the ring in any band.
+* A 2° azimuthal profile over 3–12 px shows no slice with |Δ| > 2 nJy → not a
+  narrow diffraction spike either.
+* The nucleus changed by only +5.7 ± 1.4 nJy (4.1σ) in the clean subset, inside
+  the same halo gradient and with the same sign — not independent evidence.
+
+**Final verdict: `KILLED_DQ_AND_OR_RING_ARTIFACT`.**  z0194
+(JADES-GS-53.13569-27.83884) is a genuine z_spec = 8.221 [O III] emitter
+([O III] 5007/4959 = 2.93) and **not a transient**.  This supersedes
+`REAL_Z8.22_TRANSIENT_CONFIRMED` (Sessions 6–7) and
+`WEAKENED_BY_F090W_OR_APERTURE_NOISE` (Session 8).  The rest of the survey is
+unaffected: the three published SNe recovered blind and the null results on
+158 z ≥ 8 hosts and ~119 arcmin² of tiled searching stand.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10

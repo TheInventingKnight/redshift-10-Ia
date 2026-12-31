@@ -10,6 +10,25 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 10 (z0194 KILLED)
+
+- **All 49 dithers** of F277W/F356W/F444W in the four epochs measured with
+  strictly DQ-free pixels (`logs/z0194_dither_forensics.csv`).
+- The F356W 3–6 px ring excess is real in the difference image (+19.2 ± 1.9 nJy,
+  9.9σ; 16.1σ clean) — **but it is entirely in the SOUTH quadrant**, the
+  direction of the bright star: F356W N −4.4, E −3.2, **S +18.9**, W +4.9; the
+  same in F277W and F444W.  Flux moved from N/E/W into S → a PSF/wing change.
+- The roll changed 104° between the epochs (PA_V3 308.06° → 52.03°), re-sampling
+  the star's wing pattern; the masked zoom difference image shows the southern
+  excess contiguous with the star's subtraction dipole.
+- No narrow spike (2° azimuthal profile: no slice with |Δ| > 2 nJy), no compact
+  source in any band, and the nuclear change is only +5.7 ± 1.4 nJy (4.1σ) inside
+  the same halo gradient.
+- **Verdict `KILLED_DQ_AND_OR_RING_ARTIFACT`**: z0194 is a genuine z = 8.221
+  [O III] emitter, not a transient.  Supersedes Sessions 6–8.
+
+
 ## 2026-12-30 — Session 9 (spectroscopy + radial audit; dates and amplitude corrected)
 
 - **PID 6541 did not observe z0194**: 0 of 19 PRISM `_x1d` files contain an MSA
