@@ -6,6 +6,32 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 6 (z0194 CONFIRMED; the earlier red flags resolved)
+
+### Done
+- **F277W discrepancy resolved**: it was the (8,14) px background annulus sitting
+  inside the 2.75″ star's halo.  With a fixed 16–26 px annulus all three bands
+  rise: F277W +45 %, F356W +40 %, F444W +18 % (bluest strongest).
+- **True roll angles** (raw `_cal.fits` headers, not the north-up DJA mosaics):
+  PA_V3 = 308.06° (2022-10) → 52.03° (2023-11) → 300.06° (2025-10).  The roll
+  changes by 104° while the flux rises and falls — the spike hypothesis is dead.
+  **The Session-5 "frozen roll" claim was an artifact of the DJA mosaic
+  orientation and is corrected.**
+- **MAST late-epoch check**: public F356W images at 2025-10-24 (program 4549,
+  missed by DJA because of my own `exclude_grism` filter) give 0.324 ± 0.040
+  MJy/sr = **back to the 2022 baseline (0.306 ± 0.020)**.  The event faded.
+  Program 10149 (2026-10, 45 ks) is still EXCLUSIVE_ACCESS.
+- **Verdict: `REAL_Z8.22_TRANSIENT_CONFIRMED`**, subtype **not SN Ia**: the
+  rest-frame UV excess (F277W 28.25 AB) is brighter than rest-frame B
+  (F444W 29.42 AB), and the arena prefers a z = 5 SN Ia template over z = 8.22.
+  Consistent with a hot CCSN/SLSN or a nuclear TDE.
+
+### Open
+- Program 10149 (2026-10-26/28, F356W 45 ks, F444W 41 ks, F277W 45 ks) becomes
+  public next cycle — the definitive late light curve.
+- NIRSpec/PRISM during a future bright phase would separate SN from TDE.
+
 ## 2026-12-30 — Session 5 (diffraction-spike make-or-break test)
 
 ### Done

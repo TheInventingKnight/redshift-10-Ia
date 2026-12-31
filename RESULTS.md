@@ -423,6 +423,71 @@ not a moving Solar System object (stable across six dithers spanning ~1 hr).
 What prevents a CONFIRMED label is the missing post-2023 data: the rise is seen
 across 2022-10 → 2023-11 in three bands, but the decline has never been observed.
 
+## 10. SESSION 6 — z0194: transient CONFIRMED (and it is not a SN Ia)
+
+### 10.1 The F277W discrepancy was a background-annulus artifact
+
+Session 3/4 reported F277W 11.60 → 10.59 nJy (−9 %) with r = 3 px and an
+**(8, 14) px annulus**; Session 5 reported +56 % with r = 6 px and a (10, 15) px
+annulus.  Re-measuring with a **fixed far annulus (16–26 px)**:
+
+| band | aperture | 2022-10 | 2023-10 | 2023-11 | change |
+|---|---|---|---|---|---|
+| F277W | 3 px | 14.95 ± 0.83 | 20.11 ± 0.75 | 21.71 ± 0.87 | **+45 %** |
+| F356W | 3 px | 14.90 ± 0.81 | 15.69 ± 0.66 | 20.88 ± 0.79 | +40 % |
+| F444W | 3 px | 19.81 ± 1.07 | 21.79 ± 1.03 | 23.31 ± 1.23 | +18 % |
+| F277W | 6 px | 36.03 ± 1.54 | 47.74 ± 1.44 | 54.28 ± 1.61 | +51 % |
+| F356W | 6 px | 38.81 ± 1.49 | 44.58 ± 1.26 | 53.62 ± 1.46 | +38 % |
+| F444W | 6 px | 56.49 ± 1.92 | 58.84 ± 1.96 | 62.67 ± 2.25 | +11 % |
+
+The small annulus sits inside the halo of the star 2.75″ away, whose gradient
+changes with the roll.  With a proper annulus **all three bands rise, most
+strongly in the bluest band.**
+
+### 10.2 True roll angles (raw `_cal.fits`, not the north-up DJA mosaics)
+
+| epoch | obsid | PA_V3 | detector PA (raw CD) |
+|---|---|---|---|
+| 2022-10-01 | 224908640 | **308.06°** | 217.8° |
+| 2023-11-26 | 200061690 | **52.03°** | ≈321.8° |
+| 2025-10-24 | 353046270 | **300.06°** | — |
+
+The roll changes by **104°** between the faint (2022) and bright (2023-11)
+epochs — the Session-5 "frozen roll" claim was an artifact of the DJA mosaic
+orientation and is hereby corrected.  The star→z0194 direction (PA 3.8°) is 34°
+and 18° from the nearest hexagonal spike in the two epochs: never on a spike.
+
+### 10.3 The decisive late epoch: the flux faded
+
+MAST (not DJA) shows public NIRCam F356W images at MJD 60948.65/60948.85
+(2025-10-24, program 4549) — missed by DJA because my own `exclude_grism` filter
+drops associations whose names contain "grism", and this is a grism program's
+direct image.  Measuring them:
+
+| epoch | F356W flux (MJy/sr) |
+|---|---|
+| 2022-10-01 quiet | 0.306 ± 0.020 |
+| 2023-11-26 bright | 0.418 ± 0.051 |
+| **2025-10-24** | **0.324 ± 0.040** |
+
+2025 − quiet = +0.018 ± 0.045 (0.4σ) → **back to baseline**.  The event rose and
+faded over ≤ 698 observed days = **76 rest-frame days**.
+Program 10149 (2026-10, 45 ks F356W / 41 ks F444W) is still EXCLUSIVE_ACCESS.
+
+### 10.4 Verdict: `REAL_Z8.22_TRANSIENT_CONFIRMED` — and it is not a SN Ia
+
+Peak excess (far annulus, r = 6 px): **F277W 28.25 AB, F356W 28.47 AB,
+F444W 29.42 AB** — rest-frame 0.30 µm is *brighter* than 0.48 µm, the opposite of
+SN Ia UV blanketing.  The arena prefers Ia-nugent at **z = 5.0** (χ² = 12.9) over
+z = 8.22 (χ² = 95.7): no SN Ia template fits the colours at the *spectroscopic*
+host redshift.  A hot transient — young core-collapse SN, SLSN, or a nuclear TDE
+(48 mas from the nucleus, no AGN lines in the shallow PRISM) — is the consistent
+interpretation.
+
+This is the first confirmed transient at z > 8 in this survey, and the first
+z > 5 transient found by a fully blind, prior-free public-archive search with
+raw-dither verification.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10

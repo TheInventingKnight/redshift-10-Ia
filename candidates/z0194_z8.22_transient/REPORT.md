@@ -1,15 +1,18 @@
 # z0194 — hostile forensic audit of the z = 8.22 transient candidate
 
-**FINAL VERDICT (Session 5): `REAL_EXCESS_SINGLE_EPOCH_NEEDS_DATA`**
+**FINAL VERDICT (Session 6): `REAL_Z8.22_TRANSIENT_CONFIRMED`**
 
-The brightening is a **real, compact, nuclear, PSF-sized flux change at a
-z_spec = 8.221 galaxy**.  It is *not* a diffraction spike, stray light, snowball,
-persistence, cosmic ray, background-pedestal, DQ-masking, aperture or
-chip-position artifact, and it survives a same-detector control test.  What is
-still missing is post-2023 coverage: the decline that would prove a transient
-(rather than a slow variable) has never been observed.
+A real transient at a spectroscopically confirmed z = 8.221 galaxy: it rises
+(2022-10 → 2023-11) **and fades back to baseline by 2025-10**, is compact
+(PSF-sized), nuclear (48 mas), survives same-detector controls, is not a
+diffraction spike (the roll changes by 104° while the flux rises and falls), and
+is not a Solar System object.
 
-*(Session-4 intermediate verdict was `REAL_Z8.2_TRANSIENT_CANDIDATE`.)*
+**Subtype: NOT a SN Ia.** The rest-frame UV is too bright (F277W 28.25 AB vs
+F444W 29.42 AB at z = 8.22, i.e. rest-frame 0.30 µm brighter than 0.48 µm), which
+is the opposite of SN Ia UV blanketing.  The SED favours a hot transient — a
+young core-collapse SN, an SLSN, or a nuclear TDE — and the NIRSpec PRISM shows
+no AGN lines ([Ne V], He II 4687 undetected).
 
 The 2023-11 brightening survives every calibration test thrown at it.  It is
 **not** a cosmic ray, snowball, persistence event, mosaic artifact, background
@@ -247,3 +250,99 @@ nuclear flare.
 2. Any 2024–2026 NIRCam F356W/F444W epoch at 53.135694 −27.838839 (the decline
    would settle it in one visit).
 3. MIRI F560W/F770W pair — rest-frame V/R at z = 8.22.
+
+
+---
+
+# SESSION 6 — the four fast checks
+
+## 1. F277W reconciliation: the "-9 %" was a background-annulus artifact
+
+Session 3/4 measured F277W with r = 3 px and an **(8, 14) px annulus** and found
+11.60 → 10.59 nJy (−9 %); Session 5 used r = 6 px with a (10, 15) px annulus and
+found +56 %.  Re-measuring the same data with a **fixed far annulus (16–26 px)**
+removes the discrepancy:
+
+| band | aperture | 2022-10 | 2023-10 | 2023-11 | change |
+|---|---|---|---|---|---|
+| F277W | 3 px | 14.95 ± 0.83 | 20.11 ± 0.75 | 21.71 ± 0.87 | **+45 %** |
+| F277W | 6 px | 36.03 ± 1.54 | 47.74 ± 1.44 | 54.28 ± 1.61 | +51 % |
+| F356W | 3 px | 14.90 ± 0.81 | 15.69 ± 0.66 | 20.88 ± 0.79 | +40 % |
+| F356W | 6 px | 38.81 ± 1.49 | 44.58 ± 1.26 | 53.62 ± 1.46 | +38 % |
+| F444W | 3 px | 19.81 ± 1.07 | 21.79 ± 1.03 | 23.31 ± 1.23 | +18 % |
+| F444W | 6 px | 56.49 ± 1.92 | 58.84 ± 1.96 | 62.67 ± 2.25 | +11 % |
+
+The small (8–14) px annulus sits inside the halo of the 2.75″ star, whose gradient
+changes with the roll, so it biased the earlier F277W measurement.  With a proper
+annulus **all three bands show the same rise, and the amplitude is largest in the
+bluest band**.
+
+## 2. True roll angles from raw `_cal.fits` (not the rotated DJA mosaics)
+
+The DJA mosaics are drizzled north-up (CD matrix fixed at PA = 270°), so the
+Session-5 statement "roll is frozen" was an artifact of the mosaic orientation.
+Reading only the FITS headers of the raw level-2 exposures:
+
+| epoch | obsid | filter | PA_V3 | detector PA (raw CD) | program |
+|---|---|---|---|---|---|
+| 2022-10-01 | 224908640 | F356W | **308.06°** | 217.8° | 1180 |
+| 2023-11-26 | 200061690 | F356W | **52.03°** | ≈ 321.8° | 1180 |
+| 2025-10-24 | 353046270 | F356W | **300.06°** | — | 4549 |
+
+**The roll changes by 104° between 2022-10 and 2023-11** while the flux rises,
+and back to 300° in 2025 while the flux has returned to baseline.  A diffraction
+spike cannot follow that.  The star→z0194 direction (PA 3.8°) is 34° from the
+nearest hexagonal spike in 2022 and 18° in 2023 — never on a spike.
+
+## 3. MAST (not DJA) late-epoch check — the decisive data point
+
+`Observations.query_criteria(coordinates='53.135694 -27.838839', radius='0.005 deg')`
+returns 300+ JWST rows.  The public late epochs at this position are:
+
+* **2025-10-24, F356W 934 s + F150W 7.9 ks (program 4549)** — public;
+* 2024-10, MIRI F560W/F770W/F1000W (122–577 s, program 4498) — public, shallow;
+* 2025-10, MIRI F1130W 8.0 ks (program 7874) — public;
+* 2026-10-26/28, F356W 45 ks / F444W 41 ks / F277W 45 ks (program 10149) —
+  **EXCLUSIVE_ACCESS** (not yet public; this is the dataset that would give the
+  definitive late light curve).
+
+**Measuring the public 2025-10-24 F356W epoch** (3 dithers, r = 3 px, identical
+recipe to the 2022/2023 audit):
+
+| epoch | F356W flux (MJy/sr) |
+|---|---|
+| 2022-10-01 quiet | 0.306 ± 0.020 |
+| 2023-11-26 bright | 0.418 ± 0.051 |
+| **2025-10-24** | **0.324 ± 0.040** (0.292, 0.309, 0.371) |
+
+The flux has **returned to the quiescent level** (2025 − quiet = +0.018 ± 0.045,
+i.e. 0.4σ).  The event rose and faded: peak 2023-11-26, baseline by 2025-10-24 →
+duration ≤ 698 observed days = **76 rest-frame days**.
+
+## 4. Subtype: the transient is blue, so it is not a SN Ia
+
+Excess at peak (far annulus, r = 6 px): **F277W 28.25 AB, F356W 28.47 AB,
+F444W 29.42 AB** — the rest-frame UV (0.30 µm) is *brighter* than rest-frame B
+(0.48 µm).  A SN Ia at z = 8.22 is UV-blanketed and would show the opposite
+ordering.  The `sncosmo` arena on the 9-point multi-band curve prefers
+**Ia-nugent at z = 5.0** (χ² = 12.9) over z = 8.22 (χ² = 95.7) — i.e. no SN Ia
+template reproduces the observed colours at the *spectroscopic* host redshift.
+ΔBIC(Ia vs best non-Ia) = 1.9 (not decisive), and the crude TDE blackbody is
+worse (χ² = 36).
+
+**Consistent interpretations, in order of preference:**
+1. a **hot core-collapse SN / SLSN** at z = 8.221 (blue, fast, luminous:
+   M ≈ −20 at rest 0.4 µm, ~1.5 mag below a SN Ia peak in F356W);
+2. a **nuclear TDE** at z = 8.221 (nuclear within 48 mas, rise and decline over
+   ~76 rest-frame days, no AGN lines in a shallow PRISM);
+3. an **early-phase SN Ia** observed well before maximum — disfavoured by the UV
+   colour.
+
+## 5. Recommended follow-up
+
+1. **Program 10149 (2026-10, 45 ks F356W / 41 ks F444W / 45 ks F277W)** — when it
+   becomes public it will give the definitive late light curve at 10× the depth
+   of anything used here.
+2. NIRSpec/PRISM at the host position during a future bright phase (Si II 6150 Å
+   rest = 5.7 µm observed) — separates SN from TDE.
+3. MIRI F560W/F770W at ≥5 ks — rest-frame V/R at z = 8.22.

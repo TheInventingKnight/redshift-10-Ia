@@ -1,0 +1,10 @@
+nohup: ignoring input
+WARNING: InputWarning: Coordinate string is being interpreted as an ICRS coordinate provided in degrees. [astroquery.utils.commons]
+31 NIRCam observations within 14" of z0194 in F277W,F356W,F444W
+WARNING: File may have been truncated: actual file length (400001) is smaller than the expected size (16816320) [astropy.io.fits.file]
+  MJD 59860.92 F356W    NRCALONG   PA_V3=308.0642562131914  det_pa(CD)=217.8  prog=01180  exptime=None
+  MJD 59860.97 F277W    NRCALONG   PA_V3=308.06419011142395  det_pa(CD)=217.8  prog=01180  exptime=None
+  MJD 59861.01 F444W    NRCALONG   PA_V3=308.0642857595999  det_pa(CD)=217.8  prog=01180  exptime=None
+  MJD 59861.44 F356W    NRCALONG   PA_V3=308.0698795782231  det_pa(CD)=217.9  prog=01180  exptime=None
+  MJD 59861.48 F277W    NRCALONG   PA_V3=308.0699082547618  det_pa(CD)=217.9  prog=01180  exptime=None
+  MJD 59861.52 F444W    NRCALONG   PA_V3=308.0700981033742  det_pa(CD)=217.9  prog=01180  exptime=None

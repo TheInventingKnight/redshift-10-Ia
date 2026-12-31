@@ -52,4 +52,7 @@ All artefacts referenced here are committed (CSV/PNG/JSON); raw FITS are not.
 | E45 | 2026-12-30 | spike-geometry alignment | `scripts/76`, `scripts/77` | star 2.75″ at PA 3.8° | nearest hex spike is **26.2° away**; excess major axis 39° from the star vector |
 | E46 | 2026-12-30 | excess shape (5-px moments) | inline | F356W bright−quiet | **FWHM 223×189 mas, ell 0.15, 0.99× host FWHM**, centroid 48 mas from the nucleus → compact, nuclear |
 | E47 | 2026-12-30 | full 2022-2026 light curve | `scripts/77` | 9 epochs × 3 bands | monotonic rise, bluest band strongest (F277W +56 %, F356W +44 %, F444W +7 %) |
+| E48 | 2026-12-30 | aperture/annulus reconciliation, z0194 | `scripts/80` | 3 bands × 3 epochs, radii 3–10 px, fixed 16–26 px annulus | all three bands rise (+45 % F277W, +40 % F356W, +18 % F444W); the Session-3/4 −9 % F277W was an (8,14) px-annulus artifact |
+| E49 | 2026-12-30 | true PA_V3 from raw cal headers | `scripts/78` | ranged reads of level-2 headers | PA_V3 = 308.06° (2022-10), 52.03° (2023-11), 300.06° (2025-10) → roll changes by 104° while flux varies; DJA north-up mosaics had masked this |
+| E50 | 2026-12-30 | MAST late-epoch search + measurement | `scripts/79` | program 4549 F356W 2025-10-24 | flux 0.324 ± 0.040 MJy/sr = baseline (0.306 ± 0.020) → **the event faded**; program 10149 (2026-10) still exclusive |
 | E14 | 2026-12-30 | test suite | `pytest tests -q` | — | 12 passed (incl. z=10 IGM dropout, kernel recovery, 5σ injection, multiband Ia-vs-CCSN, single-band degeneracy honesty) |
