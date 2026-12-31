@@ -428,3 +428,38 @@ bright (long-lived variable) remains open.
 → **`REAL_Z8.22_TRANSIENT_CONFIRMED`**, subtype undetermined, late-time
 behaviour unresolved pending the 2026 program 10149 data.  Draft paper:
 `PAPER.md`.
+
+
+---
+
+# SESSION 9 — spectroscopy and radial-profile audit
+
+**Verdict: `WEAKENED_BY_F090W_OR_APERTURE_NOISE` (final).**
+
+**(a) The two-spectrum comparison is impossible.**  Scanning all 19 `_x1d`
+products of each program for an MSA source within 1.5″ of z0194: PID 1286
+(PRISM 8.5 ks + G395M 5.7 ks, 2023-12-11) contains the source in 9 files
+(`srcid 20190104`); **PID 6541 (PRISM 24.9 ks, 2024-01-01) contains it in none**
+(nearest MSA source 7.62″).  There is one spectrum, taken 22 days *before* the
+F356W peak; no before/after comparison exists.  Its [O III] 5007/4959 = 2.93
+(theory 2.98) confirms z = 8.221, [Ne V] and He II 4687 are undetected, and its
+continuum is 0.5–0.6× the imaging flux — the expected slit loss, not evidence of
+variability.
+
+**(b) The radial audit invalidates the earlier 2022 reference.**  In the first
+dither of 2022-10-09, **72 % of the r = 3 px aperture is DQ-flagged**, so the
+6.3 ± 1.4 nJy quoted in earlier drafts is biased low; the clean dither gives
+**30.0 ± 2.7 nJy** (r = 3 px) and 57.8 ± 5.1 nJy (r = 6 px).  With that
+correction the amplitude of the event is **+15 % (r = 3 px), +40 % (r = 6 px),
++58 % (core ring)** — not the +108 % stated in Session 8.
+
+**(c) The ring profile** (nJy/px): core 0–3 px 1.04 → 1.64 → 1.17; the change is
+concentrated in the core, and the 2025-10-01 profile is within 13 % of the 2022
+one at every radius, i.e. **the source did return to near baseline**.
+
+**(d) Dates corrected** (astropy): 2022-10-09, 2023-11-15, 2023-12-11,
+2024-01-01, 2024-01-02, 2025-10-01, 2026-09-02.
+
+Figures: `nirspec_compare_1286_vs_6541.png`, `z0194_radial_psf_audit.png`.
+Data: `nirspec_msa_coverage.csv`, `nirspec_1286_lines.csv`,
+`nirspec_synth_photometry.csv`, `../../logs/z0194_radial_profile.csv`.

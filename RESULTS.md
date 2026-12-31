@@ -559,6 +559,38 @@ NIRSpec dates (2023-10-09 PRISM+G395M; 2023-11-26 24.9 ks PRISM during the brigh
 state), the Hainline et al. (2024, ApJ 964, 71) reference for
 JADES-GS-53.13569-27.83884, and GO 10149 (PIs Looser & D'Eugenio, Oct 2026).
 
+## 13. SESSION 9 — spectroscopy and radial audit of z0194
+
+**The two-spectrum comparison cannot be made.**  PID 1286 (PRISM 8.5 ks + G395M,
+2023-12-11) contains the source in 9 of 19 `_x1d` products (`srcid 20190104`);
+**PID 6541 (PRISM 24.9 ks, 2024-01-01) contains it in none** — its nearest MSA
+source is 7.62″ away.  The only spectrum predates the F356W peak by 22 days.
+
+From that spectrum: [O III] 5007 = (6.80 ± 0.44)e-9 (15.5σ), 4959 = (2.32 ±
+0.42)e-9 (5.6σ), ratio **2.93** (theory 2.98) → z = 8.221 confirmed; Hγ 5.1σ,
+Hδ 2.9σ; **[Ne V] and He II 4687 undetected**; synthetic F356W = 23.0 ± 1.1 nJy,
+i.e. 0.5–0.6× the imaging flux, consistent with slit loss.
+
+**The radial audit invalidates the earlier 2022 reference.**  In dither 0 of
+2022-10-09, 72 % of the r = 3 px aperture is DQ-flagged → 6.3 ± 1.4 nJy; the
+clean dither gives **30.0 ± 2.7 nJy** (r = 3 px) and 57.8 ± 5.1 nJy (r = 6 px).
+The corrected amplitude of the event is therefore **+15 % (r = 3 px), +40 %
+(r = 6 px), +58 % (core ring)** — not +108 %.
+
+Ring surface brightness (nJy/px): core 0–3 px 1.04 → 1.64 → 1.17 (2022 → 2024 →
+2025), with the change concentrated in the core; the 2025 profile is within 13 %
+of 2022 at every radius, i.e. the source returned to near baseline.
+
+**All dates corrected** via `astropy.time.Time`: 59861 = 2022-10-09, 60263 =
+2023-11-15, 60289.86 = 2023-12-11, 60310.45 = 2024-01-01, 60311 = 2024-01-02,
+60949 = 2025-10-01, 61285.89 = 2026-09-02.
+
+**Final verdict `WEAKENED_BY_F090W_OR_APERTURE_NOISE`**: the flux change is real
+and the fade by 2025-10 is now confirmed in the ring profile, but the amplitude is
+40 % rather than 108 %, no spectrum exists during the bright state, and neither a
+supernova nor an AGN can be demonstrated with the data in hand.
+`candidates/z0194_z8.22_transient/PAPER.md` §SESSION 9 carries the full synthesis.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10

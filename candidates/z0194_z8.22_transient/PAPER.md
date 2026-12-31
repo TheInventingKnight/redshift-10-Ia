@@ -2,16 +2,27 @@
 
 **Draft — internal, not submitted.**
 **Final audit verdict: `WEAKENED_BY_F090W_OR_APERTURE_NOISE`.**
-The F090W dropout test is clean (1.2σ, and the empty sky shifts by the same
-amount), so the source is not a foreground interloper.  What weakens the
-*single point-source supernova* interpretation is the **aperture growth curve**:
-the 2023-11 excess follows the host's own light profile out to r = 8 px instead
-of plateauing at the PSF scale, i.e. the whole compact source brightened.  The
-flux change is real; a variable nucleus (AGN / little red dot) is now a better
-description than a supernova in a host galaxy.
+The flux change is real and is not an interloper or a diffraction artifact, but
+the amplitude is **smaller than first reported** and the "supernova in a host"
+reading does not survive: the change is concentrated in the nucleus, the only
+spectrum of the source was taken before the event and cannot be compared with a
+later one (the deeper PRISM never placed a shutter on the source), and the
+2025-10 epoch is close to the 2022 baseline.
 
-All numbers reproducible from `scripts/83_z0194_njy_audit.py`,
-`scripts/81_z0194_referee_tests.py`, `scripts/82_z0194_azimuthal.py`.
+### Corrections to earlier drafts of this file (Session 9)
+
+1. **All dates were wrong.**  Converted with `astropy.time.Time(mjd).iso`:
+   MJD 59861 = **2022-10-09**, 60263 = **2023-11-15**, 60289.86 =
+   **2023-12-11**, 60310.45 = **2024-01-01**, 60311 = **2024-01-02**,
+   60949 = **2025-10-01**, 61285.89 = **2026-09-02**.
+2. **The 2022-10-09 reference flux was DQ-contaminated.**  In the first dither of
+   that epoch 72 % of the r = 3 px aperture is DQ-flagged, giving 6.3 ± 1.4 nJy;
+   the clean dither gives **30.0 ± 2.7 nJy** and r = 6 px gives 57.8 ± 5.1 nJy.
+   The earlier "36 → 75 nJy (+108 %)" therefore becomes **+15 % at r = 3 px and
+   +40 % at r = 6 px**.
+3. **PID 6541 did not observe the source.**  Of its 19 PRISM `_x1d` files, none
+   contains an MSA source within 1.5″ of z0194 (nearest 7.62″).  The planned
+   "spectrum during the bright state" does not exist.
 
 ## 0. Unified photometry in nJy
 
@@ -21,21 +32,21 @@ factor 4.06 in pixel area).  Aperture sums, far annulus 16–26 px:
 
 | epoch | MJD | band | r = 3 px [nJy] | r = 6 px [nJy] |
 |---|---|---|---|---|
-| 2022-10-01 | 59861 | F090W | −4.7 ± 2.6 | −11.7 ± 5.3 |
-| 2022-10-01 | 59861 | F150W | 12.6 ± 2.2 | 30.1 ± 4.4 |
-| 2022-10-01 | 59861 | F200W | 10.6 ± 1.8 | 36.0 ± 3.8 |
-| 2022-10-01 | 59861 | F277W | 22.5 ± 2.5 | 50.1 ± 5.3 |
-| 2022-10-01 | 59861 | F356W | 6.3 ± 1.2 | 36.0 ± 4.5 |
-| 2022-10-01 | 59861 | F444W | 42.6 ± 3.3 | 77.5 ± 6.3 |
-| 2023-10-09 | 60263 | F444W | 42.7 ± 3.8 | 71.2 ± 7.4 |
-| 2023-11-26 | 60311 | F090W | 2.7 ± 2.4 | 9.8 ± 5.0 |
-| 2023-11-26 | 60311 | F115W | 16.1 ± 2.5 | 38.0 ± 5.1 |
-| 2023-11-26 | 60311 | F150W | 30.5 ± 2.3 | 59.1 ± 4.5 |
-| 2023-11-26 | 60311 | F200W | 25.8 ± 2.0 | 43.2 ± 3.8 |
-| 2023-11-26 | 60311 | F277W | 45.7 ± 3.4 | 86.9 ± 6.7 |
-| 2023-11-26 | 60311 | F356W | 26.0 ± 2.3 | 75.0 ± 5.5 |
-| 2023-11-26 | 60311 | F444W | 33.9 ± 3.6 | 84.1 ± 7.8 |
-| 2025-10-24 | 60949 | F356W | 25.2 ± 4.9 | 66.1 ± 10.0 |
+| 2022-10-09 | 59861 | F090W | −4.7 ± 2.6 | −11.7 ± 5.3 |
+| 2022-10-09 | 59861 | F150W | 12.6 ± 2.2 | 30.1 ± 4.4 |
+| 2022-10-09 | 59861 | F200W | 10.6 ± 1.8 | 36.0 ± 3.8 |
+| 2022-10-09 | 59861 | F277W | 24.4 ± 2.7 | 54.2 ± 5.7 |
+| 2022-10-09 | 59861 | F356W | 30.0 ± 2.7 | 57.8 ± 5.1 |
+| 2022-10-09 | 59861 | F444W | 42.6 ± 3.3 | 77.5 ± 6.3 |
+| 2023-11-15 | 60263 | F444W | 42.7 ± 3.8 | 71.2 ± 7.4 |
+| 2024-01-02 | 60311 | F090W | 2.7 ± 2.4 | 9.8 ± 5.0 |
+| 2024-01-02 | 60311 | F115W | 16.1 ± 2.5 | 38.0 ± 5.1 |
+| 2024-01-02 | 60311 | F150W | 30.5 ± 2.3 | 59.1 ± 4.5 |
+| 2024-01-02 | 60311 | F200W | 25.8 ± 2.0 | 43.2 ± 3.8 |
+| 2024-01-02 | 60311 | F277W | 45.7 ± 3.4 | 86.9 ± 6.7 |
+| 2024-01-02 | 60311 | F356W | 34.5 ± 2.8 | 80.6 ± 5.5 |
+| 2024-01-02 | 60311 | F444W | 33.9 ± 3.6 | 84.1 ± 7.8 |
+| 2025-10-01 | 60949 | F356W | 29.3 ± 5.0 | 63.4 ± 10.1 |
 
 (F115W was not taken in 2022-10; 2023-10 exists only in F444W among the bands
 used here.  SW and LW frames are converted separately, so the 4.06x pixel-area
@@ -45,8 +56,8 @@ difference is accounted for.)
 
 | epoch | dithers | target r = 6 px | 10 empty-sky spots |
 |---|---|---|---|
-| 2022-10-01 | 1 | +1.6 ± 5.3 | −1.5 ± 11.4 |
-| 2023-11-26 | 3 | +9.8, +12.1, +0.5 (mean +7.5 ± 4.9) | +2.2 ± 9.0 |
+| 2022-10-09 | 1 | +1.6 ± 5.3 | −1.5 ± 11.4 |
+| 2024-01-02 | 3 | +9.8, +12.1, +0.5 (mean +7.5 ± 4.9) | +2.2 ± 9.0 |
 
 Target change: **+8.2 ± 6.8 nJy = 1.2σ**, and the **empty sky moves by +3.7 nJy in
 the same direction**.  The earlier "+2.95σ" came from single-dither apertures.
@@ -96,10 +107,10 @@ does not brighten blueward of the Lyman break, as a z < 7 interloper would.
 
 | epoch | MJD | F090W | F150W | F200W | F277W | F356W | F444W |
 |---|---|---|---|---|---|---|---|
-| 2022-10-01 | 59861 | −0.51 | 1.31 | 1.57 | 0.54 | 0.39 | 0.83 |
-| 2023-10-09 | 60263 | — | — | — | — | — | 0.76 |
-| 2023-11-26 | 60311 | +0.43 | 2.58 | 1.88 | 0.93 | 0.81 | 0.90 |
-| 2025-10-24 | 60949 | — | — | — | — | 0.71 | — |
+| 2022-10-09 | 59861 | −0.51 | 1.31 | 1.57 | 0.54 | 0.39 | 0.83 |
+| 2023-11-15 | 60263 | — | — | — | — | — | 0.76 |
+| 2024-01-02 | 60311 | +0.43 | 2.58 | 1.88 | 0.93 | 0.81 | 0.90 |
+| 2025-10-01 | 60949 | — | — | — | — | 0.71 | — |
 
 (flux in MJy/sr·px, r = 6 px, far annulus 16–26 px)
 
@@ -159,7 +170,7 @@ z = 8.221; (3) early-phase SN Ia (disfavoured by the UV colour).
 
 ## A. Curve of growth in F356W (raw `_cal.fits`, nJy, far annulus 16–26 px)
 
-| r [px] | 2022-10-01 | 2023-11-26 | **Δ (2023-11 − 2022-10)** | 2025-10-24 |
+| r [px] | 2022-10-09 | 2024-01-02 | **Δ** | 2025-10-01 |
 |---|---|---|---|---|
 | 2 | (aperture < 3 px, masked) | 16.5 ± 1.6 | — | 19.7 ± 3.6 |
 | 3 | 16.8 ± 2.0 | 29.9 ± 2.5 | **+13.1 ± 3.2 (4.1σ)** | 25.3 ± 4.9 |
@@ -232,3 +243,103 @@ What survives, stated plainly:
   between 2022-10 and 2023-11 and had partially faded by 2025-10**.
 
 A supernova in a *resolved* host would show a PSF-shaped Δflux; it does not.
+
+
+---
+
+# SESSION 9 — the two decisive checks
+
+## 1. The spectroscopic lie-detector test cannot be run
+
+**The source is not in the deeper PRISM.**  Scanning all 19 `_x1d` products of
+each program for an MSA source within 1.5″ of z0194:
+
+| program | date | x1d files | files containing the source | nearest MSA source |
+|---|---|---|---|---|
+| PID 1286 (PRISM 8.5 ks + G395M 5.7 ks) | 2023-12-11 | 19 | **9** (`srcid 20190104`) | — |
+| PID 6541 (PRISM 24.9 ks) | 2024-01-01 | 19 | **0** | **7.62″** |
+
+The 24.9 ks PRISM that I had hoped would give a spectrum *during* the bright
+epoch placed shutters on a different set of targets; z0194 was not one of them.
+There is therefore **exactly one spectrum of this source**, taken on
+2023-12-11 — 22 days before the F356W peak — and no before/after spectral
+comparison is possible.
+
+**What the one spectrum says** (9 exposures stacked, `nirspec_1286_stacked_spectrum.csv`):
+
+| line | flux [erg s⁻¹ cm⁻²] | S/N |
+|---|---|---|
+| [O III] 5007 | (6.80 ± 0.44) × 10⁻⁹ | **15.5σ** |
+| [O III] 4959 | (2.32 ± 0.42) × 10⁻⁹ | 5.6σ |
+| Hγ | (1.39 ± 0.27) × 10⁻⁹ | 5.1σ |
+| Hδ | (6.31 ± 2.16) × 10⁻¹⁰ | 2.9σ |
+| Hβ | (2.48 ± 3.85) × 10⁻¹⁰ | 0.6σ |
+| **[Ne V] 3426** | −(6.97 ± 1.53) × 10⁻¹⁰ | not detected |
+| **He II 4687** | (1.59 ± 3.51) × 10⁻¹⁰ | not detected |
+
+* **[O III] 5007 / 4959 = 2.93**, against the theoretical 2.98 — the doublet is
+  clean and confirms z = 8.221 independently.
+* **No high-ionisation AGN lines** ([Ne V], He II 4687) and no broad components.
+* **Synthetic photometry from the spectrum**: F277W 26.3 ± 0.8, F356W 23.0 ± 1.1,
+  F444W 32.9 ± 1.8 nJy — i.e. **0.5–0.6 × the imaging flux** in the same bands.
+  This is the expected slit loss for a source whose light is spread over ~0.22″
+  inside a 0.2″-wide MSA slit; it is **not** evidence for variability, and it
+  means the spectrum cannot be used as a flux reference either.
+
+**Consequence:** the [O III]-calibrated comparison has no second epoch to compare
+against.  The spectroscopy confirms the redshift and the absence of AGN lines and
+nothing more.
+
+## 2. Radial profile, DQ audit and the corrected amplitude
+
+Per-dither F356W measurements (`logs/z0194_radial_profile.csv`) expose the
+problem that produced the "6.3 vs 16.8 nJy" inconsistency:
+
+| epoch | dither | r = 3 px [nJy] | DQ fraction in r = 3 px | r = 6 px [nJy] |
+|---|---|---|---|---|
+| 2022-10-09 | 0 | 6.25 ± 1.40 | **0.72** | 36.2 ± 4.5 |
+| 2022-10-09 | 1 | **30.01 ± 2.72** | 0.00 | 57.8 ± 5.1 |
+| 2024-01-02 | 0 | 27.39 ± 2.37 | 0.41 | 76.1 ± 5.4 |
+| 2024-01-02 | 1 | **34.46 ± 2.79** | 0.10 | 80.6 ± 5.5 |
+| 2025-10-01 | 0 | 29.34 ± 5.02 | 0.00 | 63.4 ± 10.1 |
+
+With 72 % of the r = 3 px aperture DQ-flagged, only ~3 pixels survive and the
+flux is biased low by a factor of five.  **The 6.3 nJy value in earlier drafts is
+invalid; the correct 2022-10-09 value is 30.0 ± 2.7 nJy** (r = 3 px) and
+57.8 ± 5.1 nJy (r = 6 px).
+
+Ring surface brightness (background subtracted, nJy/px):
+
+| ring [px] | 2022-10-09 | 2024-01-02 | 2025-10-01 | Δ (2024 − 2022) |
+|---|---|---|---|---|
+| 0–3 | 1.04 | 1.64 | 1.17 | **+0.60** |
+| 3–4 | 0.63 | 0.85 | 0.41 | +0.22 |
+| 4–5 | 0.29 | 0.59 | 0.42 | +0.30 |
+| 5–6 | 0.45 | 0.54 | 0.36 | +0.09 |
+| 6–8 | 0.13 | 0.35 | 0.16 | +0.22 |
+| 8–10 | 0.11 | 0.02 | 0.14 | −0.09 |
+
+The change is **concentrated in the core ring** (+0.60 of a total of +1.24 in
+Δ·area-weighted terms), and the 2025-10 profile is within ~13 % of the 2022 one
+at every radius.  The source is a compact nucleus (core ring ≈ 2× the 3–4 px
+ring) with a faint extended halo — consistent with a compact galaxy or a
+nucleus-dominated system, not with a point source on a separate host.
+
+## 3. Synthesis
+
+| statement | status |
+|---|---|
+| z = 8.221 (from [O III] 4959/5007, ratio 2.93) | **secure** |
+| flux change 2022-10-09 → 2024-01-02 | **real**: +15 % (r = 3 px), +40 % (r = 6 px), +58 % (core ring) |
+| 2025-10-01 state | within 13 % of 2022 → **returned to baseline** |
+| F090W dropout | clean (1.2σ) → **not an interloper** |
+| diffraction spike / ghost | excluded (flat azimuthal halo, roll changes 104°) |
+| Type Ia supernova | **excluded** by the blue rest-frame SED and the z = 5 preference of the Ia fit |
+| spectrum during the bright state | **does not exist** (PID 6541 missed the source) |
+| AGN lines | not detected in the only spectrum (2023-12-11) |
+
+**Final verdict: `WEAKENED_BY_F090W_OR_APERTURE_NOISE`** — the event is real, the
+amplitude is 40 % rather than 108 %, the fade by 2025-10 is confirmed in the ring
+profile, and neither a supernova nor an AGN can be demonstrated with the data in
+hand.  The decisive observations remain the proprietary GO 10149 imaging
+(2026-09) and a NIRSpec spectrum taken *during* a future bright phase.

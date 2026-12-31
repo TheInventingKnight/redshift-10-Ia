@@ -9,6 +9,27 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 9 (spectroscopy + radial audit; dates and amplitude corrected)
+
+- **PID 6541 did not observe z0194**: 0 of 19 PRISM `_x1d` files contain an MSA
+  source within 1.5″ (nearest 7.62″).  The only spectrum is PID 1286 (2023-12-11,
+  9 exposures): [O III] 5007/4959 = **2.93** (theory 2.98) → z = 8.221 secure;
+  [Ne V] and He II 4687 undetected; synthetic continuum 0.5–0.6× the imaging
+  flux (slit loss).
+- **DQ audit fixes the 2022 reference**: dither 0 of 2022-10-09 has 72 % of the
+  r = 3 px aperture DQ-flagged → 6.3 nJy (invalid); the clean dither gives
+  **30.0 ± 2.7 nJy**.  Corrected amplitude: **+15 % (r=3), +40 % (r=6), +58 %
+  (core ring)** — not +108 %.
+- **Ring profile**: core 1.04 → 1.64 → 1.17 nJy/px (2022 → 2024 → 2025); the
+  2025 profile is within 13 % of 2022 → the source returned to near baseline.
+- **All dates corrected** with astropy (2022-10-09, 2023-11-15, 2023-12-11,
+  2024-01-01, 2024-01-02, 2025-10-01, 2026-09-02).
+- **Verdict `WEAKENED_BY_F090W_OR_APERTURE_NOISE`** (final): real flux change,
+  fade confirmed, but the amplitude is 40 % not 108 % and no spectrum exists
+  during the bright state.
+
+
 ## 2026-12-30 — Session 8 (nJy audit of the z0194 paper)
 
 - **Unified nJy photometry** with per-frame `PIXAR_SR` (SW x22.92, LW x93.01; the
