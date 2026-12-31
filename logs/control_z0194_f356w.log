@@ -1,0 +1,117 @@
+nohup: ignoring input
+[quiet2022] obsid 224908640: 12 cal files (1416 MB)
+   12 downloaded
+[bright2023] obsid 200061690: 12 cal files (1416 MB)
+   12 downloaded
+/workspace/project/redshift-10-Ia/scripts/71_z0194_control_test.py:176: RuntimeWarning: All-NaN slice encountered
+  stacks[lab] = (np.nanmedian(np.array(arrs), axis=0), hdr0)
+[quiet2022] stacked 12 dithers, shape (2048, 2048)
+[bright2023] stacked 12 dithers, shape (2048, 2048)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.578596 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.919374 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236156654.702 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+detected 9 candidate control sources in a 20" box
+9 control sources kept (peak 0.11-0.18 MJy/sr)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.578596 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.919374 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236156654.702 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.608622 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.931105 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236178747.474 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.638940 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.942940 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236201126.396 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.118371 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.128798 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236564560.303 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.118370 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.128797 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236564558.975 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148771 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140501 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588206.236 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148769 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140500 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588204.904 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179175 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611927.262 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179173 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611925.925 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.854709 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845964 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693291248.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276779.429 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276780.333 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262436.189 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262437.080 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.024 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.916 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861255 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233532.799 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861254 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233533.694 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862882 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219121.884 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862881 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219122.780 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+
+wrote validation/z0194_controls_F356W.csv
+
+  name     quiet    bright     ratio     delta  quiet_scatter  bright_scatter  quiet_dq  bright_dq
+ctrl00  8.843360 15.100752  1.707581  6.257391       2.811579        1.279331  0.132184   0.068966
+ctrl03  7.964813  7.784632  0.977378 -0.180181       1.177014        1.091752  0.126437   0.109195
+ctrl04  1.774573  1.105503  0.622968 -0.669070       0.789409        0.253716  0.114943   0.109195
+ctrl07  0.253387  0.306024  1.207734  0.052637       0.208462        0.144341  0.057471   0.137931
+ z0194  0.232207  0.349990  1.507229  0.117782       0.090955        0.045537  0.189655   0.097701
+ctrl08  0.015920  0.010329  0.648831 -0.005591       0.038124        0.014670  0.149425   0.224138
+ctrl06  0.009982  0.011917  1.193871  0.001935       0.034183        0.031963  0.183908   0.103448
+ctrl05  0.007746 -0.046825 -6.045242 -0.054571       0.028274        0.041615  0.160920   0.114943
+ctrl01  0.006182 -0.007083 -1.145667 -0.013265       0.019215        0.032144  0.097701   0.109195
+ctrl02 -0.003031 -0.029965  9.885167 -0.026934       0.016784        0.031113  0.051724   0.109195
+
+=== CONTROL-TEST VERDICT ===
+  filter: F356W
+  n_controls: 9
+  quiet_epoch: 224908640
+  bright_epoch: 200061690
+  target_quiet: 0.23220745660364628
+  target_bright: 0.34998989167312783
+  target_ratio: 1.5072293404880783
+  target_delta: 0.11778243506948155
+  ctrl_ratio_median: 0.9773779201735552
+  ctrl_ratio_std: 3.859081639308109
+  ctrl_ratio_min: -6.045241563197296
+  ctrl_ratio_max: 9.885167320052599
+  ctrl_delta_median: -0.01326456976433595
+  ctrl_delta_std: 2.012371988795695
+  ctrl_quiet_scatter_median: 0.038124239398929456
+  ctrl_bright_scatter_median: 0.04161542059252809
+  target_quiet_scatter: 0.0909545228951351
+  target_bright_scatter: 0.04553713863649972
+  target_dq_quiet: 0.18965517241379312
+  target_dq_bright: 0.09770114942528735
+  ctrl_dq_quiet_median: 0.1264367816091954
+  ctrl_dq_bright_median: 0.10919540229885057
+  z_ratio: 0.13729987334746296
+  z_delta: 0.06512066633974699
+  n_ctrl_ratio_ge_target: 2
+  n_ctrl_delta_ge_target: 1

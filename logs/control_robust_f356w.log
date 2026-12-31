@@ -1,0 +1,88 @@
+nohup: ignoring input
+[quiet2022] 12 files
+[bright2023] 12 files
+/workspace/project/redshift-10-Ia/scripts/72_z0194_control_robust.py:96: RuntimeWarning: All-NaN slice encountered
+  stacks[lab] = np.nanmedian(np.array(arrs), axis=0)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179173 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611925.925 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+5 control sources in 30.0" box
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.578596 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.919374 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236156654.702 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.608622 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.931105 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236178747.474 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.638940 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.942940 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236201126.396 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.118371 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.128798 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236564560.303 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.118370 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.128797 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236564558.975 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148771 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140501 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588206.236 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.148769 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.140500 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236588204.904 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179175 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611927.262 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179173 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611925.925 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.854709 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845964 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693291248.157 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276779.429 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.856355 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845920 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693276780.333 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262436.189 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.857983 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845877 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693262437.080 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.024 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.859627 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845835 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693247921.916 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861255 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233532.799 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.861254 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845796 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693233533.694 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862882 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219121.884 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    95.862881 from OBSGEO-[XYZ].
+Set OBSGEO-B to     8.845758 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1693219122.780 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+/workspace/project/redshift-10-Ia/scripts/72_z0194_control_robust.py:129: RuntimeWarning: Mean of empty slice
+  vals[lab] = np.nanmean(np.array(per), axis=0)
+/home/openhands/.local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1996: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+
+r_ap=3px dq=True: target 0.231->0.365 (ratio 1.581); controls n=0 ratio nan±nan [nan,nan] -> z_ratio=nan, frac>=target=nan
+
+r_ap=3px dq=False: target 0.300->0.404 (ratio 1.345); controls n=0 ratio nan±nan [nan,nan] -> z_ratio=nan, frac>=target=nan
+
+r_ap=6px dq=True: target 0.479->0.859 (ratio 1.795); controls n=0 ratio nan±nan [nan,nan] -> z_ratio=nan, frac>=target=nan
+
+r_ap=6px dq=False: target 0.599->0.921 (ratio 1.538); controls n=0 ratio nan±nan [nan,nan] -> z_ratio=nan, frac>=target=nan
+
+r_ap=9px dq=True: target 0.634->1.181 (ratio 1.863); controls n=0 ratio nan±nan [nan,nan] -> z_ratio=nan, frac>=target=nan
+
+r_ap=9px dq=False: target 0.778->1.287 (ratio 1.654); controls n=0 ratio nan±nan [nan,nan] -> z_ratio=nan, frac>=target=nan
+
+wrote validation/z0194_control_robust_F356W.csv

@@ -4,6 +4,34 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 4 (hostile audit of z0194)
+
+### Done
+- **Same-detector control test** (NRCALONG, identical apertures/annuli/epochs):
+  constant field sources are stable to 1–3 %; z0194 rose **35–86 %**
+  (z = 4.8–50 depending on aperture; 7.7σ per-dither at 6 px unmasked).
+- **Background/halo test**: the sky pedestal differs uniformly by −0.0061 MJy/sr
+  at all radii (5–60 px) and is subtracted; the host ratio is
+  background-independent (1.507 / 1.501 / 1.491 for three annuli).
+- **DQ/calibration/chip-position**: `PIXAR_SR`/`PHOTMJSR` identical; DQ masking
+  changes the ratio only 1.58→1.35; the target moves 450 px on the detector but
+  the controls move too and stay constant.
+- **Imaging**: quiet/bright/difference PNGs for F277W/F356W/F444W; excess centroid
+  39 mas (F444W) from the nucleus.
+- **NIRSpec**: z = 8.221 (grade 3) from the [O III] doublet; **no [O V]/[Ne V]/He II
+  AGN lines**, no broad components → no spectroscopic AGN evidence.
+- **Verdict: `REAL_Z8.2_TRANSIENT_CANDIDATE`** (SN ~1.54 mag below peak, or a
+  nuclear flare; spectroscopy during a bright phase would settle it).
+- **z = 3–8 5.6σ hit** (`z0502`): single-epoch 30 % jump with 2× dither scatter and
+  one dither 60 % high → not confirmed; `z0666` is a subtraction residual.
+
+### Open
+- z0194 has no 2024–2026 coverage at its position, so the event duration is
+  bracketed only by 2022-10 → 2023-11.
+- SIMBAD/NED/SkyBoT are unreachable from the sandbox (403), so the literature
+  exclusion rests on the JADES transient catalogue and the AGN-line test.
+
 ## 2026-12-30 — Session 3 (all blind peaks tested, raw-dither forensics)
 
 ### Done

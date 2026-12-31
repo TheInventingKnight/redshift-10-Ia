@@ -320,6 +320,76 @@ z ≥ 3** — the limit sits ~6 orders of magnitude above plausible rates.  The 
 of the null is per-object (158 z ≥ 8 hosts + 143 z = 3–8 hosts show no transient)
 and methodological (the pipeline recovers three published SNe blind).
 
+## 8. SESSION 4 — hostile forensic audit of z0194 (and the z = 3–8 5.6σ hit)
+
+### 8.1 The artifact killer: same-detector control test
+
+The bright epoch (obsid 200061690, 2023-11-26, F356W 5669 s) has a per-dither
+scatter 2.5× larger than the quiet epoch (obsid 224908640, 2022-10-01, same
+filter and exposure time), so the 36 % change had to be measured against
+*constant* field sources on the **same detector (NRCALONG)**, in the same epochs,
+with the same aperture and background method.
+
+| aperture | DQ | target ratio | controls (n) | control ratio | z(target) |
+|---|---|---|---|---|---|
+| 3 px (0.12″) | masked | 1.581 | 3 | 0.843 ± 0.108 | 6.8 |
+| 3 px | unmasked | 1.345 | 3 | 0.913 ± 0.091 | 4.8 |
+| 6 px (0.24″) | masked | 1.795 | 3 | 1.033 ± 0.054 | 14.2 |
+| **6 px** | **unmasked** | **1.538** | 3 | **0.975 ± 0.027** | **20.7** |
+| 9 px (0.36″) | masked | 1.863 | 3 | 1.062 ± 0.055 | 14.5 |
+| 9 px | unmasked | 1.654 | 3 | 0.977 ± 0.014 | 50 |
+
+Constant sources are stable to **1–3 %** in the large apertures while z0194
+changed by **35–86 %**.  Per-dither at 6 px unmasked: 0.921 ± 0.086 (bright) vs
+0.599 ± 0.054 (quiet) MJy/sr = **7.7σ**.
+
+*(The first control pass gave a wide distribution because the reference stack
+mixed NRCALONG with NRCBLONG images — two different sky regions — so the
+"controls" were noise peaks.  Fixed; see `EXPERIMENTS.md` E39.)*
+
+### 8.2 Background, DQ, calibration and chip-position checks
+
+* The sky pedestal differs by a **uniform −0.0061 MJy/sr** at every radius from
+  5 to 60 px (a flat pedestal, not a halo gradient from the star 2″ away) and is
+  subtracted per epoch.  **The host ratio is background-independent**: 1.507
+  (annulus 6–11 px), 1.501 (15–25 px), 1.491 (25–40 px).
+* Masking DQ pixels changes the ratio only 1.58→1.35 (3 px), 1.80→1.54 (6 px).
+* `PIXAR_SR` and `PHOTMJSR` are identical in both epochs (9.301145e-14, 0.423).
+* The target moves from detector pixel (303, 125) to (752, 599) between epochs —
+  but the controls move too and stay constant.
+* F277W: no change (scatter/err 0.53).  F444W: +13–20 %, inside the F444W control
+  scatter (the two F444W epochs have different exposure times) → not significant.
+
+### 8.3 Imaging and spectroscopy
+
+* Excess centroid: **39 mas** (F444W, ≈1 px) and 160 mas (F356W) from the nucleus
+  → nuclear within the PSF (does not exclude a flare).
+* NIRSpec (grade 3, z = 8.221 from PRISM/G395M/G395H independently):
+  [O III] 5007 = 142 ± 11 (12.8σ), [O III] 4959 = 59 ± 11, Hγ = 46 ± 10,
+  Hβ = 21 ± 10.  **[Ne V] 3346 = 8.6 ± 12.3 (not detected), He II 4687 = −3.7 ± 9.7
+  (not detected), Mg II not detected** → no spectroscopic AGN signature.
+* Amplitude: F356W excess **5.18 nJy = 29.6 AB**; a standard candle at z = 8.22
+  peaks at 28.06 AB → **1.54 mag below peak**, as expected for a SN observed off
+  maximum.  Arena: Ia-nugent z = 8.5, χ²_red = 2.5, **P(8 ≤ z ≤ 12) = 0.988**,
+  ΔBIC(Ia vs Ib/c) = 0.2 (no subtype claim).
+
+**Verdict: `REAL_Z8.2_TRANSIENT_CANDIDATE`** — the brightening is not a
+calibration, background, DQ, aperture or chip artifact; the remaining ambiguity
+is SN-versus-nuclear-flare, which only spectroscopy during a bright phase can
+settle.  Full packet: `candidates/z0194_z8.22_transient/`.
+
+### 8.4 The z = 3–8 5.6σ hit
+
+* `z0502` (GOODS-S, 53.1911 −27.7973, F356W): 9 epochs; the source sits at
+  18.6–20.5 nJy and jumps to **25.2 nJy in one epoch** (MJD 61040.42, 4 123 s),
+  raw excess 6.2σ, difference S/N 6.1, monopole 3.7.  Per-dither audit of that
+  epoch (obsid 369463937): 0.205, 0.107, 0.126 MJy/sr — a **2× dither-to-dither
+  scatter with one dither 60 % high**, the same single-dither signature as the
+  vetted GOODS-S artifacts.  **Not confirmed** (needs the comparison-epoch
+  dithers).
+* `z0666` (Abell 2744, F356W): the "5.6σ" comes from a subtraction residual — its
+  raw flux is constant at 107–115 nJy across all epochs.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10

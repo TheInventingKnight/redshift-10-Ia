@@ -1,0 +1,21 @@
+nohup: ignoring input
+[quiet2022] 6 files
+[bright2023] 6 files
+/workspace/project/redshift-10-Ia/scripts/72_z0194_control_robust.py:101: RuntimeWarning: All-NaN slice encountered
+  stacks[lab] = np.nanmedian(np.array(arrs), axis=0)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    11.179175 from OBSGEO-[XYZ].
+Set OBSGEO-B to    23.152195 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236611927.262 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+WARNING: Input data contains invalid values (NaNs or infs), which were automatically clipped. [astropy.stats.sigma_clipping]
+5 control sources in 60.0" box
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    10.578596 from OBSGEO-[XYZ].
+Set OBSGEO-B to    22.919374 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1236156654.702 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+Traceback (most recent call last):
+  File "/workspace/project/redshift-10-Ia/scripts/72_z0194_control_robust.py", line 206, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/project/redshift-10-Ia/scripts/72_z0194_control_robust.py", line 136, in main
+    _xi, _yi = int(round(_px)), int(round(_py))
+                   ~~~~~^^^^^
+TypeError: type numpy.ndarray doesn't define __round__ method

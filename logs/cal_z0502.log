@@ -1,0 +1,31 @@
+nohup: ignoring input
+[flash61040] obsid 369463937: 6 cal files (705 MB)
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    86.757861 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.706947 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1690771159.418 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw08060005001_03103_00001_nrcalong_cal.fits flux=+0.2052 +/- 0.0247 peak=0.126
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    86.757861 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.706947 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1690771159.984 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw08060005001_03103_00001_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    86.761243 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.709188 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1690758217.085 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw08060005001_03103_00002_nrcalong_cal.fits flux=+0.1066 +/- 0.0253 peak=0.123
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    86.761243 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.709188 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1690758217.654 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw08060005001_03103_00002_nrcblong_cal.fits: no coverage
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    86.764630 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.711431 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1690745174.653 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw08060005001_03103_00003_nrcalong_cal.fits flux=+0.1257 +/- 0.0238 peak=0.128
+WARNING: FITSFixedWarning: 'obsfix' made the change 'Set OBSGEO-L to    86.764630 from OBSGEO-[XYZ].
+Set OBSGEO-B to    11.711431 from OBSGEO-[XYZ].
+Set OBSGEO-H to 1690745174.653 from OBSGEO-[XYZ]'. [astropy.wcs.wcs]
+   jw08060005001_03103_00003_nrcblong_cal.fits: no coverage
+
+wrote validation/cal_audit_z0502.csv
+            n      flux   scatter       err      peak
+epoch                                                
+flash61040  3  0.145832  0.052311  0.024715  0.125964
