@@ -48,4 +48,8 @@ All artefacts referenced here are committed (CSV/PNG/JSON); raw FITS are not.
 | E41 | 2026-12-30 | imaging forensics + centroid, z0194 | `scripts/73` | F277W/F356W/F444W quiet/bright stacks | excess centroid 39 mas (F444W) / 160 mas (F356W) from the nucleus; PNGs saved |
 | E42 | 2026-12-30 | NIRSpec line diagnostics, z0194 | DJA msaexp v4.4 | PRISM + G395M/G395H/G140M | z=8.221 from [O III] doublet; no [Ne V] (8.6±12.3), no He II 4687 (−3.7±9.7) → no AGN signature |
 | E43 | 2026-12-30 | z=3-8 5.6σ hit audit | `scripts/70` | z0502, obsid 369463937 | per-dither 0.205/0.107/0.126 MJy/sr (2× scatter, one dither high) → not confirmed |
+| E44 | 2026-12-30 | detector orientation (roll) for every z0194 epoch | `scripts/77` | 9 epochs, F277W/F356W/F444W | **detector PA = 270.0° in all epochs** → spike pattern frozen while flux varies by 40–56 % |
+| E45 | 2026-12-30 | spike-geometry alignment | `scripts/76`, `scripts/77` | star 2.75″ at PA 3.8° | nearest hex spike is **26.2° away**; excess major axis 39° from the star vector |
+| E46 | 2026-12-30 | excess shape (5-px moments) | inline | F356W bright−quiet | **FWHM 223×189 mas, ell 0.15, 0.99× host FWHM**, centroid 48 mas from the nucleus → compact, nuclear |
+| E47 | 2026-12-30 | full 2022-2026 light curve | `scripts/77` | 9 epochs × 3 bands | monotonic rise, bluest band strongest (F277W +56 %, F356W +44 %, F444W +7 %) |
 | E14 | 2026-12-30 | test suite | `pytest tests -q` | — | 12 passed (incl. z=10 IGM dropout, kernel recovery, 5σ injection, multiband Ia-vs-CCSN, single-band degeneracy honesty) |

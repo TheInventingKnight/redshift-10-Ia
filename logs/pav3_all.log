@@ -1,0 +1,11 @@
+nohup: ignoring input
+WARNING: InputWarning: Coordinate string is being interpreted as an ICRS coordinate provided in degrees. [astroquery.utils.commons]
+297 JWST observations within 14" of z0194
+   59832.19 OPAQUE                 NIRSPEC        PA_V3=None
+   59860.88 F410M                  NIRCAM/IMAGE   PA_V3=308.0643524170083
+   59860.88 F090W                  NIRCAM/IMAGE   PA_V3=308.0646045529926
+   59860.92 F150W                  NIRCAM/IMAGE   PA_V3=308.0642562131914
+   59860.92 F356W                  NIRCAM/IMAGE   PA_V3=308.0642562131914
+   59860.97 F277W                  NIRCAM/IMAGE   PA_V3=308.06419011142395
+   59860.97 F200W                  NIRCAM/IMAGE   PA_V3=308.06474929657173
+   59861.01 F115W                  NIRCAM/IMAGE   PA_V3=308.0647726273729

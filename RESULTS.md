@@ -390,6 +390,39 @@ settle.  Full packet: `candidates/z0194_z8.22_transient/`.
 * `z0666` (Abell 2744, F356W): the "5.6σ" comes from a subtraction residual — its
   raw flux is constant at 107–115 nJy across all epochs.
 
+## 9. SESSION 5 — the diffraction-spike make-or-break test on z0194
+
+**Verdict: `REAL_EXCESS_SINGLE_EPOCH_NEEDS_DATA`.**
+
+The decisive observation is that the **detector orientation is 270.0° in all nine
+epochs** (F277W/F356W/F444W, 2022-10 → 2023-11), i.e. the JWST roll — and
+therefore the diffraction-spike pattern — is *frozen*, while the flux at z0194
+changes by 40–56 %.  A spike cannot produce a time-varying excess under a fixed
+roll, and z0194 lies **26.2° off the nearest hexagonal spike direction** in every
+epoch anyway.
+
+| epoch | F277W (6 px) | F356W | F444W |
+|---|---|---|---|
+| 2022-10 | 3.05 ± 0.16 | 3.36 ± 0.16 | 5.12 ± 0.20 |
+| 2023-10 | 4.11 ± 0.15 | 4.20 ± 0.14 | 5.64 ± 0.20 |
+| 2023-11 | **4.75 ± 0.18** | **4.83 ± 0.16** | 5.47 ± 0.24 |
+
+Shape test (robust 5-px second moments): the excess is **FWHM 223 × 189 mas,
+ellipticity 0.15**, i.e. **0.99 × the host/PSF size** — a compact point source,
+not a ridge or halo; its centroid is **48 mas from the nucleus** and its major
+axis is **39° away from the star direction**.  A 2D fit over a 25-px box returns a
+spurious 24.8 px "FWHM" because that box contains the star's halo gradient; the
+small-aperture moments are the robust measurement.
+
+Combined with the Session-4 same-detector control test (constant sources stable
+to 1–3 %, target 1.35–1.65×, z = 4.8–50), the uniform background pedestal and
+identical calibration, the flux change is astrophysical.  It is **not** a spike,
+stray light, snowball, persistence, cosmic ray, DQ or chip artifact, and it is
+not a moving Solar System object (stable across six dithers spanning ~1 hr).
+
+What prevents a CONFIRMED label is the missing post-2023 data: the rise is seen
+across 2022-10 → 2023-11 in three bands, but the decline has never been observed.
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10

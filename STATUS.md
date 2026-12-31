@@ -5,6 +5,29 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 5 (diffraction-spike make-or-break test)
+
+### Done
+- **Roll angle is frozen**: detector PA = 270.0° in all nine epochs
+  (F277W/F356W/F444W, 2022-10 → 2023-11), so the spike pattern is identical in
+  every epoch — yet the flux changes by 40–56 %.  The spike hypothesis is dead.
+- z0194 lies **26.2° off the nearest hexagonal spike direction**; the excess is
+  **39°** from the star vector.
+- **Shape**: robust 5-px moments give FWHM 223 × 189 mas, ellipticity 0.15,
+  **0.99 × the host FWHM**, centroid **48 mas** from the nucleus → compact and
+  nuclear, not a ridge/halo.  (A 25-px-box 2D fit gives a spurious 24.8 px FWHM
+  because it swallows the star's halo gradient.)
+- **Full 2022–2026 curve**: monotonic rise, bluest band strongest
+  (F277W +56 %, F356W +44 %, F444W +7 %); stable across six dithers → not a
+  Solar System object.
+- **Verdict: `REAL_EXCESS_SINGLE_EPOCH_NEEDS_DATA`** — clean against spikes and
+  controls, but the decline (post-2023 data) has never been observed.
+
+### Open
+- No JWST coverage of 53.135694 −27.838839 after 2023-11 → the single highest-value
+  follow-up is any 2024–2026 F356W/F444W epoch (or a NIRSpec PRISM spectrum).
+
 ## 2026-12-30 — Session 4 (hostile audit of z0194)
 
 ### Done

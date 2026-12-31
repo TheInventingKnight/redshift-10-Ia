@@ -1,0 +1,12 @@
+{
+  "excess_sigma_major": 2.3693276291379326,
+  "excess_sigma_minor": 2.0088193078812484,
+  "excess_fwhm_major_px": 5.579292701094004,
+  "excess_fwhm_minor_px": 4.730367706198764,
+  "excess_ell": 0.15215638260541167,
+  "excess_pa_deg": 144.81917161916218,
+  "host_fwhm_major_px": 5.613286352494528,
+  "host_fwhm_minor_px": 5.217737350164121,
+  "star_to_host_pa_deg": 3.76,
+  "pa_diff_deg": 38.940828380837814
+}
