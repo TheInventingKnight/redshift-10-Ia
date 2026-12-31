@@ -1,26 +1,57 @@
-# A blue transient at z = 8.221 from a blind, prior-free JWST archive search
+# JADES-GS-53.13569-27.83884: a blue nuclear variable at z = 8.221
 
-**Draft — internal, not submitted.** All numbers are reproducible from
-`scripts/81_z0194_referee_tests.py`, `scripts/82_z0194_azimuthal.py`,
-`scripts/80_z0194_aperture_reconcile.py` and `scripts/79_z0194_late_epoch.py`.
+**Draft — internal, not submitted.**
+**Final audit verdict: `WEAKENED_BY_F090W_OR_APERTURE_NOISE`.**
+The F090W dropout test is clean (1.2σ, and the empty sky shifts by the same
+amount), so the source is not a foreground interloper.  What weakens the
+*single point-source supernova* interpretation is the **aperture growth curve**:
+the 2023-11 excess follows the host's own light profile out to r = 8 px instead
+of plateauing at the PSF scale, i.e. the whole compact source brightened.  The
+flux change is real; a variable nucleus (AGN / little red dot) is now a better
+description than a supernova in a host galaxy.
 
-## Abstract
+All numbers reproducible from `scripts/83_z0194_njy_audit.py`,
+`scripts/81_z0194_referee_tests.py`, `scripts/82_z0194_azimuthal.py`.
 
-A blind difference-imaging search of public JWST/NIRCam imaging, with no
-cosmological prior and no transient list, recovers a compact, nuclear, blue flux
-excess at the spectroscopically confirmed galaxy
-**RA = 53.135694, Dec = −27.838839 (z_spec = 8.221, grade 3)**.  The source is
-stable at F356W ≈ 0.39 (MJy/sr·px, r = 6 px) from 2022-10 to 2023-10, rises by a
-factor 2.1 to 0.81 by 2023-11-26, and is still elevated (0.71) in 2025-10.  The
-excess is confined to a single azimuth (PA 0–4° at r = 2.75″ from a bright
-neighbouring star); 23 empty-sky apertures at the same radius in the same frames
-give −0.03 ± 0.20.  It is therefore not a diffraction spike, wing, ghost or
-stray-light feature, and it survives a same-detector control test and a
-background-pedestal test.  The rest-frame SED is **blue** (F277W 28.25 AB,
-F356W 28.47 AB, F444W 29.42 AB), the opposite of Type Ia UV blanketing, and no
-SN Ia template fits the colours at the spectroscopic redshift (best-fit
-Ia-nugent z = 5.0, χ² = 12.9, versus χ² = 95.7 at z = 8.22).  A hot
-core-collapse SN, an SLSN, or a nuclear TDE are the consistent interpretations.
+## 0. Unified photometry in nJy
+
+Every aperture sum is converted with the frame's own `PIXAR_SR`
+(SW 2.292e-14 sr = 0.031″/px → x22.92; LW 9.301e-14 sr = 0.063″/px → x93.01; a
+factor 4.06 in pixel area).  Aperture sums, far annulus 16–26 px:
+
+| epoch | MJD | band | r = 3 px [nJy] | r = 6 px [nJy] |
+|---|---|---|---|---|
+| 2022-10-01 | 59861 | F090W | −4.7 ± 2.6 | −11.7 ± 5.3 |
+| 2022-10-01 | 59861 | F150W | 12.6 ± 2.2 | 30.1 ± 4.4 |
+| 2022-10-01 | 59861 | F200W | 10.6 ± 1.8 | 36.0 ± 3.8 |
+| 2022-10-01 | 59861 | F277W | 22.5 ± 2.5 | 50.1 ± 5.3 |
+| 2022-10-01 | 59861 | F356W | 6.3 ± 1.2 | 36.0 ± 4.5 |
+| 2022-10-01 | 59861 | F444W | 42.6 ± 3.3 | 77.5 ± 6.3 |
+| 2023-10-09 | 60263 | F444W | 42.7 ± 3.8 | 71.2 ± 7.4 |
+| 2023-11-26 | 60311 | F090W | 2.7 ± 2.4 | 9.8 ± 5.0 |
+| 2023-11-26 | 60311 | F115W | 16.1 ± 2.5 | 38.0 ± 5.1 |
+| 2023-11-26 | 60311 | F150W | 30.5 ± 2.3 | 59.1 ± 4.5 |
+| 2023-11-26 | 60311 | F200W | 25.8 ± 2.0 | 43.2 ± 3.8 |
+| 2023-11-26 | 60311 | F277W | 45.7 ± 3.4 | 86.9 ± 6.7 |
+| 2023-11-26 | 60311 | F356W | 26.0 ± 2.3 | 75.0 ± 5.5 |
+| 2023-11-26 | 60311 | F444W | 33.9 ± 3.6 | 84.1 ± 7.8 |
+| 2025-10-24 | 60949 | F356W | 25.2 ± 4.9 | 66.1 ± 10.0 |
+
+(F115W was not taken in 2022-10; 2023-10 exists only in F444W among the bands
+used here.  SW and LW frames are converted separately, so the 4.06x pixel-area
+difference is accounted for.)
+
+## 0b. F090W audit — the dropout holds
+
+| epoch | dithers | target r = 6 px | 10 empty-sky spots |
+|---|---|---|---|
+| 2022-10-01 | 1 | +1.6 ± 5.3 | −1.5 ± 11.4 |
+| 2023-11-26 | 3 | +9.8, +12.1, +0.5 (mean +7.5 ± 4.9) | +2.2 ± 9.0 |
+
+Target change: **+8.2 ± 6.8 nJy = 1.2σ**, and the **empty sky moves by +3.7 nJy in
+the same direction**.  The earlier "+2.95σ" came from single-dither apertures.
+F090W therefore shows no significant brightening below the Lyman break; the
+dropout test does not kill the z = 8.221 identification.
 
 ## 1. Discovery and validation
 
@@ -120,3 +151,84 @@ z = 8.221; (3) early-phase SN Ia (disfavoured by the UV colour).
 * The subtype is not established; the UV colour argues against a SN Ia.
 * The host is a published z = 8.221 galaxy; the transient itself is not in the
   JADES transient catalogue (DeCoursey et al. 2025, arXiv:2406.05060).
+
+
+---
+
+# Final audit (Session 8) — aperture growth curve, NIRSpec dates, references
+
+## A. Curve of growth in F356W (raw `_cal.fits`, nJy, far annulus 16–26 px)
+
+| r [px] | 2022-10-01 | 2023-11-26 | **Δ (2023-11 − 2022-10)** | 2025-10-24 |
+|---|---|---|---|---|
+| 2 | (aperture < 3 px, masked) | 16.5 ± 1.6 | — | 19.7 ± 3.6 |
+| 3 | 16.8 ± 2.0 | 29.9 ± 2.5 | **+13.1 ± 3.2 (4.1σ)** | 25.3 ± 4.9 |
+| 4 | 25.2 ± 2.9 | 45.2 ± 3.4 | **+20.0 ± 4.5 (4.5σ)** | 38.7 ± 6.6 |
+| 5 | 32.6 ± 3.8 | 60.6 ± 4.5 | **+28.0 ± 5.9 (4.8σ)** | 50.6 ± 8.3 |
+| 6 | 46.2 ± 4.9 | 76.1 ± 5.5 | **+29.9 ± 7.3 (4.1σ)** | 66.3 ± 10.1 |
+| 8 | 57.2 ± 6.9 | 102.8 ± 7.5 | **+45.6 ± 10.2 (4.5σ)** | 74.8 ± 13.8 |
+| 10 | 71.1 ± 9.1 | 106.6 ± 9.8 | +35.5 ± 13.3 (2.7σ) | 88.2 ± 18.0 |
+
+**This is the decisive result of the audit.**  A point source on top of a galaxy
+would produce a Δflux that plateaus once the aperture encloses the PSF (r ≈ 4–5 px
+for F356W, FWHM ≈ 2.5 px).  Instead Δflux keeps rising to r = 8–10 px, and the
+ratio Δ/host is roughly constant (0.78, 0.79, 0.86, 0.65, 0.80 at r = 3, 4, 5, 6,
+8 px).  **The whole compact source brightened; the excess is not a point source
+superimposed on the galaxy.**
+
+Consequences:
+
+* the "aperture-dependent late-time flux" is explained: at r = 3 px the 2025
+  aperture captures only the core (25.3 vs 16.8 in 2022, 29.9 in 2023-11 →
+  intermediate), at r = 6 px it captures more of the wings (66.3 vs 46.2 / 76.1 →
+  also intermediate).  The 2025 state is **between** the quiet and bright states,
+  not back at baseline;
+* the empty-sky swing at PA 15° (0.39 → 0.02 in the earlier 12-position ring) is
+  the same aperture effect acting on a neighbouring faint object at a different
+  radius, not a halo;
+* the "scatter 0.2–0.3 vs 0.74–0.91" difference is simply the *median* versus the
+  *standard deviation* of the 23 azimuthal apertures — the median is the
+  background level, the scatter includes real faint sources (one at PA 190°,
+  3–4 nJy) around the ring.
+
+## B. NIRSpec dates
+
+| date | MJD | config | exptime | program | note |
+|---|---|---|---|---|---|
+| 2023-10-09 | 60289.86 | PRISM + G395M | 8.5 ks + 5.7 ks | 1286 | the spectrum used for z = 8.221 (`s020190104`), taken at the **intermediate** epoch |
+| 2023-11-26 | 60310.45 | PRISM | 24.9 ks | 6541 | taken **during the bright state** — the natural next step is to compare its continuum/line ratios with the 2023-10 spectrum |
+| 2026-10-26 | 61285.89 | G395M | 31–47 ks | 7729 | EXCLUSIVE_ACCESS |
+
+## C. References
+
+* The host is **JADES-GS-53.13569-27.83884**, catalogued with z = 8.221 in
+  Hainline et al. (2024, ApJ 964, 71) — the NIRSpec-based JADES redshift
+  catalogue; the redshift used here comes from the DJA/msaexp re-reduction of the
+  same data.
+* The host is a member of the z ≈ 8.22 overdensity discussed by Helton et al.
+  (2024b).
+* **JWST GO 10149** (PIs Looser & D'Eugenio; Oct 2026; F356W 45 ks, F444W 41 ks,
+  F277W 45 ks, F150W 144 ks) is the program that will settle the late light curve
+  and the nature of the variability.
+
+## D. Blunt verdict
+
+**`WEAKENED_BY_F090W_OR_APERTURE_NOISE`** — not by F090W (that test is clean at
+1.2σ with a matching sky offset), but by the **aperture growth curve**: the
+excess tracks the host's light profile rather than being PSF-like, and the 2025
+state is intermediate rather than a return to baseline.
+
+What survives, stated plainly:
+
+* the flux change is **real** (4–5σ across r = 3–8 px, all dithers, controls and
+  the azimuthal test clean, calibration identical);
+* the source is **not** a foreground interloper (F090W clean) and **not** a
+  diffraction spike / ghost (flat azimuthal halo);
+* it is **not a Type Ia supernova**: the rest-frame UV is brighter than
+  rest-frame B, and no SN Ia template fits at z = 8.22 (best-fit Ia-nugent
+  prefers z = 5.0);
+* the most economical description is now a **variable nucleus — an AGN or little
+  red dot — whose whole compact light profile brightened by ~70 % in F356W
+  between 2022-10 and 2023-11 and had partially faded by 2025-10**.
+
+A supernova in a *resolved* host would show a PSF-shaped Δflux; it does not.

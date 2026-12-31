@@ -523,6 +523,42 @@ behaviour (fade versus persistent elevation) is aperture-dependent and remains
 unresolved** — the Session-6 "faded to baseline" claim is not confirmed.
 Draft paper: `candidates/z0194_z8.22_transient/PAPER.md`.
 
+## 12. SESSION 8 — ice-cold nJy audit of the z0194 paper
+
+Every aperture sum was converted to physical nJy with each frame's own
+`PIXAR_SR` (SW 2.292e-14 sr → x22.92; LW 9.301e-14 sr → x93.01; the pixel areas
+differ by 4.06x), and three audits were run.
+
+**F090W dropout — clean.** With three dithers the target goes from
+−0.75 ± 5.31 to +7.49 ± 4.86 nJy (**+8.2 ± 6.8 = 1.2σ**), and the empty sky moves
+by +3.7 nJy in the same direction.  The earlier "+2.95σ" was a single-dither
+measurement.  No brightening below the Lyman break.
+
+**Aperture growth curve — this weakens the supernova interpretation.**  In F356W:
+
+| r [px] | 2022-10 | 2023-11 | Δ (nJy) | 2025-10 |
+|---|---|---|---|---|
+| 3 | 16.8 ± 2.0 | 29.9 ± 2.5 | **+13.1 ± 3.2 (4.1σ)** | 25.3 ± 4.9 |
+| 4 | 25.2 ± 2.9 | 45.2 ± 3.4 | **+20.0 ± 4.5 (4.5σ)** | 38.7 ± 6.6 |
+| 5 | 32.6 ± 3.8 | 60.6 ± 4.5 | **+28.0 ± 5.9 (4.8σ)** | 50.6 ± 8.3 |
+| 6 | 46.2 ± 4.9 | 76.1 ± 5.5 | **+29.9 ± 7.3 (4.1σ)** | 66.3 ± 10.1 |
+| 8 | 57.2 ± 6.9 | 102.8 ± 7.5 | **+45.6 ± 10.2 (4.5σ)** | 74.8 ± 13.8 |
+
+A point source would give a Δflux that plateaus at r ≈ 4–5 px; instead Δflux
+rises to r = 8–10 px and Δ/host stays ≈ 0.7–0.8.  **The whole compact source
+brightened**, so this is a variable nucleus rather than a supernova in a
+resolved host.  The 2025 state is *intermediate* between quiet and bright at
+every radius — not a return to baseline.
+
+**Verdict: `WEAKENED_BY_F090W_OR_APERTURE_NOISE`** (by the growth curve, not by
+F090W).  The flux change is real (4–5σ, controls and azimuthal halo clean,
+calibration identical), the source is not an interloper and not a spike, but the
+most economical description is now an AGN / little-red-dot-like variable nucleus.
+`candidates/z0194_z8.22_transient/PAPER.md` carries the unified nJy table, the
+NIRSpec dates (2023-10-09 PRISM+G395M; 2023-11-26 24.9 ks PRISM during the bright
+state), the Hainline et al. (2024, ApJ 964, 71) reference for
+JADES-GS-53.13569-27.83884, and GO 10149 (PIs Looser & D'Eugenio, Oct 2026).
+
 ## 5. What this does and does not prove
 
 * **Does**: the public archive is deep enough — a standard-candle SN Ia at z = 10

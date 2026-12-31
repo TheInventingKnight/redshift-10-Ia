@@ -8,6 +8,25 @@ _Living status log. Newest entries first._
 
 
 
+
+## 2026-12-30 — Session 8 (nJy audit of the z0194 paper)
+
+- **Unified nJy photometry** with per-frame `PIXAR_SR` (SW x22.92, LW x93.01; the
+  pixel areas differ by 4.06x) for F090W/F115W/F150W/F200W/F277W/F356W/F444W
+  across 2022-10, 2023-10, 2023-11 and 2025-10 (`validation/z0194_njy_audit_table.csv`).
+- **F090W audit clean**: −0.75 ± 5.31 → +7.49 ± 4.86 nJy (**1.2σ**) with the empty
+  sky moving +3.7 nJy the same way; the earlier "+2.95σ" was single-dither.
+- **Aperture growth curve (decisive)**: Δflux rises from +13.1 nJy at r = 3 px to
+  +45.6 nJy at r = 8 px with Δ/host ≈ 0.7–0.8 — the *whole* compact source
+  brightened, not a point source on top of a galaxy.  The 2025 state is
+  intermediate at every radius.
+- **Verdict downgraded to `WEAKENED_BY_F090W_OR_APERTURE_NOISE`** (by the growth
+  curve): the flux change is real and not an interloper/spike, but a variable
+  nucleus (AGN / little red dot) now fits better than a supernova.
+- `PAPER.md` rewritten with the unified nJy table, NIRSpec dates, Hainline et al.
+  (2024, ApJ 964, 71) for JADES-GS-53.13569-27.83884, and GO 10149
+  (PIs Looser & D'Eugenio, Oct 2026).
+
 ## 2026-12-30 — Session 7 (referee tests: the star wing is excluded)
 
 ### Done
